@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:27:37+01:00",
+ "generated_at": "2026-11-28T18:11:51+01:00",
  "today": "2026-11-28",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:26:55+01:00"
+    "fetched_at": "2026-11-28T18:11:02+01:00"
    }
   },
   {
@@ -25,11 +25,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 68,
+    "n": 102,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:26:57+01:00"
+    "fetched_at": "2026-11-28T18:11:05+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 115,
+    "n": 106,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:26:59+01:00"
+    "fetched_at": "2026-11-28T18:11:08+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:02+01:00"
+    "fetched_at": "2026-11-28T18:11:10+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:04+01:00"
+    "fetched_at": "2026-11-28T18:11:12+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 43,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:06+01:00"
+    "fetched_at": "2026-11-28T18:11:15+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 44,
+    "n": 41,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:08+01:00"
+    "fetched_at": "2026-11-28T18:11:17+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:09+01:00"
+    "fetched_at": "2026-11-28T18:11:18+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 61,
+    "n": 57,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:11+01:00"
+    "fetched_at": "2026-11-28T18:11:20+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:14+01:00"
+    "fetched_at": "2026-11-28T18:11:24+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:17+01:00"
+    "fetched_at": "2026-11-28T18:11:27+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:19+01:00"
+    "fetched_at": "2026-11-28T18:11:29+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:22+01:00"
+    "fetched_at": "2026-11-28T18:11:35+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:25+01:00"
+    "fetched_at": "2026-11-28T18:11:38+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 32,
+    "n": 30,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:27+01:00"
+    "fetched_at": "2026-11-28T18:11:40+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:29+01:00"
+    "fetched_at": "2026-11-28T18:11:43+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:33+01:00"
+    "fetched_at": "2026-11-28T18:11:46+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-28T14:27:36+01:00"
+    "fetched_at": "2026-11-28T18:11:50+01:00"
    }
   }
  ],
@@ -315,13 +315,6 @@
    "cinema": "duegiardini",
    "film": "IL FUOCO CHE TI PORTI DENTRO",
    "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
-   "date": "2026-11-28",
    "time": "17:30",
    "tag": "Nirvana"
   },
@@ -343,13 +336,6 @@
    "cinema": "duegiardini",
    "film": "WILD HORSE NINE",
    "date": "2026-11-28",
-   "time": "16:00",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-28",
    "time": "18:15",
    "tag": "Ombrerosse"
   },
@@ -359,13 +345,6 @@
    "date": "2026-11-28",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "Grande"
   },
   {
    "cinema": "eliseo",
@@ -385,13 +364,6 @@
    "cinema": "eliseo",
    "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
    "date": "2026-11-28",
-   "time": "15:45",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-11-28",
    "time": "18:20",
    "tag": "Rosso"
   },
@@ -401,13 +373,6 @@
    "date": "2026-11-28",
    "time": "21:00",
    "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -478,7 +443,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-28",
    "time": "15:30",
    "tag": "VO",
@@ -486,7 +451,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-28",
    "time": "17:30",
    "tag": "VO",
@@ -494,7 +459,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-28",
    "time": "18:30",
    "tag": "",
@@ -502,11 +467,11 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-28",
-   "time": "21:00",
+   "time": "21:15",
    "tag": "",
-   "room": "4"
+   "room": "2"
   },
   {
    "cinema": "greenwich",
@@ -518,19 +483,19 @@
   },
   {
    "cinema": "greenwich",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-28",
-   "time": "21:15",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
    "film": "You Can See Everything",
    "date": "2026-11-28",
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "You Can See Everything",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
   },
   {
    "cinema": "ideal",
@@ -579,7 +544,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "15:15",
    "tag": "",
@@ -588,7 +553,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "18:15",
    "tag": "",
@@ -597,7 +562,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "21:15",
    "tag": "",
@@ -706,7 +671,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "15:00",
    "tag": "",
@@ -714,7 +679,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "18:00",
    "tag": "",
@@ -722,7 +687,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "21:30",
    "tag": "",
@@ -759,20 +724,6 @@
    "time": "19:50",
    "tag": "",
    "regia": "John Hamburg"
-  },
-  {
-   "cinema": "marx",
-   "film": "DIO RIDE",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "tag": "Groucho"
   },
   {
    "cinema": "marx",
@@ -813,36 +764,8 @@
    "cinema": "marx",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-28",
-   "time": "16:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-28",
    "time": "21:00",
    "tag": "Chico"
-  },
-  {
-   "cinema": "massaua",
-   "film": "DIO RIDE",
-   "date": "2026-11-28",
-   "time": "14:50",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-11-28",
-   "time": "14:50",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-11-28",
-   "time": "17:00",
-   "tag": ""
   },
   {
    "cinema": "massaua",
@@ -853,37 +776,16 @@
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-28",
-   "time": "16:50",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "19:00",
    "tag": ""
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "IL RUMORE DELLE COSE NUOVE",
-   "date": "2026-11-28",
-   "time": "15:10",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-28",
-   "time": "16:05",
    "tag": ""
   },
   {
@@ -904,22 +806,8 @@
    "cinema": "massaua",
    "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
    "date": "2026-11-28",
-   "time": "14:30",
-   "tag": "Eventi Musicali"
-  },
-  {
-   "cinema": "massaua",
-   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-   "date": "2026-11-28",
    "time": "19:50",
    "tag": "Eventi Musicali"
-  },
-  {
-   "cinema": "massaua",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-28",
-   "time": "17:50",
-   "tag": ""
   },
   {
    "cinema": "massaua",
@@ -932,21 +820,7 @@
    "cinema": "massaua",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-28",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-28",
    "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-28",
-   "time": "16:05",
    "tag": ""
   },
   {
@@ -961,13 +835,6 @@
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-11-28",
    "time": "21:50",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "UN TRANQUILLO FUNERALE DI FAMIGLIA",
-   "date": "2026-11-28",
-   "time": "18:00",
    "tag": ""
   },
   {
@@ -1147,14 +1014,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-11-28",
    "time": "18:15",
    "tag": "",
    "room": "1"
@@ -1166,14 +1025,6 @@
    "time": "20:45",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -1195,14 +1046,6 @@
    "cinema": "nazionale",
    "film": "LOOK BACK",
    "date": "2026-11-28",
-   "time": "16:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LOOK BACK",
-   "date": "2026-11-28",
    "time": "18:30",
    "tag": "",
    "room": "4"
@@ -1219,14 +1062,6 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-11-28",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-28",
    "time": "18:30",
    "tag": "",
    "room": "2"
@@ -1243,37 +1078,13 @@
    "cinema": "reposi",
    "film": "HEXE: IL REGNO DELLE STREGHE",
    "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-11-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-11-28",
    "time": "19:50",
    "tag": "",
    "room": "4"
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "18:30",
    "tag": "",
@@ -1281,27 +1092,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
-   "date": "2026-11-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL RUMORE DELLE COSE NUOVE",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
   },
   {
    "cinema": "reposi",
@@ -1310,14 +1105,6 @@
    "time": "19:50",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -1339,14 +1126,6 @@
    "cinema": "reposi",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-11-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-28",
    "time": "22:00",
    "tag": "",
    "room": "4"
@@ -1355,25 +1134,9 @@
    "cinema": "reposi",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-28",
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1612,28 +1375,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "20:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "22:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "23:15",
    "tag": ""
@@ -1836,84 +1599,84 @@
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "10:50",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "11:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "13:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "14:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "16:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "17:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "17:50",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "19:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "20:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "21:10",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "22:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-28",
    "time": "23:00",
    "tag": ""
@@ -2276,7 +2039,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-29",
    "time": "15:30",
    "tag": "VO",
@@ -2284,7 +2047,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-29",
    "time": "17:30",
    "tag": "VO",
@@ -2292,7 +2055,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-29",
    "time": "18:30",
    "tag": "",
@@ -2300,7 +2063,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-29",
    "time": "21:15",
    "tag": "VO",
@@ -2377,7 +2140,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "15:15",
    "tag": "",
@@ -2386,7 +2149,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "18:15",
    "tag": "",
@@ -2395,7 +2158,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "21:15",
    "tag": "",
@@ -2504,7 +2267,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "15:00",
    "tag": "",
@@ -2512,7 +2275,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "18:00",
    "tag": "",
@@ -2628,21 +2391,21 @@
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "15:00",
    "tag": ""
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "18:15",
    "tag": ""
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "21:10",
    "tag": ""
@@ -3059,7 +2822,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "15:30",
    "tag": "",
@@ -3067,7 +2830,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "18:30",
    "tag": "",
@@ -3075,7 +2838,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
    "time": "21:30",
    "tag": "",
@@ -3583,7 +3346,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-30",
    "time": "15:30",
    "tag": "VO",
@@ -3591,7 +3354,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-30",
    "time": "17:30",
    "tag": "VO",
@@ -3599,7 +3362,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-30",
    "time": "18:30",
    "tag": "",
@@ -3607,7 +3370,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-11-30",
    "time": "21:00",
    "tag": "",
@@ -3667,7 +3430,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "15:15",
    "tag": "",
@@ -3676,7 +3439,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "18:15",
    "tag": "",
@@ -3685,7 +3448,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "21:15",
    "tag": "",
@@ -3776,7 +3539,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "18:00",
    "tag": "",
@@ -3784,7 +3547,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "21:00",
    "tag": "VO",
@@ -3868,6 +3631,111 @@
    "date": "2026-11-30",
    "time": "16:30",
    "tag": "Groucho"
+  },
+  {
+   "cinema": "massaua",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-11-30",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-11-30",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-11-30",
+   "time": "18:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-11-30",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "IL RUMORE DELLE COSE NUOVE",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "19:20",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "21:05",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+   "date": "2026-11-30",
+   "time": "19:40",
+   "tag": "Eventi Musicali"
+  },
+  {
+   "cinema": "massaua",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-11-30",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "21:30",
+   "tag": ""
   },
   {
    "cinema": "massimo",
@@ -4167,7 +4035,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "15:30",
    "tag": "",
@@ -4175,7 +4043,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "18:30",
    "tag": "",
@@ -4183,7 +4051,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-30",
    "time": "21:30",
    "tag": "",
@@ -4702,7 +4570,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-01",
    "time": "15:30",
    "tag": "VO",
@@ -4710,7 +4578,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-01",
    "time": "17:30",
    "tag": "VO",
@@ -4718,7 +4586,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-01",
    "time": "18:30",
    "tag": "",
@@ -4726,7 +4594,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-01",
    "time": "21:00",
    "tag": "",
@@ -4795,7 +4663,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "15:15",
    "tag": "",
@@ -4804,7 +4672,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "18:15",
    "tag": "",
@@ -4813,7 +4681,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "21:15",
    "tag": "",
@@ -4904,7 +4772,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "18:00",
    "tag": "",
@@ -4912,7 +4780,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "21:00",
    "tag": "",
@@ -5012,6 +4880,111 @@
    "date": "2026-12-01",
    "time": "16:30",
    "tag": "Groucho"
+  },
+  {
+   "cinema": "massaua",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-12-01",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-01",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-01",
+   "time": "18:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-01",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "IL RUMORE DELLE COSE NUOVE",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-01",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-01",
+   "time": "19:20",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-01",
+   "time": "21:05",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+   "date": "2026-12-01",
+   "time": "19:40",
+   "tag": "Eventi Musicali"
+  },
+  {
+   "cinema": "massaua",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-01",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-01",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-01",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-01",
+   "time": "21:30",
+   "tag": ""
   },
   {
    "cinema": "massimo",
@@ -5300,7 +5273,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "15:30",
    "tag": "",
@@ -5308,7 +5281,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "18:30",
    "tag": "",
@@ -5316,7 +5289,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "21:30",
    "tag": "",
@@ -5861,7 +5834,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "VO",
@@ -5869,7 +5842,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-02",
    "time": "17:30",
    "tag": "VO",
@@ -5877,7 +5850,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-02",
    "time": "18:30",
    "tag": "",
@@ -5885,7 +5858,7 @@
   },
   {
    "cinema": "greenwich",
-   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "film": "L'ESSERE AMATO",
    "date": "2026-12-02",
    "time": "21:00",
    "tag": "VO",
@@ -5909,7 +5882,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
    "time": "18:00",
    "tag": "",
@@ -5917,7 +5890,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
    "time": "21:00",
    "tag": "",
@@ -5996,6 +5969,111 @@
    "date": "2026-12-02",
    "time": "16:30",
    "tag": "Groucho"
+  },
+  {
+   "cinema": "massaua",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-12-02",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-02",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-02",
+   "time": "18:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-02",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "IL RUMORE DELLE COSE NUOVE",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-02",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-02",
+   "time": "19:20",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-02",
+   "time": "21:05",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+   "date": "2026-12-02",
+   "time": "19:40",
+   "tag": "Eventi Musicali"
+  },
+  {
+   "cinema": "massaua",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-02",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-02",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-02",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-02",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "massaua",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-02",
+   "time": "21:30",
+   "tag": ""
   },
   {
    "cinema": "massimo",
@@ -6278,7 +6356,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "",
@@ -6286,7 +6364,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
    "time": "18:30",
    "tag": "",
@@ -6294,7 +6372,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
    "time": "21:30",
    "tag": "",
