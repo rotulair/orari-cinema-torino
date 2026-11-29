@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:27:54+01:00",
+ "generated_at": "2026-11-29T10:13:52+01:00",
  "today": "2026-11-29",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:11+01:00"
+    "fetched_at": "2026-11-29T10:13:03+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:14+01:00"
+    "fetched_at": "2026-11-29T10:13:06+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:16+01:00"
+    "fetched_at": "2026-11-29T10:13:08+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 26,
+    "n": 33,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:19+01:00"
+    "fetched_at": "2026-11-29T10:13:11+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 43,
+    "n": 38,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:20+01:00"
+    "fetched_at": "2026-11-29T10:13:14+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:23+01:00"
+    "fetched_at": "2026-11-29T10:13:17+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:24+01:00"
+    "fetched_at": "2026-11-29T10:13:18+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:26+01:00"
+    "fetched_at": "2026-11-29T10:13:20+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:27+01:00"
+    "fetched_at": "2026-11-29T10:13:21+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:30+01:00"
+    "fetched_at": "2026-11-29T10:13:25+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:33+01:00"
+    "fetched_at": "2026-11-29T10:13:28+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:35+01:00"
+    "fetched_at": "2026-11-29T10:13:30+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:39+01:00"
+    "fetched_at": "2026-11-29T10:13:34+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:42+01:00"
+    "fetched_at": "2026-11-29T10:13:37+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:44+01:00"
+    "fetched_at": "2026-11-29T10:13:39+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:46+01:00"
+    "fetched_at": "2026-11-29T10:13:41+01:00"
    }
   },
   {
@@ -250,11 +250,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 17,
+    "n": 15,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:49+01:00"
+    "fetched_at": "2026-11-29T10:13:47+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T06:27:53+01:00"
+    "fetched_at": "2026-11-29T10:13:51+01:00"
    }
   }
  ],
@@ -956,7 +956,7 @@
   },
   {
    "cinema": "massaua",
-   "film": "UN TRANQUILLO FUNERALE DI FAMIGLIA",
+   "film": "Un tranquillo funerale di famiglia",
    "date": "2026-11-29",
    "time": "14:40",
    "tag": ""
@@ -1612,7 +1612,14 @@
    "cinema": "thespace",
    "film": "Godzilla Minus Zero",
    "date": "2026-11-29",
-   "time": "00:10",
+   "time": "11:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-11-29",
+   "time": "11:00",
    "tag": ""
   },
   {
@@ -1626,7 +1633,7 @@
    "cinema": "thespace",
    "film": "HEXE: IL REGNO DELLE STREGHE",
    "date": "2026-11-29",
-   "time": "16:25",
+   "time": "15:50",
    "tag": ""
   },
   {
@@ -1654,6 +1661,13 @@
    "cinema": "thespace",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
+   "time": "19:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-11-29",
    "time": "20:50",
    "tag": ""
   },
@@ -1661,28 +1675,21 @@
    "cinema": "thespace",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
-   "time": "22:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "23:15",
+   "time": "22:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "IL GATTO COL CAPPELLO",
    "date": "2026-11-29",
-   "time": "14:15",
+   "time": "13:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-11-29",
-   "time": "00:35",
+   "time": "12:45",
    "tag": ""
   },
   {
@@ -1696,14 +1703,14 @@
    "cinema": "thespace",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-11-29",
-   "time": "16:55",
+   "time": "16:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-11-29",
-   "time": "19:05",
+   "time": "19:00",
    "tag": ""
   },
   {
@@ -1715,51 +1722,72 @@
   },
   {
    "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "PAW Patrol - Missione Dinosauri",
    "date": "2026-11-29",
-   "time": "15:40",
+   "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-11-29",
-   "time": "17:40",
+   "time": "12:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-11-29",
-   "time": "22:40",
+   "time": "16:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-11-29",
+   "time": "18:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-11-29",
+   "time": "22:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-29",
-   "time": "15:00",
+   "time": "12:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-29",
+   "time": "14:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-29",
+   "time": "21:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-11-29",
-   "time": "00:20",
+   "time": "15:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-11-29",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "19:20",
+   "time": "17:50",
    "tag": ""
   },
   {
@@ -1771,10 +1799,31 @@
   },
   {
    "cinema": "thespace",
+   "film": "Un tranquillo funerale di famiglia",
+   "date": "2026-11-29",
+   "time": "11:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
    "film": "Un weekend artificiale",
    "date": "2026-11-29",
-   "time": "14:00",
+   "time": "13:25",
    "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Un weekend artificiale",
+   "date": "2026-11-29",
+   "time": "16:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "tag": "VO"
   },
   {
    "cinema": "thespace",
@@ -1792,23 +1841,9 @@
   },
   {
    "cinema": "uci",
-   "film": "Clayface",
-   "date": "2026-11-29",
-   "time": "23:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
    "film": "FJORD",
    "date": "2026-11-29",
    "time": "13:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Godzilla Minus Zero",
-   "date": "2026-11-29",
-   "time": "23:30",
    "tag": ""
   },
   {
@@ -1857,7 +1892,7 @@
    "cinema": "uci",
    "film": "HEXE: IL REGNO DELLE STREGHE",
    "date": "2026-11-29",
-   "time": "19:50",
+   "time": "19:40",
    "tag": ""
   },
   {
@@ -1899,7 +1934,7 @@
    "cinema": "uci",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
-   "time": "16:30",
+   "time": "16:20",
    "tag": ""
   },
   {
@@ -1941,14 +1976,7 @@
    "cinema": "uci",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-11-29",
-   "time": "22:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "23:00",
+   "time": "22:10",
    "tag": ""
   },
   {
@@ -2023,13 +2051,6 @@
   },
   {
    "cinema": "uci",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "23:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-29",
    "time": "11:20",
@@ -2082,13 +2103,6 @@
    "film": "You Can See Everything",
    "date": "2026-11-29",
    "time": "15:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "21:21",
    "tag": ""
   },
   {
