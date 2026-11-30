@@ -7715,5 +7715,317 @@
    "anno": null
   },
   "checked": "2026-11-30"
+ },
+ "buddy": {
+  "title": "BUDDY",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1514026,
+   "title": "Buddy",
+   "url": "https://www.themoviedb.org/movie/1514026?language=it-IT",
+   "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+   "runtime": 96,
+   "director": "Casper Kelly",
+   "year": 2026,
+   "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
+   "genres": [
+    "Horror",
+    "Commedia",
+    "Fantasy"
+   ],
+   "cast": [
+    "Keegan-Michael Key",
+    "Delaney Quinn",
+    "Tristan Borders",
+    "Madison Skyy Polan",
+    "Caleb Williams",
+    "Cristin Milioti"
+   ],
+   "original_title": "Buddy",
+   "release_date": "2026-08-27"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 10719 (2003): titolo diverso (somiglianza 0.38: 'Elf - Un elfo di nome Buddy' / 'Elf'); TMDB scartato id 472815 (2019): titolo diverso (somiglianza 0.65: 'Buddy Games' / 'Buddy Games'); TMDB scartato id 11048 (1973): titolo diverso (somiglianza 0.34: 'Piedone lo sbirro' / 'Piedone lo sbirro'); TMDB scartato id 11053 (1975): titolo diverso (somiglianza 0.48: 'Piedone a Hong Kong' / 'Piedone a Hong Kong')",
+  "ref": {
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  "checked": "2026-11-30"
+ },
+ "behemot una vita da ricomporre": {
+  "title": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1452168,
+   "title": "Behemoth! - Una vita. Da ricomporre.",
+   "url": "https://www.themoviedb.org/movie/1452168?language=it-IT",
+   "poster_path": "/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
+   "runtime": 127,
+   "director": "Tony Gilroy",
+   "year": 2026,
+   "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+   "genres": [
+    "Musica",
+    "Dramma"
+   ],
+   "cast": [
+    "Pedro Pascal",
+    "Olivia Wilde",
+    "Eva Victor",
+    "Will Arnett",
+    "Hank Azaria",
+    "Alexa Swinton"
+   ],
+   "original_title": "Behemoth!",
+   "release_date": "2026-12-02"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Tony Gilroy",
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "shrek": {
+  "title": "SHREK",
+  "url": "https://it.wikipedia.org/wiki/Shrek_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/7/77/Shrek_%28film%29.png/250px-Shrek_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Andrew Adamson e Vicky Jenson",
+  "tmdb": {
+   "id": 808,
+   "title": "Shrek",
+   "url": "https://www.themoviedb.org/movie/808?language=it-IT",
+   "poster_path": "/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
+   "runtime": 89,
+   "director": "Andrew Adamson, Vicky Jenson",
+   "year": 2001,
+   "overview": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Fantasy",
+    "Avventura"
+   ],
+   "cast": [
+    "Mike Myers",
+    "Eddie Murphy",
+    "Cameron Diaz",
+    "John Lithgow",
+    "Vincent Cassel",
+    "Peter Dennis"
+   ],
+   "original_title": "Shrek",
+   "release_date": "2001-05-18"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 26840 (2001): titolo diverso (somiglianza 0.38: 'Shrek in the Swamp Karaoke Dance Party' / 'Shrek in the Swamp Karaoke Dance Party'); TMDB scartato id 575506 (2001): titolo diverso (somiglianza 0.21: 'Creating a Fairy Tale World: The Making of Shrek' / 'Creating a Fairy Tale World: The Making of Shrek')",
+  "ref": {
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "spider man brand new day": {
+  "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+  "url": "https://it.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/c/c5/Spider-Man-_Brand_New_Day.jpeg/250px-Spider-Man-_Brand_New_Day.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Destin Daniel Cretton",
+  "tmdb": {
+   "id": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "url": "https://www.themoviedb.org/movie/969681?language=it-IT",
+   "poster_path": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+   "runtime": 144,
+   "director": "Destin Daniel Cretton",
+   "year": 2026,
+   "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
+   "genres": [
+    "Fantascienza",
+    "Azione",
+    "Avventura"
+   ],
+   "cast": [
+    "Tom Holland",
+    "Sadie Sink",
+    "Tramell Tillman",
+    "Zendaya",
+    "Jacob Batalon",
+    "Jon Bernthal"
+   ],
+   "original_title": "Spider-Man: Brand New Day",
+   "release_date": "2026-07-29"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Destin Daniel Cretton",
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "un altra notte violenta e silenziosa v m 14": {
+  "title": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1078446 (2026): regista Tommy Wirkola != 'Pat Casey'",
+  "ref": {
+   "regia": "Pat Casey",
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "reel rock": {
+  "title": "Reel Rock",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1803956,
+   "title": "Reel Rock 20",
+   "url": "https://www.themoviedb.org/movie/1803956?language=it-IT",
+   "poster_path": "/2KNacBY23SgQCeFIMFt91QnsFxB.jpg",
+   "runtime": null,
+   "director": "Brett Lowell, Ty Lekki, Gareth Leah, Jon Glassberg",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Documentario"
+   ],
+   "cast": [
+    "Janja Garnbret",
+    "Michaela Kiersch",
+    "Ben Mayforth",
+    "Colin Haley",
+    "Dean Potter",
+    "Brad Gobright"
+   ],
+   "original_title": "Reel Rock 20",
+   "release_date": "2026-10-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 294959 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 38240 (2006): nessun riscontro e uscita 2006 non recente; TMDB scartato id 645593 (2019): nessun riscontro e uscita 2019 non recente; TMDB scartato id 1806478 (2026): titolo diverso (somiglianza 0.45: 'Reel Rock 20 Retrospective Film' / 'Reel Rock 20 Retrospective Film')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "rocky": {
+  "title": "ROCKY",
+  "url": "https://it.wikipedia.org/wiki/Rocky",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/d/d3/Rocky1.png/250px-Rocky1.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "John G. Avildsen",
+  "tmdb": {
+   "id": 1366,
+   "title": "Rocky",
+   "url": "https://www.themoviedb.org/movie/1366?language=it-IT",
+   "poster_path": "/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
+   "runtime": 119,
+   "director": "John G. Avildsen",
+   "year": 1976,
+   "overview": "Rocky Balboa vivacchia a Filadelfia, riscuotendo i crediti di un usuraio italo-americano e vincendo qualche piccolo incontro come pugile dilettante. Con l'aiuto di un saggio allenatore, Rocky accetta per amore di Adriana e, per una borsa di 150mila dollari, la sfida del campione dei pesi massimi Apollo Creed, proponendosi di arrivare alla 15a ripresa.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Sylvester Stallone",
+    "Talia Shire",
+    "Burt Young",
+    "Carl Weathers",
+    "Burgess Meredith",
+    "Thayer David"
+   ],
+   "original_title": "Rocky",
+   "release_date": "1976-12-03"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 36685 (1975): titolo diverso (somiglianza 0.60: 'The Rocky Horror Picture Show' / 'The Rocky Horror Picture Show'); TMDB scartato id 379067 (1976): titolo diverso (somiglianza 0.69: 'Sasso rosa' / 'Rocky Pink'); TMDB scartato id 748397 (1976): titolo diverso (somiglianza 0.40: 'Rocky Marciano Is Dead' / 'Rocky Marciano Is Dead'); TMDB scartato id 1187746 (1976): regista Paul McCarthy != 'John G. Avildsen'",
+  "ref": {
+   "regia": "John G. Avildsen",
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "hans clemer biografia non autorizzata": {
+  "title": "Hans Clemer- Biografia non autorizzata",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "la notte dei morti viventi": {
+  "title": "La notte dei morti viventi",
+  "url": "https://it.wikipedia.org/wiki/La_notte_dei_morti_viventi_(film_1968)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Judith_O%27Dea_clutching_grave_in_Night_of_the_Living_Dead_bw.jpg/250px-Judith_O%27Dea_clutching_grave_in_Night_of_the_Living_Dead_bw.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "George A. Romero, qui al suo esordio come regista",
+  "tmdb": {
+   "id": 10331,
+   "title": "La notte dei morti viventi",
+   "url": "https://www.themoviedb.org/movie/10331?language=it-IT",
+   "poster_path": "/nD44WHJVshnksWwm92neZuFfHKT.jpg",
+   "runtime": 96,
+   "director": "George A. Romero",
+   "year": 1968,
+   "overview": "Per motivi poco chiari i morti insepolti tornano in vita con impulsi cannibaleschi. Ogni persona ammazzata si trasforma in uno di loro. Sette persone cercano di resistere, barricandosi in una casa abbandonata.",
+   "genres": [
+    "Horror"
+   ],
+   "cast": [
+    "Judith O'Dea",
+    "Duane Jones",
+    "Marilyn Eastman",
+    "Karl Hardman",
+    "Judith Ridley",
+    "Keith Wayne"
+   ],
+   "original_title": "Night of the Living Dead",
+   "release_date": "1968-10-04"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "frenel studio volume 2": {
+  "title": "FRENEL STUDIO VOLUME 2",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-11-30"
  }
 }

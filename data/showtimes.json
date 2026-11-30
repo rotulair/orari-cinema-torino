@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:48:09+01:00",
+ "generated_at": "2026-11-30T18:27:47+01:00",
  "today": "2026-11-30",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 79,
+    "n": 203,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:20+01:00"
+    "fetched_at": "2026-11-30T18:26:58+01:00"
    }
   },
   {
@@ -25,11 +25,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 41,
+    "n": 10,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:23+01:00"
+    "fetched_at": "2026-11-30T18:27:00+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 77,
+    "n": 68,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:25+01:00"
+    "fetched_at": "2026-11-30T18:27:03+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:28+01:00"
+    "fetched_at": "2026-11-30T18:27:06+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:30+01:00"
+    "fetched_at": "2026-11-30T18:27:09+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 28,
+    "n": 25,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:33+01:00"
+    "fetched_at": "2026-11-30T18:27:11+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 26,
+    "n": 24,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:34+01:00"
+    "fetched_at": "2026-11-30T18:27:13+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:36+01:00"
+    "fetched_at": "2026-11-30T18:27:14+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 37,
+    "n": 33,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:37+01:00"
+    "fetched_at": "2026-11-30T18:27:16+01:00"
    }
   },
   {
@@ -145,11 +145,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 74,
+    "n": 112,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:41+01:00"
+    "fetched_at": "2026-11-30T18:27:19+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:44+01:00"
+    "fetched_at": "2026-11-30T18:27:23+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:45+01:00"
+    "fetched_at": "2026-11-30T18:27:24+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:50+01:00"
+    "fetched_at": "2026-11-30T18:27:29+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:53+01:00"
+    "fetched_at": "2026-11-30T18:27:33+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 18,
+    "n": 16,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:47:55+01:00"
+    "fetched_at": "2026-11-30T18:27:34+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:48:01+01:00"
+    "fetched_at": "2026-11-30T18:27:39+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:48:04+01:00"
+    "fetched_at": "2026-11-30T18:27:43+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-30T14:48:08+01:00"
+    "fetched_at": "2026-11-30T18:27:47+01:00"
    }
   }
  ],
@@ -327,14 +327,7 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
-   "date": "2026-11-30",
-   "time": "16:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-11-30",
    "time": "18:30",
    "tag": "Ombrerosse"
@@ -350,22 +343,8 @@
    "cinema": "duegiardini",
    "film": "WILD HORSE NINE",
    "date": "2026-11-30",
-   "time": "16:00",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-30",
    "time": "18:15",
    "tag": "Nirvana"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-11-30",
-   "time": "15:30",
-   "tag": "Grande"
   },
   {
    "cinema": "eliseo",
@@ -385,13 +364,6 @@
    "cinema": "eliseo",
    "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
    "date": "2026-11-30",
-   "time": "15:45",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-11-30",
    "time": "18:20",
    "tag": "Rosso"
   },
@@ -401,13 +373,6 @@
    "date": "2026-11-30",
    "time": "21:00",
    "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-30",
-   "time": "16:00",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -531,7 +496,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "17:35",
    "tag": "",
@@ -540,7 +505,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "19:20",
    "tag": "",
@@ -640,7 +605,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "19:25",
    "tag": "",
@@ -682,25 +647,11 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "18:45",
    "tag": "",
    "regia": "John Hamburg"
-  },
-  {
-   "cinema": "marx",
-   "film": "DIO RIDE",
-   "date": "2026-11-30",
-   "time": "16:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-11-30",
-   "time": "16:00",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -739,37 +690,16 @@
   },
   {
    "cinema": "marx",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-11-30",
    "time": "18:45",
    "tag": "Chico"
   },
   {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-30",
-   "time": "16:30",
-   "tag": "Groucho"
-  },
-  {
    "cinema": "massaua",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-30",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-30",
-   "time": "16:50",
    "tag": ""
   },
   {
@@ -791,13 +721,6 @@
    "film": "IL RUMORE DELLE COSE NUOVE",
    "date": "2026-11-30",
    "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-30",
-   "time": "16:50",
    "tag": ""
   },
   {
@@ -832,26 +755,12 @@
    "cinema": "massaua",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-30",
-   "time": "16:50",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-30",
    "time": "21:00",
    "tag": ""
   },
   {
    "cinema": "massaua",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-30",
-   "time": "16:50",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "21:30",
    "tag": ""
@@ -1044,14 +953,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-11-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-11-30",
    "time": "18:15",
    "tag": "",
    "room": "1"
@@ -1063,14 +964,6 @@
    "time": "20:45",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-11-30",
-   "time": "16:15",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -1092,21 +985,13 @@
    "cinema": "nazionale",
    "film": "LOOK BACK",
    "date": "2026-11-30",
-   "time": "16:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LOOK BACK",
-   "date": "2026-11-30",
    "time": "18:30",
    "tag": "",
    "room": "4"
   },
   {
    "cinema": "nazionale",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-11-30",
    "time": "21:15",
    "tag": "",
@@ -1116,14 +1001,6 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-11-30",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-30",
    "time": "18:30",
    "tag": "",
    "room": "2"
@@ -1133,30 +1010,6 @@
    "film": "WILD HORSE NINE",
    "date": "2026-11-30",
    "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-30",
-   "time": "15:30",
    "tag": "",
    "room": "3"
   },
@@ -1175,22 +1028,6 @@
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
-   "date": "2026-11-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL RUMORE DELLE COSE NUOVE",
-   "date": "2026-11-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
   },
   {
    "cinema": "reposi",
@@ -1212,14 +1049,6 @@
    "cinema": "reposi",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-11-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-30",
    "time": "20:00",
    "tag": "",
    "room": "2"
@@ -1236,14 +1065,6 @@
    "cinema": "reposi",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-11-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-30",
    "time": "22:00",
    "tag": "",
    "room": "4"
@@ -1252,29 +1073,13 @@
    "cinema": "reposi",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-11-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-30",
    "time": "22:00",
    "tag": "",
    "room": "5"
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "19:55",
    "tag": "",
@@ -1282,7 +1087,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "22:00",
    "tag": "",
@@ -1497,28 +1302,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "15:55",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "17:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "20:00",
    "tag": ""
@@ -1630,28 +1435,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "14:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "16:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "18:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "21:30",
    "tag": ""
@@ -1686,28 +1491,28 @@
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "15:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "19:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-11-30",
    "time": "21:20",
    "tag": ""
@@ -1798,7 +1603,7 @@
   },
   {
    "cinema": "uci",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-11-30",
    "time": "18:10",
    "tag": ""
@@ -1833,28 +1638,28 @@
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "16:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "18:50",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "19:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-11-30",
    "time": "21:50",
    "tag": ""
@@ -1883,7 +1688,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "ALICE NEL PAESE DEI COLONI",
+   "film": "Alice nel paese dei coloni",
    "date": "2026-12-01",
    "time": "18:45",
    "tag": "",
@@ -1922,14 +1727,14 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-01",
    "time": "16:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-01",
    "time": "18:30",
    "tag": "Ombrerosse"
@@ -2126,7 +1931,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-01",
    "time": "15:00",
    "tag": "",
@@ -2135,7 +1940,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-01",
    "time": "17:10",
    "tag": "",
@@ -2144,7 +1949,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-01",
    "time": "19:20",
    "tag": "",
@@ -2244,7 +2049,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-01",
    "time": "19:25",
    "tag": "",
@@ -2294,7 +2099,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-01",
    "time": "18:15",
    "tag": "",
@@ -2302,7 +2107,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-01",
    "time": "21:10",
    "tag": "",
@@ -2359,7 +2164,7 @@
   },
   {
    "cinema": "marx",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-12-01",
    "time": "18:45",
    "tag": "Chico"
@@ -2610,7 +2415,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-12-01",
    "time": "21:15",
    "tag": "",
@@ -2642,7 +2447,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-01",
    "time": "15:30",
    "tag": "",
@@ -2650,7 +2455,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-01",
    "time": "17:40",
    "tag": "",
@@ -2682,7 +2487,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-01",
    "time": "17:40",
    "tag": "",
@@ -2770,7 +2575,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-01",
    "time": "15:30",
    "tag": "",
@@ -2778,7 +2583,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-01",
    "time": "19:55",
    "tag": "",
@@ -2786,7 +2591,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-01",
    "time": "22:00",
    "tag": "",
@@ -3053,28 +2858,28 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-02",
    "time": "17:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-02",
    "time": "19:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-02",
    "time": "21:30",
    "tag": "Ombrerosse"
@@ -3266,6 +3071,170 @@
    "room": "2"
   },
   {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-02",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-02",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-02",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-02",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-02",
+   "time": "18:15",
+   "tag": "",
+   "room": "1",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-02",
+   "time": "21:15",
+   "tag": "",
+   "room": "1",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL GATTO COL CAPPELLO",
+   "date": "2026-12-02",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Alessandro Carloni, Erica Rivinoja",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL RUMORE DELLE COSE NUOVE",
+   "date": "2026-12-02",
+   "time": "17:35",
+   "tag": "",
+   "room": "4",
+   "regia": "Paolo Genovese"
+  },
+  {
+   "cinema": "ideal",
+   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+   "date": "2026-12-02",
+   "time": "19:45",
+   "tag": "",
+   "room": "4",
+   "regia": "Dario Zonta, Carlo Zoratti"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-02",
+   "time": "17:10",
+   "tag": "",
+   "room": "2",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-02",
+   "time": "21:35",
+   "tag": "",
+   "room": "2",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-02",
+   "time": "19:25",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-02",
+   "time": "15:00",
+   "tag": "",
+   "room": "2",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-02",
+   "time": "19:25",
+   "tag": "",
+   "room": "2",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Martin McDonagh"
+  },
+  {
    "cinema": "lux",
    "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
@@ -3299,7 +3268,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-02",
    "time": "18:15",
    "tag": "",
@@ -3307,7 +3276,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-02",
    "time": "21:10",
    "tag": "",
@@ -3343,7 +3312,7 @@
   },
   {
    "cinema": "marx",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-12-02",
    "time": "18:45",
    "tag": "Groucho"
@@ -3588,7 +3557,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "MUSTANG",
+   "film": "Mustang",
    "date": "2026-12-02",
    "time": "21:15",
    "tag": "",
@@ -3620,7 +3589,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "",
@@ -3628,7 +3597,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-02",
    "time": "17:40",
    "tag": "",
@@ -3660,7 +3629,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
+   "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-02",
    "time": "17:40",
    "tag": "",
@@ -3748,7 +3717,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "",
@@ -3756,7 +3725,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-02",
    "time": "19:55",
    "tag": "",
@@ -3764,7 +3733,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "TI PRESENTO I FOTTER",
    "date": "2026-12-02",
    "time": "22:00",
    "tag": "",
@@ -3964,6 +3933,163 @@
    "tag": ""
   },
   {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-03",
+   "time": "15:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-03",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-03",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-03",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-03",
+   "time": "18:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-03",
+   "time": "21:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-03",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-03",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-03",
+   "time": "15:40",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-03",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-03",
+   "time": "19:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
    "cinema": "massimo",
    "film": "Cenere e diamanti",
    "date": "2026-12-03",
@@ -3980,6 +4106,46 @@
    "room": "3"
   },
   {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-03",
+   "time": "20:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Reel Rock",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
    "cinema": "baretti",
    "film": "NEL SILENZIO DELLE STANZE",
    "date": "2026-12-04",
@@ -3988,12 +4154,216 @@
    "regia": "Jérôme Bonnell"
   },
   {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-04",
+   "time": "15:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-04",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-04",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-04",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-04",
+   "time": "21:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-04",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-04",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-04",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-04",
+   "time": "19:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
    "cinema": "massimo",
    "film": "A Foggy Tale",
    "date": "2026-12-04",
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Alice nel paese dei coloni",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "baretti",
@@ -4012,12 +4382,226 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-05",
+   "time": "15:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-05",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-05",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-05",
+   "time": "21:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-05",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-05",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-05",
+   "time": "15:40",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-05",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-05",
+   "time": "19:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
    "cinema": "massimo",
    "film": "Detention",
    "date": "2026-12-05",
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "massimo",
@@ -4044,12 +4628,202 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-06",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-06",
+   "time": "15:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-06",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-06",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-06",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-06",
+   "time": "21:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-06",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-06",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-06",
+   "time": "15:40",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-06",
+   "time": "17:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-06",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-06",
+   "time": "19:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-06",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
    "cinema": "massimo",
    "film": "A Foggy Tale",
    "date": "2026-12-06",
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "massimo",
@@ -4060,12 +4834,203 @@
    "room": "3"
   },
   {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
    "cinema": "baretti",
    "film": "FATHERLAND",
    "date": "2026-12-07",
    "time": "10:30",
    "tag": "",
    "regia": "Paweł Pawlikowski"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-07",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-07",
+   "time": "15:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-07",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-07",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-07",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-07",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-07",
+   "time": "21:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-07",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-07",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-07",
+   "time": "15:40",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-07",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-07",
+   "time": "19:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-07",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
   },
   {
    "cinema": "massimo",
@@ -4077,6 +5042,30 @@
   },
   {
    "cinema": "massimo",
+   "film": "Hans Clemer- Biografia non autorizzata",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
    "film": "Le signorine di Wilko",
    "date": "2026-12-07",
    "time": "20:30",
@@ -4084,11 +5073,202 @@
    "room": "3"
   },
   {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-08",
    "time": "20:45",
    "tag": "Grande"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-08",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Tony Gilroy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-08",
+   "time": "15:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY",
+   "date": "2026-12-08",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-08",
+   "time": "15:00",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-08",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-08",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-08",
+   "time": "21:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-08",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-08",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-08",
+   "time": "15:40",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SHREK",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "",
+   "room": "1",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "TI PRESENTO I FOTTER",
+   "date": "2026-12-08",
+   "time": "19:20",
+   "tag": "",
+   "room": "3",
+   "regia": "John Hamburg"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-08",
+   "time": "19:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
+  },
+  {
+   "cinema": "ideal",
+   "film": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14",
+   "date": "2026-12-08",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Pat Casey"
   },
   {
    "cinema": "marx",
@@ -4107,11 +5287,59 @@
   },
   {
    "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-08",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-08",
+   "time": "20:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
    "film": "La terra della grande promessa",
    "date": "2026-12-08",
    "time": "16:00",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-08",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-08",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "massimo",
@@ -4126,6 +5354,54 @@
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-08",
    "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Il fuoco che ti porti dentro",
+   "date": "2026-12-09",
+   "time": "20:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "La notte dei morti viventi",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Mustang",
+   "date": "2026-12-09",
+   "time": "20:30",
    "tag": "",
    "room": "1"
   },
@@ -4264,13 +5540,6 @@
    "tag": "Groucho"
   },
   {
-   "cinema": "massaua",
-   "film": "DUNE PARTE 3",
-   "date": "2026-12-15",
-   "time": "21:15",
-   "tag": ""
-  },
-  {
    "cinema": "massimo",
    "film": "L’Agnese va a morire",
    "date": "2026-12-15",
@@ -4288,7 +5557,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -4297,7 +5566,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4306,7 +5575,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -4341,95 +5610,11 @@
    "regia": "Denis Villeneuve"
   },
   {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
+   "cinema": "marx",
+   "film": "FRENEL STUDIO VOLUME 2",
    "date": "2026-12-16",
-   "time": "00:01",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "00:05",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "00:10",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "09:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "10:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "12:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "13:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "16:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "22:30",
-   "tag": ""
+   "time": "21:00",
+   "tag": "Harpo"
   },
   {
    "cinema": "massimo",
@@ -4449,7 +5634,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "15:30",
    "tag": "",
@@ -4457,7 +5642,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "18:30",
    "tag": "",
@@ -4465,7 +5650,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "20:00",
    "tag": "",
@@ -4473,7 +5658,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
    "time": "21:30",
    "tag": "",
@@ -4497,7 +5682,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -4506,7 +5691,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4515,7 +5700,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -4550,29 +5735,8 @@
    "regia": "Denis Villeneuve"
   },
   {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-17",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-17",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "15:30",
    "tag": "",
@@ -4580,7 +5744,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "18:30",
    "tag": "",
@@ -4588,7 +5752,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "20:00",
    "tag": "",
@@ -4596,7 +5760,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "21:30",
    "tag": "",
@@ -4604,7 +5768,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -4613,7 +5777,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4622,7 +5786,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -4648,29 +5812,8 @@
    "regia": "Denis Villeneuve"
   },
   {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "15:30",
    "tag": "",
@@ -4678,7 +5821,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "18:30",
    "tag": "",
@@ -4686,7 +5829,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "20:00",
    "tag": "",
@@ -4694,7 +5837,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "21:30",
    "tag": "",
@@ -4710,7 +5853,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -4719,7 +5862,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4728,7 +5871,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -4763,29 +5906,8 @@
    "regia": "Denis Villeneuve"
   },
   {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-19",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-19",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "15:30",
    "tag": "",
@@ -4793,7 +5915,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "18:30",
    "tag": "",
@@ -4801,7 +5923,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "20:00",
    "tag": "",
@@ -4809,7 +5931,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
    "time": "21:30",
    "tag": "",
@@ -4825,7 +5947,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -4834,7 +5956,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4843,7 +5965,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -4878,29 +6000,8 @@
    "regia": "Denis Villeneuve"
   },
   {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "tag": ""
-  },
-  {
-   "cinema": "massaua",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-20",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:30",
    "tag": "",
@@ -4908,7 +6009,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:30",
    "tag": "",
@@ -4916,7 +6017,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "20:00",
    "tag": "",
@@ -4924,7 +6025,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:30",
    "tag": "",
@@ -4932,7 +6033,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -4941,7 +6042,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4950,7 +6051,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -4977,7 +6078,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -4986,7 +6087,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -5038,7 +6139,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -5047,7 +6148,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -5056,7 +6157,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "21:10",
    "tag": "INFINITY VISION",
