@@ -7638,5 +7638,82 @@
    "anno": null
   },
   "checked": "2026-11-28"
+ },
+ "ken il guerriero il film": {
+  "title": "Ken il guerriero - Il film",
+  "url": "https://it.wikipedia.org/wiki/Ken_il_guerriero_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/d/dd/Ken_il_guerriero_1986.png/250px-Ken_il_guerriero_1986.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Toyoo Ashida",
+  "tmdb": {
+   "id": 19877,
+   "title": "Ken il guerriero - Il film",
+   "url": "https://www.themoviedb.org/movie/19877?language=it-IT",
+   "poster_path": "/nQvEwHHEwaDbEy6G0Xkyki0G13O.jpg",
+   "runtime": 110,
+   "director": "芦田豊雄",
+   "year": 1986,
+   "overview": "Dopo una guerra nucleare che ha trasformato la Terra in un immenso deserto senza vita, il mondo è piombato nel caos e nella violenza. I maestri di Hokuto e di Nanto, due potenti scuole di arti marziali, si fronteggiano fra loro. Kenshiro, legittimo successore della scuola di Hokuto, va in cerca dell'amata Julia che è stata rapita da Shin di Nanto; ma deve anche fronteggiare l'ambizione di Raoul, suo fratello adottivo, che intende dominare il mondo con la forza.",
+   "genres": [
+    "Animazione",
+    "Azione",
+    "Fantascienza"
+   ],
+   "cast": [
+    "Akira Kamiya",
+    "山本百合子",
+    "内海賢二",
+    "大塚周夫",
+    "Toshio Furukawa",
+    "Kaneto Shiozawa"
+   ],
+   "original_title": "北斗の拳",
+   "release_date": "1986-03-08"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-11-30"
+ },
+ "caro mondo crudele": {
+  "title": "Caro mondo crudele",
+  "url": "https://it.wikipedia.org/wiki/Caro_mondo_crudele",
+  "poster": null,
+  "director": "Niccolò Falsetti",
+  "tmdb": {
+   "id": 1508704,
+   "title": "Caro mondo crudele",
+   "url": "https://www.themoviedb.org/movie/1508704?language=it-IT",
+   "poster_path": "/npiWEX21Ne1MHldzKbgsWFIJ37i.jpg",
+   "runtime": 104,
+   "director": "Niccolò Falsetti",
+   "year": 2026,
+   "overview": "Albinia, fine anni ’90. Giovanna, una dodicenne dalla fantasia straordinaria, non si capacita di come Mirko, suo unico e migliore amico, sia potuto sparire nel nulla, lasciandola da sola fra le vessazioni dei bulli della scuola. Ha così inizio la sua avventura alla ricerca della verità. Fra un mondo di adulti che appare sempre più distante, ed il nascere di nuove e inaspettate amicizie, Giovanna si ritroverà a dover fare i conti con la realtà, segnando il suo ingresso in questo caro mondo crudele.",
+   "genres": [
+    "Dramma",
+    "Commedia"
+   ],
+   "cast": [
+    "Aurora Malianni",
+    "Tara Trocchia",
+    "Francesco Turbanti",
+    "Petra Valentini",
+    "Leonardo Baldoni",
+    "Elena Fioravanti"
+   ],
+   "original_title": "Caro mondo crudele",
+   "release_date": "2026-10-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-11-30"
  }
 }
