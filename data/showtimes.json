@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T22:12:14+01:00",
- "today": "2026-11-29",
+ "generated_at": "2026-11-30T02:50:11+01:00",
+ "today": "2026-11-30",
  "cinemas": [
   {
    "id": "ideal",
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 98,
+    "n": 79,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:26+01:00"
+    "fetched_at": "2026-11-30T02:49:24+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:28+01:00"
+    "fetched_at": "2026-11-30T02:49:26+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 81,
+    "n": 77,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:31+01:00"
+    "fetched_at": "2026-11-30T02:49:29+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:34+01:00"
+    "fetched_at": "2026-11-30T02:49:32+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:37+01:00"
+    "fetched_at": "2026-11-30T02:49:35+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:40+01:00"
+    "fetched_at": "2026-11-30T02:49:38+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:41+01:00"
+    "fetched_at": "2026-11-30T02:49:39+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:43+01:00"
+    "fetched_at": "2026-11-30T02:49:41+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 38,
+    "n": 37,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:44+01:00"
+    "fetched_at": "2026-11-30T02:49:42+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:48+01:00"
+    "fetched_at": "2026-11-30T02:49:45+01:00"
    }
   },
   {
@@ -160,11 +160,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 21,
+    "n": 16,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:52+01:00"
+    "fetched_at": "2026-11-30T02:49:48+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:53+01:00"
+    "fetched_at": "2026-11-30T02:49:50+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:11:59+01:00"
+    "fetched_at": "2026-11-30T02:49:55+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:12:02+01:00"
+    "fetched_at": "2026-11-30T02:49:59+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 19,
+    "n": 18,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:12:04+01:00"
+    "fetched_at": "2026-11-30T02:50:00+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:12:07+01:00"
+    "fetched_at": "2026-11-30T02:50:03+01:00"
    }
   },
   {
@@ -250,11 +250,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 15,
+    "n": 17,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:12:10+01:00"
+    "fetched_at": "2026-11-30T02:50:07+01:00"
    }
   },
   {
@@ -269,1319 +269,11 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-11-29T22:12:14+01:00"
+    "fetched_at": "2026-11-30T02:50:11+01:00"
    }
   }
  ],
  "showtimes": [
-  {
-   "cinema": "agnelli",
-   "film": "JE SO’ PAZZO",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "tag": ""
-  },
-  {
-   "cinema": "agnelli",
-   "film": "JE SO’ PAZZO",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "NEL SILENZIO DELLE STANZE",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "tag": "",
-   "regia": "Jérôme Bonnell"
-  },
-  {
-   "cinema": "baretti",
-   "film": "NEL SILENZIO DELLE STANZE",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Jérôme Bonnell"
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "18:15",
-   "tag": "VO"
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "20:45",
-   "tag": "VO"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "esedra",
-   "film": "L’estranea",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "tag": ""
-  },
-  {
-   "cinema": "esedra",
-   "film": "Ragione e sentimento",
-   "date": "2026-11-29",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "esedra",
-   "film": "Ragione e sentimento",
-   "date": "2026-11-29",
-   "time": "18:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-11-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-11-29",
-   "time": "18:15",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-11-29",
-   "time": "20:45",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CANTO DELLA FORESTA",
-   "date": "2026-11-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-11-29",
-   "time": "15:30",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-11-29",
-   "time": "17:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-11-29",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "tag": "VO",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "18:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "20:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "tag": "VO",
-   "room": "4"
-  },
-  {
-   "cinema": "ideal",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-11-29",
-   "time": "17:10",
-   "tag": "",
-   "room": "5",
-   "regia": "Gianni Zanasi"
-  },
-  {
-   "cinema": "ideal",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "4",
-   "regia": "Gianni Zanasi"
-  },
-  {
-   "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "tag": "",
-   "room": "3",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "17:10",
-   "tag": "",
-   "room": "3",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "19:20",
-   "tag": "",
-   "room": "3",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "15:15",
-   "tag": "",
-   "room": "1",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "18:15",
-   "tag": "",
-   "room": "1",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "tag": "",
-   "room": "1",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "ideal",
-   "film": "IL GATTO COL CAPPELLO",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "tag": "",
-   "room": "5",
-   "regia": "Alessandro Carloni, Erica Rivinoja",
-   "anno": 2026
-  },
-  {
-   "cinema": "ideal",
-   "film": "IL RUMORE DELLE COSE NUOVE",
-   "date": "2026-11-29",
-   "time": "17:35",
-   "tag": "",
-   "room": "4",
-   "regia": "Paolo Genovese"
-  },
-  {
-   "cinema": "ideal",
-   "film": "IL RUMORE DELLE COSE NUOVE",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "5",
-   "regia": "Paolo Genovese"
-  },
-  {
-   "cinema": "ideal",
-   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-   "date": "2026-11-29",
-   "time": "19:45",
-   "tag": "",
-   "room": "4",
-   "regia": "Dario Zonta, Carlo Zoratti"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "17:10",
-   "tag": "",
-   "room": "2",
-   "regia": "Ti West"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "21:35",
-   "tag": "",
-   "room": "2",
-   "regia": "Ti West"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "4",
-   "regia": "Paola Randi"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "19:25",
-   "tag": "",
-   "room": "5",
-   "regia": "Paola Randi"
-  },
-  {
-   "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "tag": "",
-   "room": "2",
-   "regia": "John Hamburg"
-  },
-  {
-   "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "19:25",
-   "tag": "",
-   "room": "2",
-   "regia": "John Hamburg"
-  },
-  {
-   "cinema": "ideal",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "3",
-   "regia": "Martin McDonagh"
-  },
-  {
-   "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "tag": "",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "tag": "",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "lux",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "20:05",
-   "tag": "",
-   "regia": "Ti West"
-  },
-  {
-   "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "14:45",
-   "tag": "",
-   "regia": "John Hamburg"
-  },
-  {
-   "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "17:20",
-   "tag": "",
-   "regia": "John Hamburg"
-  },
-  {
-   "cinema": "massimo",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "fest": "TFF",
-   "film": "A LONG WINTER",
-   "sez": "Fuori Concorso",
-   "anno": 2026,
-   "regia": "Andrew Haigh",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "fest": "TFF",
-   "film": "DIAMOND",
-   "sez": "Fuori Concorso",
-   "nota": "Prima del film, consegna del Premio Stella della Mole a Andy Garcia.",
-   "anno": 2026,
-   "regia": "Andy Garcia",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "fest": "TFF",
-   "film": "GIRL IN THE NIGHT",
-   "sez": "Concorso Lungometraggi",
-   "anno": 2026,
-   "regia": "Luka Marčetić",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "fest": "TFF",
-   "film": "IL PARADISO È UN POSTO BELLISSIMO",
-   "sez": "Zibaldone",
-   "anno": 2026,
-   "regia": "David Ambrosini",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "fest": "TFF",
-   "film": "LA RABBIA",
-   "sez": "Marilyn Monroe",
-   "nota": "Il film sarà presentato da Mara Martinoli.",
-   "anno": 1963,
-   "regia": "Pier Paolo Pasolini, Giovanni Guareschi",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "19:15",
-   "fest": "TFF",
-   "film": "LOVE, MARILYN",
-   "sez": "Marilyn Monroe",
-   "nota": "Il film sarà presentato da Piera Detassis.",
-   "anno": 2012,
-   "regia": "Love, Marilyn - I diari segreti, Liz Garbus",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "19:30",
-   "fest": "TFF",
-   "film": "L’ORA PIÙ BELLA",
-   "sez": "Concorso Lungometraggi",
-   "anno": 2026,
-   "regia": "Ernesto Maria Censori",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "21:45",
-   "fest": "TFF",
-   "film": "PARADISE",
-   "sez": "Concorso Lungometraggi",
-   "anno": 2026,
-   "regia": "Jérémy Comte",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "16:30",
-   "fest": "TFF",
-   "film": "SOME LIKE IT HOT",
-   "sez": "Marilyn Monroe",
-   "nota": "Il film sarà presentato da Paola Casella.",
-   "anno": 1959,
-   "regia": "A qualcuno piace caldo, Billy Wilder",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "fest": "TFF",
-   "film": "THE LAST DAY",
-   "sez": "Concorso Lungometraggi",
-   "anno": 2026,
-   "regia": "Rachel Rose",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "fest": "TFF",
-   "film": "THE LIBERATION",
-   "sez": "Fuori Concorso",
-   "anno": 2026,
-   "regia": "Guy Nattiv",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "22:30",
-   "fest": "TFF",
-   "film": "THE PRINCE AND THE SHOWGIRL",
-   "sez": "Marilyn Monroe",
-   "nota": "Il film sarà presentato da Alessandra De Luca.",
-   "anno": 1957,
-   "regia": "Il principe e la ballerina, Laurence Olivier",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "11:30",
-   "fest": "TFF",
-   "film": "THE SEVEN YEAR ITCH",
-   "sez": "Marilyn Monroe",
-   "anno": 1955,
-   "regia": "Quando la moglie è in vacanza, Billy Wilder",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "16:15",
-   "fest": "TFF",
-   "film": "VIVA",
-   "sez": "Zibaldone",
-   "anno": 2026,
-   "regia": "Aina Clotet",
-   "tag": ""
-  },
-  {
-   "cinema": "massimo",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "fest": "TFF",
-   "film": "WISHFUL THINKING",
-   "sez": "Fuori Concorso",
-   "anno": 2026,
-   "regia": "Graham Parkes",
-   "tag": ""
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "fest": "TFF",
-   "film": "AMOOSED: A MOOSE ODYSSEY",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Hana Nováková",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "fest": "TFF",
-   "film": "AQUÍ",
-   "sez": "Zibaldone",
-   "anno": 2026,
-   "regia": "Tiago Guedes",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "fest": "TFF",
-   "film": "CORTOMETRAGGI - PROGRAMMA 1",
-   "sez": "Concorso Cortometraggi",
-   "nota": "Cortometraggi: Blu oltremare, bianco perla e un pizzico di giallo miele, Hamerkop, Qué tú hace, Sara?, Pies al revés, (0,∞)",
-   "nofilm": true,
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "fest": "TFF",
-   "film": "COSTANERA",
-   "sez": "Zibaldone",
-   "anno": 2026,
-   "regia": "Mauro Díez Concari",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "fest": "TFF",
-   "film": "HEAT",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Jacqueline Zünd",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "09:30",
-   "fest": "TFF",
-   "film": "IL PRIMO GIORNO DI VITA DI LEONARDO REVELLI, FIGLIO UNICO",
-   "sez": "Concorso Lungometraggi",
-   "anno": 2026,
-   "regia": "Stefano Grasso",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "fest": "TFF",
-   "film": "LA BERMA",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Agustin Dominguez Cordero",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "fest": "TFF",
-   "film": "LA ILUSIÓN DE UN VERANO SIN FIN",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Alessandra Sanguinetti",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "10:00",
-   "fest": "TFF",
-   "film": "LE ANGELESSE",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Roberta Torre",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "fest": "TFF",
-   "film": "LES RAYONS ET LES OMBRES",
-   "sez": "Fuori Concorso",
-   "anno": 2026,
-   "regia": "Xavier Giannoli",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "fest": "TFF",
-   "film": "L’ESPÈCE EXPLOSIVE",
-   "sez": "Concorso Lungometraggi",
-   "anno": 2026,
-   "regia": "La specie esplosiva, Sarah Arnold",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "fest": "TFF",
-   "film": "L’ULTIMO SALTO",
-   "sez": "Zibaldone",
-   "nota": "Il film sarà presentato da Umberto Carteni e da Marco Giallini, Max Tortora, Francesco Russo e Valeria Bilello.",
-   "anno": 2026,
-   "regia": "Umberto Carteni",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "1",
-   "date": "2026-11-29",
-   "time": "12:30",
-   "fest": "TFF",
-   "film": "MARIINKA",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Pieter-Jan De Pue",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "fest": "TFF",
-   "film": "SGUARDI",
-   "sez": "Zibaldone",
-   "anno": 2026,
-   "regia": "Marco Ponti",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "3",
-   "date": "2026-11-29",
-   "time": "15:30",
-   "fest": "TFF",
-   "film": "SOMALIA",
-   "sez": "Concorso Documentari",
-   "anno": 2026,
-   "regia": "Mohamoud Hassan, Giuseppe Carrieri",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "21:45",
-   "fest": "TFF",
-   "film": "THE BLOOD COUNTESS",
-   "sez": "Fuori Concorso",
-   "nota": "Prima del film, consegna del Premio Stella della Mole a Isabelle Huppert.",
-   "anno": 2026,
-   "regia": "Ulrike Ottinger",
-   "tag": ""
-  },
-  {
-   "cinema": "romano",
-   "room": "2",
-   "date": "2026-11-29",
-   "time": "16:00",
-   "fest": "TFF",
-   "film": "UNDER THE RAIN",
-   "sez": "Zibaldone",
-   "nota": "Sub. it. Il film sarà presentato da Fabrizio Maria Cortese.",
-   "anno": 2026,
-   "regia": "Fabrizio Maria Cortese",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Godzilla Minus Zero",
-   "date": "2026-11-29",
-   "time": "11:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "15:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "17:15",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "20:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "19:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "20:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "22:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "IL GATTO COL CAPPELLO",
-   "date": "2026-11-29",
-   "time": "13:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "12:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "14:55",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "16:15",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "22:15",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "PAW Patrol - Missione Dinosauri",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "12:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "16:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "18:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "22:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "14:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "21:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "15:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "17:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Un tranquillo funerale di famiglia",
-   "date": "2026-11-29",
-   "time": "11:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Un weekend artificiale",
-   "date": "2026-11-29",
-   "time": "13:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Un weekend artificiale",
-   "date": "2026-11-29",
-   "time": "16:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "tag": "VO"
-  },
-  {
-   "cinema": "thespace",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "18:30",
-   "tag": "VO"
-  },
-  {
-   "cinema": "thespace",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "20:30",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "FJORD",
-   "date": "2026-11-29",
-   "time": "13:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "10:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "13:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "17:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "19:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "10:50",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "11:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "14:20",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "16:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "17:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "17:50",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "19:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "20:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "21:10",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-11-29",
-   "time": "22:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "IL GATTO COL CAPPELLO",
-   "date": "2026-11-29",
-   "time": "10:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "15:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "16:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "20:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-11-29",
-   "time": "21:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "MUSTANG",
-   "date": "2026-11-29",
-   "time": "18:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "11:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "14:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "16:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-11-29",
-   "time": "22:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "11:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "16:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "18:50",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-11-29",
-   "time": "21:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "11:45",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "You Can See Everything",
-   "date": "2026-11-29",
-   "time": "15:30",
-   "tag": ""
-  },
   {
    "cinema": "agnelli",
    "film": "JE SO’ PAZZO",
@@ -1857,7 +549,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "15:15",
    "tag": "",
@@ -1866,7 +558,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "18:15",
    "tag": "",
@@ -1875,7 +567,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "21:15",
    "tag": "",
@@ -1884,7 +576,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL GATTO COL CAPPELLO",
+   "film": "Il gatto col cappello",
    "date": "2026-11-30",
    "time": "15:00",
    "tag": "",
@@ -1921,7 +613,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-11-30",
    "time": "21:35",
    "tag": "",
@@ -1966,7 +658,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "18:00",
    "tag": "",
@@ -1974,7 +666,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "21:00",
    "tag": "VO",
@@ -1982,7 +674,7 @@
   },
   {
    "cinema": "lux",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-11-30",
    "time": "21:20",
    "tag": "",
@@ -2075,21 +767,21 @@
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "16:50",
    "tag": ""
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "18:50",
    "tag": ""
   },
   {
    "cinema": "massaua",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "21:15",
    "tag": ""
@@ -2131,7 +823,7 @@
   },
   {
    "cinema": "massaua",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-11-30",
    "time": "21:15",
    "tag": ""
@@ -2462,7 +1154,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "15:30",
    "tag": "",
@@ -2470,7 +1162,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "18:30",
    "tag": "",
@@ -2478,7 +1170,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-11-30",
    "time": "21:30",
    "tag": "",
@@ -2542,7 +1234,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-11-30",
    "time": "17:40",
    "tag": "",
@@ -2550,7 +1242,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-11-30",
    "time": "22:00",
    "tag": "",
@@ -2687,7 +1379,7 @@
    "date": "2026-11-30",
    "time": "10:30",
    "fest": "TFF",
-   "film": "GIRL IN THE NIGHT",
+   "film": "Girl in the Night",
    "sez": "Concorso Lungometraggi",
    "anno": 2026,
    "regia": "Luka Marčetić",
@@ -2801,6 +1493,503 @@
    "nota": "Prima del film, Abel Ferrara consegna il Premio Stella della Mole a Josh Safdie. Ingresso gratuito.",
    "anno": 2019,
    "regia": "Benny e Josh Safdie",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Godzilla Minus Zero",
+   "date": "2026-11-30",
+   "time": "11:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "15:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "17:15",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "19:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "20:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "22:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Il gatto col cappello",
+   "date": "2026-11-30",
+   "time": "13:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "12:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "14:55",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "16:15",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "22:15",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "PAW Patrol - Missione Dinosauri",
+   "date": "2026-11-30",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "12:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "16:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "18:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "22:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "12:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "14:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "21:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "15:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "17:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "21:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Un tranquillo funerale di famiglia",
+   "date": "2026-11-30",
+   "time": "11:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Un weekend artificiale",
+   "date": "2026-11-30",
+   "time": "13:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Un weekend artificiale",
+   "date": "2026-11-30",
+   "time": "16:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-11-30",
+   "time": "15:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-11-30",
+   "time": "18:30",
+   "tag": "VO"
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-11-30",
+   "time": "20:30",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "FJORD",
+   "date": "2026-11-30",
+   "time": "13:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "10:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "13:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "15:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "19:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-11-30",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "10:50",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "11:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "13:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "14:20",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "16:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "17:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "17:50",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "19:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "20:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "21:10",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-11-30",
+   "time": "22:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Il gatto col cappello",
+   "date": "2026-11-30",
+   "time": "10:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "15:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "16:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-11-30",
+   "time": "21:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "MUSTANG",
+   "date": "2026-11-30",
+   "time": "18:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "11:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "14:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "16:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-11-30",
+   "time": "22:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "11:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "16:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "18:50",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-11-30",
+   "time": "21:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "You Can See Everything",
+   "date": "2026-11-30",
+   "time": "11:45",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "You Can See Everything",
+   "date": "2026-11-30",
+   "time": "15:30",
    "tag": ""
   },
   {
@@ -3090,7 +2279,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "15:15",
    "tag": "",
@@ -3099,7 +2288,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "18:15",
    "tag": "",
@@ -3108,7 +2297,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "21:15",
    "tag": "",
@@ -3117,7 +2306,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL GATTO COL CAPPELLO",
+   "film": "Il gatto col cappello",
    "date": "2026-12-01",
    "time": "15:00",
    "tag": "",
@@ -3154,7 +2343,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-01",
    "time": "21:35",
    "tag": "",
@@ -3199,7 +2388,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "18:00",
    "tag": "",
@@ -3207,7 +2396,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "21:00",
    "tag": "",
@@ -3215,7 +2404,7 @@
   },
   {
    "cinema": "lux",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-01",
    "time": "18:30",
    "tag": "",
@@ -3223,7 +2412,7 @@
   },
   {
    "cinema": "lux",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-01",
    "time": "21:20",
    "tag": "",
@@ -3595,7 +2784,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "15:30",
    "tag": "",
@@ -3603,7 +2792,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "18:30",
    "tag": "",
@@ -3611,7 +2800,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-01",
    "time": "21:30",
    "tag": "",
@@ -3675,7 +2864,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-01",
    "time": "17:40",
    "tag": "",
@@ -3683,7 +2872,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-01",
    "time": "22:00",
    "tag": "",
@@ -4204,7 +3393,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-02",
    "time": "18:00",
    "tag": "",
@@ -4212,7 +3401,7 @@
   },
   {
    "cinema": "lux",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-02",
    "time": "21:00",
    "tag": "",
@@ -4220,7 +3409,7 @@
   },
   {
    "cinema": "lux",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-02",
    "time": "18:30",
    "tag": "",
@@ -4228,7 +3417,7 @@
   },
   {
    "cinema": "lux",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-02",
    "time": "21:20",
    "tag": "",
@@ -4573,7 +3762,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "",
@@ -4581,7 +3770,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-02",
    "time": "18:30",
    "tag": "",
@@ -4589,7 +3778,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-02",
    "time": "21:30",
    "tag": "",
@@ -4653,7 +3842,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-02",
    "time": "17:40",
    "tag": "",
@@ -4661,7 +3850,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-02",
    "time": "22:00",
    "tag": "",
@@ -4910,7 +4099,7 @@
   },
   {
    "cinema": "massimo",
-   "film": "GIRL IN THE NIGHT",
+   "film": "Girl in the Night",
    "date": "2026-12-03",
    "time": "18:00",
    "tag": "VO",
@@ -4941,6 +4130,14 @@
    "regia": "Gianni Di Gregorio"
   },
   {
+   "cinema": "baretti",
+   "film": "FATHERLAND",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "",
+   "regia": "Paweł Pawlikowski"
+  },
+  {
    "cinema": "massimo",
    "film": "Detention",
    "date": "2026-12-05",
@@ -4957,6 +4154,22 @@
    "room": "3"
   },
   {
+   "cinema": "baretti",
+   "film": "FATHERLAND",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "tag": "",
+   "regia": "Paweł Pawlikowski"
+  },
+  {
+   "cinema": "baretti",
+   "film": "FATHERLAND",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Paweł Pawlikowski"
+  },
+  {
    "cinema": "massimo",
    "film": "A Foggy Tale",
    "date": "2026-12-06",
@@ -4971,6 +4184,14 @@
    "time": "16:00",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "baretti",
+   "film": "FATHERLAND",
+   "date": "2026-12-07",
+   "time": "10:30",
+   "tag": "",
+   "regia": "Paweł Pawlikowski"
   },
   {
    "cinema": "massimo",
