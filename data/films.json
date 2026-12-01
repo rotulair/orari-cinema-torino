@@ -8067,5 +8067,250 @@
    "anno": null
   },
   "checked": "2026-12-01"
+ },
+ "club kid": {
+  "title": "CLUB KID",
+  "url": "https://it.wikipedia.org/wiki/Club_Kid",
+  "poster": null,
+  "director": "Jordan Firstman, al suo debutto alla regia di un lungometraggio",
+  "tmdb": {
+   "id": 1585239,
+   "title": "Club Kid",
+   "url": "https://www.themoviedb.org/movie/1585239?language=it-IT",
+   "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+   "runtime": 122,
+   "director": "Jordan Firstman",
+   "year": 2026,
+   "overview": "Diretto da Jordan Firstman",
+   "genres": [
+    "Commedia",
+    "Dramma"
+   ],
+   "cast": [
+    "Jordan Firstman",
+    "Reggie Absolom",
+    "Cara Delevingne",
+    "Diego Calva",
+    "Kirby Howell-Baptiste",
+    "Colleen Camp"
+   ],
+   "original_title": "Club Kid",
+   "release_date": "2026-11-04"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
+ },
+ "behemoth una vita da ricomporre": {
+  "title": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1452168,
+   "title": "Behemoth! - Una vita. Da ricomporre.",
+   "url": "https://www.themoviedb.org/movie/1452168?language=it-IT",
+   "poster_path": "/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
+   "runtime": 127,
+   "director": "Tony Gilroy",
+   "year": 2026,
+   "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+   "genres": [
+    "Musica",
+    "Dramma"
+   ],
+   "cast": [
+    "Pedro Pascal",
+    "Olivia Wilde",
+    "Eva Victor",
+    "Will Arnett",
+    "Hank Azaria",
+    "Alexa Swinton"
+   ],
+   "original_title": "Behemoth!",
+   "release_date": "2026-12-02"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Tony Gilroy",
+   "anno": null
+  },
+  "checked": "2026-12-01"
+ },
+ "kiki consegne a domicilio": {
+  "title": "KIKI - CONSEGNE A DOMICILIO",
+  "url": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a7/Kiki_-_Consegne_a_domicilio.png/250px-Kiki_-_Consegne_a_domicilio.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Hayao Miyazaki",
+  "tmdb": {
+   "id": 16859,
+   "title": "Kiki - Consegne a domicilio",
+   "url": "https://www.themoviedb.org/movie/16859?language=it-IT",
+   "poster_path": "/ybf6CGWZk98OmF2McRBd8R7CVi.jpg",
+   "runtime": 99,
+   "director": "Hayao Miyazaki",
+   "year": 1989,
+   "overview": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessari",
+   "genres": [
+    "Animazione",
+    "Famiglia",
+    "Fantasy"
+   ],
+   "cast": [
+    "Minami Takayama",
+    "Rei Sakuma",
+    "Kappei Yamaguchi",
+    "Keiko Toda",
+    "信澤三惠子",
+    "三浦浩一"
+   ],
+   "original_title": "魔女の宅急便",
+   "release_date": "1989-07-29"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
+ },
+ "il re dei re la piu grande storia mai raccontata": {
+  "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+  "url": "https://it.wikipedia.org/wiki/La_pi%C3%B9_grande_storia_mai_raccontata",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/8/8f/GrandeStoriaRaccontata.PNG/250px-GrandeStoriaRaccontata.PNG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "George Stevens",
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1181107 (2025): anno 2025 != 1965",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
+ },
+ "novembre 1963 l assassinio di j f kennedy": {
+  "title": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+  "url": "https://it.wikipedia.org/wiki/Novembre_1963_-_L%27assassinio_di_J._F._Kennedy",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/1/1f/Novembre_1963_-_L%27assassinio_di_Kennedy.jpeg/250px-Novembre_1963_-_L%27assassinio_di_Kennedy.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": null,
+  "tmdb": {
+   "id": 1287520,
+   "title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+   "url": "https://www.themoviedb.org/movie/1287520?language=it-IT",
+   "poster_path": "/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg",
+   "runtime": 120,
+   "director": "Roland Joffé",
+   "year": 2026,
+   "overview": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Dramma"
+   ],
+   "cast": [
+    "John Travolta",
+    "Robert Carlyle",
+    "Dermot Mulroney",
+    "Jefferson White",
+    "Mandy Patinkin",
+    "Thomas Fiscella"
+   ],
+   "original_title": "November 1963",
+   "release_date": "2026-11-20"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
+ },
+ "codice penale": {
+  "title": "CODICE PENALE (THE CRIMINAL CODE)",
+  "url": "https://it.wikipedia.org/wiki/Codice_penale_(film)",
+  "poster": null,
+  "director": "Howard Hawks",
+  "tmdb": {
+   "id": 42815,
+   "title": "Codice penale",
+   "url": "https://www.themoviedb.org/movie/42815?language=it-IT",
+   "poster_path": "/nshRsmnw7wpE2fsRkVrCED7uCcI.jpg",
+   "runtime": 97,
+   "director": "Howard Hawks",
+   "year": 1931,
+   "overview": null,
+   "genres": [
+    "Crime",
+    "Dramma"
+   ],
+   "cast": [
+    "Walter Huston",
+    "Phillips Holmes",
+    "Constance Cummings",
+    "Boris Karloff",
+    "DeWitt Jennings",
+    "Mary Doran"
+   ],
+   "original_title": "The Criminal Code",
+   "release_date": "1931-01-03"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
+ },
+ "i ragazzi del massacro": {
+  "title": "I RAGAZZI DEL MASSACRO",
+  "url": "https://it.wikipedia.org/wiki/I_ragazzi_del_massacro",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/8/85/I_ragazzi_del_massacro_1969.jpg/250px-I_ragazzi_del_massacro_1969.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Fernando Di Leo",
+  "tmdb": {
+   "id": 28321,
+   "title": "I ragazzi del massacro",
+   "url": "https://www.themoviedb.org/movie/28321?language=it-IT",
+   "poster_path": "/5IS3yp2Pvqa0nP8RN9hsITdE08i.jpg",
+   "runtime": 92,
+   "director": "Fernando Di Leo",
+   "year": 1969,
+   "overview": "A Milano, la giovane insegnante di una scuola serale viene brutalizzata e uccisa dai suoi allievi durante una lezione. Il commissario Duca Lamberti, cui viene affidata l'indagine e che ha fama di \"duro\", mette sotto torchio i ragazzi, scoprendo che ciascuno di essi ha problemi di disadattamento e conduce suo malgrado una vita ai margini della legalità. Guadagnatasi la fiducia di uno di essi, Lamberti si convince che il delitto nasconda una seconda e più terribile responsabilità...",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ],
+   "cast": [
+    "Pier Paolo Capponi",
+    "Nieves Navarro",
+    "Marzio Margine",
+    "Renato Lupi",
+    "Enzo Liberti",
+    "Giuliano Manetti"
+   ],
+   "original_title": "I ragazzi del massacro",
+   "release_date": "1969-11-10"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:33:49+01:00",
+ "generated_at": "2026-12-01T19:20:26+01:00",
  "today": "2026-12-01",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:32:50+01:00"
+    "fetched_at": "2026-12-01T19:19:32+01:00"
    }
   },
   {
@@ -24,12 +24,12 @@
    "site": "https://massauacityplex.it/",
    "info_url": null,
    "status": {
-    "ok": false,
+    "ok": true,
     "n": 0,
     "source": null,
-    "error": "18tickets: download fallito: https://massauacityplex.it/ (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'massauacityplex.it'. (_ssl.c:1011)>)",
+    "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:07+01:00"
+    "fetched_at": "2026-12-01T19:19:35+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 54,
+    "n": 177,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:10+01:00"
+    "fetched_at": "2026-12-01T19:19:38+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:13+01:00"
+    "fetched_at": "2026-12-01T19:19:41+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:15+01:00"
+    "fetched_at": "2026-12-01T19:19:43+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 19,
+    "n": 76,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:18+01:00"
+    "fetched_at": "2026-12-01T19:19:46+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 18,
+    "n": 76,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:19+01:00"
+    "fetched_at": "2026-12-01T19:19:48+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:21+01:00"
+    "fetched_at": "2026-12-01T19:19:49+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 25,
+    "n": 107,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:22+01:00"
+    "fetched_at": "2026-12-01T19:19:51+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:25+01:00"
+    "fetched_at": "2026-12-01T19:19:57+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:29+01:00"
+    "fetched_at": "2026-12-01T19:20:01+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:31+01:00"
+    "fetched_at": "2026-12-01T19:20:04+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:34+01:00"
+    "fetched_at": "2026-12-01T19:20:09+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:38+01:00"
+    "fetched_at": "2026-12-01T19:20:13+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 12,
+    "n": 52,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:39+01:00"
+    "fetched_at": "2026-12-01T19:20:15+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:41+01:00"
+    "fetched_at": "2026-12-01T19:20:18+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:44+01:00"
+    "fetched_at": "2026-12-01T19:20:22+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-01T15:33:48+01:00"
+    "fetched_at": "2026-12-01T19:20:25+01:00"
    }
   }
  ],
@@ -325,13 +325,6 @@
    "cinema": "duegiardini",
    "film": "Il fuoco che ti porti dentro",
    "date": "2026-12-01",
-   "time": "16:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-01",
    "time": "18:30",
    "tag": "Ombrerosse"
   },
@@ -341,27 +334,6 @@
    "date": "2026-12-01",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-01",
-   "time": "16:00",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-01",
-   "time": "18:15",
-   "tag": "Grande"
   },
   {
    "cinema": "eliseo",
@@ -374,29 +346,8 @@
    "cinema": "eliseo",
    "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
    "date": "2026-12-01",
-   "time": "15:45",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-01",
-   "time": "18:20",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-01",
    "time": "21:00",
    "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-01",
-   "time": "16:00",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -645,7 +596,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "19:25",
    "tag": "",
@@ -695,7 +646,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "18:15",
    "tag": "",
@@ -703,32 +654,11 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "21:10",
    "tag": "",
    "regia": "John Hamburg"
-  },
-  {
-   "cinema": "marx",
-   "film": "DIO RIDE",
-   "date": "2026-12-01",
-   "time": "16:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-01",
-   "time": "16:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-01",
-   "time": "18:15",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -764,13 +694,6 @@
    "date": "2026-12-01",
    "time": "18:45",
    "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-01",
-   "time": "16:30",
-   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -949,33 +872,9 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-01",
-   "time": "18:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-01",
    "time": "20:45",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-01",
-   "time": "16:15",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -997,14 +896,6 @@
    "cinema": "nazionale",
    "film": "LOOK BACK",
    "date": "2026-12-01",
-   "time": "16:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LOOK BACK",
-   "date": "2026-12-01",
    "time": "18:30",
    "tag": "",
    "room": "4"
@@ -1021,14 +912,6 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-12-01",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-01",
    "time": "18:30",
    "tag": "",
    "room": "2"
@@ -1043,59 +926,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-01",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
    "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-01",
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL RUMORE DELLE COSE NUOVE",
-   "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
   },
   {
    "cinema": "reposi",
@@ -1115,15 +950,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
-   "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "20:00",
    "tag": "",
@@ -1131,19 +958,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "22:00",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1157,29 +976,13 @@
    "cinema": "reposi",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-01",
    "time": "22:00",
    "tag": "",
    "room": "5"
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER",
-   "date": "2026-12-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "19:55",
    "tag": "",
@@ -1187,7 +990,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "22:00",
    "tag": "",
@@ -1453,28 +1256,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "14:55",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "18:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "20:35",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "22:40",
    "tag": ""
@@ -1523,28 +1326,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "16:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "19:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "21:30",
    "tag": ""
@@ -1677,28 +1480,28 @@
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "14:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "19:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-01",
    "time": "21:40",
    "tag": ""
@@ -1740,28 +1543,28 @@
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "16:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "18:50",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "19:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-01",
    "time": "21:50",
    "tag": ""
@@ -2190,7 +1993,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "15:00",
    "tag": "",
@@ -2199,7 +2002,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "19:25",
    "tag": "",
@@ -2249,7 +2052,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "18:15",
    "tag": "",
@@ -2257,7 +2060,7 @@
   },
   {
    "cinema": "lux",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "21:10",
    "tag": "",
@@ -2618,7 +2421,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "",
@@ -2626,7 +2429,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
    "time": "20:00",
    "tag": "",
@@ -2634,7 +2437,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
    "time": "22:00",
    "tag": "",
@@ -2666,7 +2469,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "15:30",
    "tag": "",
@@ -2674,7 +2477,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "19:55",
    "tag": "",
@@ -2682,7 +2485,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
    "time": "22:00",
    "tag": "",
@@ -2882,8 +2685,114 @@
    "tag": ""
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "20:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-03",
    "time": "18:30",
    "tag": "",
@@ -2892,7 +2801,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-03",
    "time": "21:30",
    "tag": "",
@@ -3013,7 +2922,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-03",
    "time": "19:20",
    "tag": "",
@@ -3037,6 +2946,69 @@
    "tag": "",
    "room": "2",
    "regia": "Pat Casey"
+  },
+  {
+   "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-03",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-03",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-03",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-03",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "20:45",
+   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -3095,6 +3067,255 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-03",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-03",
+   "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-03",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-03",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-03",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-03",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-03",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-03",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-03",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "baretti",
    "film": "NEL SILENZIO DELLE STANZE",
    "date": "2026-12-04",
@@ -3103,8 +3324,114 @@
    "regia": "Jérôme Bonnell"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "20:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-04",
    "time": "18:30",
    "tag": "",
@@ -3113,7 +3440,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-04",
    "time": "21:30",
    "tag": "",
@@ -3233,7 +3560,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-04",
    "time": "19:20",
    "tag": "",
@@ -3257,6 +3584,69 @@
    "tag": "",
    "room": "2",
    "regia": "Pat Casey"
+  },
+  {
+   "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-04",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-04",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-04",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "20:45",
+   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -3315,6 +3705,255 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-04",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-04",
+   "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-04",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-04",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-04",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-04",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-04",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-04",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-04",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "baretti",
    "film": "COME TI MUOVI, SBAGLI",
    "date": "2026-12-05",
@@ -3331,8 +3970,114 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-05",
    "time": "18:30",
    "tag": "",
@@ -3341,7 +4086,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-05",
    "time": "21:30",
    "tag": "",
@@ -3471,7 +4216,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-05",
    "time": "19:20",
    "tag": "",
@@ -3495,6 +4240,69 @@
    "tag": "",
    "room": "2",
    "regia": "Pat Casey"
+  },
+  {
+   "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-05",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-05",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-05",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -3561,6 +4369,255 @@
    "room": "3"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-05",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-05",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-05",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-05",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-05",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-05",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-05",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-05",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-06",
@@ -3591,8 +4648,114 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "20:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-06",
    "time": "18:30",
    "tag": "",
@@ -3601,7 +4764,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-06",
    "time": "21:30",
    "tag": "",
@@ -3731,7 +4894,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-06",
    "time": "19:20",
    "tag": "",
@@ -3755,6 +4918,69 @@
    "tag": "",
    "room": "2",
    "regia": "Pat Casey"
+  },
+  {
+   "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-06",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-06",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "20:45",
+   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -3821,6 +5047,289 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "CODICE PENALE (THE CRIMINAL CODE)",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "tag": "",
+   "room": "1",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I RAGAZZI DEL MASSACRO",
+   "date": "2026-12-06",
+   "time": "10:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "tag": "",
+   "room": "3",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-06",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-06",
+   "time": "09:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-06",
+   "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-06",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-06",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-06",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-06",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-06",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-06",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-06",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-06",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-06",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-07",
@@ -3836,8 +5345,114 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "20:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-07",
    "time": "21:30",
    "tag": "",
@@ -3977,7 +5592,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-07",
    "time": "19:20",
    "tag": "",
@@ -4001,6 +5616,69 @@
    "tag": "",
    "room": "2",
    "regia": "Pat Casey"
+  },
+  {
+   "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-07",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-07",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-07",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "20:45",
+   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -4067,11 +5745,338 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-07",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-07",
+   "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-07",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-07",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-07",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-07",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-07",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-07",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-07",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-07",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-07",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-07",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-07",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-07",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-08",
    "time": "21:00",
    "tag": ""
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-08",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-08",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "tag": "Grande"
   },
   {
    "cinema": "eliseo",
@@ -4081,8 +6086,29 @@
    "tag": "Grande"
   },
   {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
    "cinema": "ideal",
-   "film": "BEHEMOT! UNA VITA. DA RICOMPORRE.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-08",
    "time": "21:30",
    "tag": "",
@@ -4222,7 +6248,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-08",
    "time": "19:20",
    "tag": "",
@@ -4249,9 +6275,65 @@
   },
   {
    "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-08",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-08",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-08",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-08",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-08",
    "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-08",
+   "time": "21:15",
    "tag": "Groucho"
   },
   {
@@ -4328,6 +6410,80 @@
   },
   {
    "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-08",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-08",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-08",
    "time": "20:45",
@@ -4335,11 +6491,347 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-08",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-08",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-08",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-08",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-08",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-08",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-08",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-08",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-08",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-08",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-08",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-08",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-09",
    "time": "21:00",
    "tag": ""
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "VO",
+   "hall": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "16:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "21:15",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "18:15",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "16:15",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "20:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "marx",
+   "film": "DIO RIDE",
+   "date": "2026-12-09",
+   "time": "18:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "16:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "21:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "16:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "20:45",
+   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -4388,6 +6880,255 @@
    "time": "20:30",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "tag": "",
+   "room": "2",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "KIKI - CONSEGNE A DOMICILIO",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "tag": "",
+   "room": "4",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "16:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-09",
+   "time": "20:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-09",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-09",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+   "date": "2026-12-09",
+   "time": "17:40",
+   "tag": "Sala 5 EVENTO"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-09",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-09",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-09",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-09",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-09",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-09",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
   },
   {
    "cinema": "massimo",
