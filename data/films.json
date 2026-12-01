@@ -2835,7 +2835,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "la terra della grande promessa": {
   "title": "La terra della grande promessa",
@@ -2964,7 +2964,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "i dannati di varsavia": {
   "title": "I dannati di Varsavia",
@@ -3558,12 +3558,12 @@
   "tmdb": null,
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1669088 (None): titolo diverso (somiglianza 0.48: 'Gojira: sur la route' / 'Gojira: sur la route'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.32: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.40: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.43: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.34: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017')",
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks'); TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016'); TMDB scartato id 1676006 (2007): titolo diverso (somiglianza 0.38: 'GOJIRA Radio Rebellion 2007' / 'GOJIRA Radio Rebellion 2007')",
   "ref": {
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "gojira il re dei mostri": {
   "title": "Gojira il re dei mostri",
@@ -3807,7 +3807,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "prima visione": {
   "title": "Prima visione",
@@ -3817,12 +3817,12 @@
   "tmdb": null,
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.67: 'Prima visione con la morte' / 'Midnight Matinee')",
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')",
   "ref": {
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "il viaggio di arlo": {
   "title": "Il viaggio di Arlo",
@@ -3871,27 +3871,52 @@
   "tmdb": null,
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 682153 (2020): titolo diverso (somiglianza 0.42: 'Doraemon: Il film - Nobita e il nuovo dinosauro' / '映画ドラえもん のび太の新恐竜'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.50: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦'); TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.52: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 70841 (2006): titolo diverso (somiglianza 0.48: 'Doraemon: Il film - Il dinosauro di Nobita' / '映画ドラえもん のび太の恐竜2006')",
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 682153 (2020): titolo diverso (somiglianza 0.45: 'Doraemon: Il film - Nobita e il nuovo dinosauro' / '映画ドラえもん のび太の新恐竜'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦'); TMDB scartato id 728754 (2020): nessun riscontro e uscita 2020 non recente",
   "ref": {
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "scooby doo e la leggenda del fantosauro": {
   "title": "Scooby Doo e la leggenda del Fantosauro",
-  "url": null,
-  "poster": null,
-  "director": null,
-  "tmdb": null,
+  "url": "https://it.wikipedia.org/wiki/Scooby_Doo_e_la_leggenda_del_Fantosauro",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a1/Scooby_Doo%21_Legend_Of_The_Phantosaur.jpeg/250px-Scooby_Doo%21_Legend_Of_The_Phantosaur.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Ethan Spaulding",
+  "tmdb": {
+   "id": 67900,
+   "title": "Scooby-Doo! e la leggenda del Fantosauro",
+   "url": "https://www.themoviedb.org/movie/67900?language=it-IT",
+   "poster_path": "/j4lRZo9lJO0zlsuzJvYmjadAak0.jpg",
+   "runtime": 75,
+   "director": "Ethan Spaulding",
+   "year": 2011,
+   "overview": "Scooby-Doo e la sua banda a caccia di un fanstasma della Preistoria! Allaciate le cinture di sicurezza e godetevi questa nuova misteriosa avventura!",
+   "genres": [
+    "Animazione",
+    "Mistero",
+    "Commedia",
+    "Famiglia"
+   ],
+   "cast": [
+    "Frank Welker",
+    "Mindy Cohn",
+    "Grey DeLisle",
+    "Matthew Lillard",
+    "Cathy Cavadini",
+    "John DiMaggio"
+   ],
+   "original_title": "Scooby-Doo! Legend of the Phantosaur",
+   "release_date": "2011-09-03"
+  },
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 67900 (2011): nessun riscontro e uscita 2011 non recente",
+  "why": null,
   "ref": {
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "die bleierne zeit": {
   "title": "DIE BLEIERNE ZEIT",
