@@ -8052,5 +8052,20 @@
    "anno": null
   },
   "checked": "2026-11-30"
+ },
+ "durata": {
+  "title": "Durata:",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1591054 (2017): titolo diverso (somiglianza 0.30: 'Canto alla durata: Omaggio a Peter Handke' / 'Canto alla durata: Omaggio a Peter Handke'); TMDB scartato id 978495 (2017): titolo diverso (somiglianza 0.30: 'Fragmente de scurta durata cu surori' / 'Fragmente de scurta durata cu surori'); TMDB scartato id 1420828 (1974): titolo diverso (somiglianza 0.69: 'Durata zilei' / 'Durata zilei'); TMDB scartato id 1461425 (None): nessun riscontro e uscita ? non recente",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-01"
  }
 }
