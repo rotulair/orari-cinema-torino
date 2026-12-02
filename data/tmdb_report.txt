@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-02: 101 film con dati TMDB, 18 senza.
+Report TMDB del 2026-12-02: 100 film con dati TMDB, 18 senza.
 
 - Alice nel paese dei coloni  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film

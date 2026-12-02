@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:15:38+01:00",
+ "generated_at": "2026-12-02T23:16:10+01:00",
  "today": "2026-12-02",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:14:53+01:00"
+    "fetched_at": "2026-12-02T23:15:19+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:14:56+01:00"
+    "fetched_at": "2026-12-02T23:15:22+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 160,
+    "n": 153,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:14:58+01:00"
+    "fetched_at": "2026-12-02T23:15:25+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:01+01:00"
+    "fetched_at": "2026-12-02T23:15:28+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:03+01:00"
+    "fetched_at": "2026-12-02T23:15:30+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 67,
+    "n": 63,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:06+01:00"
+    "fetched_at": "2026-12-02T23:15:33+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 68,
+    "n": 64,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:07+01:00"
+    "fetched_at": "2026-12-02T23:15:35+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:09+01:00"
+    "fetched_at": "2026-12-02T23:15:36+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 95,
+    "n": 88,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:10+01:00"
+    "fetched_at": "2026-12-02T23:15:38+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:14+01:00"
+    "fetched_at": "2026-12-02T23:15:42+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:16+01:00"
+    "fetched_at": "2026-12-02T23:15:46+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 4,
+    "n": 32,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:18+01:00"
+    "fetched_at": "2026-12-02T23:15:49+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:23+01:00"
+    "fetched_at": "2026-12-02T23:15:54+01:00"
    }
   },
   {
@@ -205,11 +205,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 77,
+    "n": 84,
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:26+01:00"
+    "fetched_at": "2026-12-02T23:15:58+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 43,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:27+01:00"
+    "fetched_at": "2026-12-02T23:15:59+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:30+01:00"
+    "fetched_at": "2026-12-02T23:16:02+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:34+01:00"
+    "fetched_at": "2026-12-02T23:16:06+01:00"
    }
   },
   {
@@ -269,117 +269,11 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T19:15:37+01:00"
+    "fetched_at": "2026-12-02T23:16:09+01:00"
    }
   }
  ],
  "showtimes": [
-  {
-   "cinema": "centrale",
-   "film": "IL CANTO DELLA FORESTA",
-   "date": "2026-12-02",
-   "time": "19:45",
-   "tag": "",
-   "regia": "Vincent Munier",
-   "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-02",
-   "time": "15:00",
-   "tag": "",
-   "regia": "Andrew Patterson",
-   "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "LA FURIA",
-   "date": "2026-12-02",
-   "time": "21:30",
-   "tag": "",
-   "regia": "Gemma Blasco",
-   "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
-   "date": "2026-12-02",
-   "time": "17:25",
-   "tag": "",
-   "regia": "Jirí Mádl",
-   "anno": 2026
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "18:15",
-   "tag": "VO"
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "20:45",
-   "tag": "VO"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-02",
-   "time": "21:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-   "date": "2026-12-02",
-   "time": "21:00",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-02",
-   "time": "21:15",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-02",
-   "time": "21:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "18:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "20:50",
-   "tag": "Blu"
-  },
   {
    "cinema": "esedra",
    "film": "Il sentiero azzurro",
@@ -393,94 +287,6 @@
    "date": "2026-12-02",
    "time": "21:15",
    "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-02",
-   "time": "18:15",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-02",
-   "time": "20:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-02",
-   "time": "20:45",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CANTO DELLA FORESTA",
-   "date": "2026-12-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-02",
-   "time": "15:30",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-02",
-   "time": "17:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-02",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-02",
-   "time": "21:00",
-   "tag": "VO",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "18:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "21:15",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "ideal",
@@ -695,27 +501,6 @@
    "regia": "John Hamburg"
   },
   {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-02",
-   "time": "20:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-   "date": "2026-12-02",
-   "time": "21:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "Mustang",
-   "date": "2026-12-02",
-   "time": "18:45",
-   "tag": "Groucho"
-  },
-  {
    "cinema": "massimo",
    "room": "3",
    "date": "2026-12-02",
@@ -881,118 +666,6 @@
    "anno": 2026,
    "regia": "Yan Lanouette Turgeon",
    "tag": ""
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-02",
-   "time": "20:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-02",
-   "time": "20:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA GRADIVA",
-   "date": "2026-12-02",
-   "time": "18:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LOOK BACK",
-   "date": "2026-12-02",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "Mustang",
-   "date": "2026-12-02",
-   "time": "21:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "18:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-02",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-02",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Ken il guerriero - Il film",
-   "date": "2026-12-02",
-   "time": "19:50",
-   "tag": "Sala 5 EVENTO",
-   "rer": true
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-02",
-   "time": "20:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-02",
-   "time": "22:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-02",
-   "time": "22:00",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-02",
-   "time": "19:55",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-02",
-   "time": "22:00",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
@@ -1580,6 +1253,54 @@
    "tag": ""
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-03",
+   "time": "17:25",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-03",
+   "time": "19:10",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-03",
+   "time": "15:00",
+   "tag": "ITA",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-03",
@@ -1684,6 +1405,102 @@
    "date": "2026-12-03",
    "time": "21:15",
    "tag": "Blu"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-03",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-03",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-03",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -2289,6 +2106,63 @@
    "regia": "Jérôme Bonnell"
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-04",
+   "time": "21:45",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "tag": "VO",
+   "regia": "Andrew Patterson",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-04",
+   "time": "15:00",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-04",
+   "time": "19:25",
+   "tag": "VO",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-04",
@@ -2400,6 +2274,102 @@
    "date": "2026-12-04",
    "time": "21:15",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-04",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -2682,7 +2652,7 @@
    "date": "2026-12-04",
    "time": "15:45",
    "tag": "",
-   "room": "3"
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -2714,7 +2684,7 @@
    "date": "2026-12-04",
    "time": "18:45",
    "tag": "",
-   "room": "4"
+   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -2722,7 +2692,7 @@
    "date": "2026-12-04",
    "time": "15:30",
    "tag": "",
-   "room": "4"
+   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -2730,7 +2700,7 @@
    "date": "2026-12-04",
    "time": "21:00",
    "tag": "",
-   "room": "4"
+   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -2760,9 +2730,9 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-12-04",
-   "time": "18:45",
+   "time": "18:46",
    "tag": "",
-   "room": "3"
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -2770,7 +2740,7 @@
    "date": "2026-12-04",
    "time": "21:30",
    "tag": "",
-   "room": "3"
+   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -3012,6 +2982,81 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-05",
+   "time": "17:20",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-05",
+   "time": "19:05",
+   "tag": "VO",
+   "regia": "Andrew Patterson",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-05",
+   "time": "15:20",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA GABBIANELLA E IL GATTO",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "tag": "",
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "tag": "ITA",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "tag": "VO",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-05",
@@ -3137,6 +3182,102 @@
    "date": "2026-12-05",
    "time": "18:30",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-05",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -3781,6 +3922,72 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-06",
+   "time": "17:30",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "tag": "ITA",
+   "regia": "Andrew Patterson",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-06",
+   "time": "19:15",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-06",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-06",
@@ -3906,6 +4113,102 @@
    "date": "2026-12-06",
    "time": "18:30",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-06",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-06",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -4567,6 +4870,63 @@
    "regia": "Paweł Pawlikowski"
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-07",
+   "time": "19:45",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-07",
+   "time": "17:20",
+   "tag": "VO",
+   "regia": "Andrew Patterson",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-07",
+   "time": "21:30",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-07",
+   "time": "15:00",
+   "tag": "ITA",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-07",
@@ -4678,6 +5038,102 @@
    "date": "2026-12-07",
    "time": "21:15",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-07",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -5300,6 +5756,81 @@
    "tag": ""
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-08",
+   "time": "13:00",
+   "tag": "ITA",
+   "regia": "Andrew Patterson",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA GABBIANELLA E IL GATTO",
+   "date": "2026-12-08",
+   "time": "11:00",
+   "tag": "",
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA GABBIANELLA E IL GATTO",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-08",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-08",
@@ -5418,6 +5949,102 @@
    "date": "2026-12-08",
    "time": "16:00",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-08",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-08",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -5627,13 +6254,6 @@
    "date": "2026-12-08",
    "time": "21:15",
    "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "16:15",
-   "tag": "Groucho"
   },
   {
    "cinema": "marx",
@@ -6048,6 +6668,63 @@
    "tag": ""
   },
   {
+   "cinema": "centrale",
+   "film": "IL CANTO DELLA FORESTA",
+   "date": "2026-12-09",
+   "time": "15:00",
+   "tag": "",
+   "regia": "Vincent Munier",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-09",
+   "time": "18:45",
+   "tag": "VO",
+   "regia": "Andrew Patterson",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA FURIA",
+   "date": "2026-12-09",
+   "time": "16:45",
+   "tag": "",
+   "regia": "Gemma Blasco",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
+   "date": "2026-12-09",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Jirí Mádl",
+   "anno": 2026
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-09",
@@ -6152,6 +6829,102 @@
    "date": "2026-12-09",
    "time": "21:15",
    "tag": "Blu"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-09",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-09",
+   "time": "18:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-09",
+   "time": "21:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "marx",

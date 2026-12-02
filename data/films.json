@@ -8478,5 +8478,43 @@
    "anno": null
   },
   "checked": "2026-12-02"
+ },
+ "la gabbianella e il gatto": {
+  "title": "LA GABBIANELLA E IL GATTO",
+  "url": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/0/04/La_gabbianella_e_il_gatto.png/250px-La_gabbianella_e_il_gatto.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Enzo D'Alò, direttamente",
+  "tmdb": {
+   "id": 49992,
+   "title": "La gabbianella e il gatto",
+   "url": "https://www.themoviedb.org/movie/49992?language=it-IT",
+   "poster_path": "/asxZY6vnrbHx3QF5FeaAgUqiXTM.jpg",
+   "runtime": 75,
+   "director": "Enzo D'Alò",
+   "year": 1998,
+   "overview": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
+   "genres": [
+    "Famiglia",
+    "Animazione"
+   ],
+   "cast": [
+    "Carlo Verdone",
+    "Antonio Albanese",
+    "Melba Ruffo",
+    "Sofia Baratta",
+    "Veronica Puccio",
+    "Domitilla D'Amico"
+   ],
+   "original_title": "La gabbianella e il gatto",
+   "release_date": "1998-12-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  "checked": "2026-12-02"
  }
 }
