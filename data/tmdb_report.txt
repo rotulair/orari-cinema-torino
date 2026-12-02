@@ -1,6 +1,6 @@
-Report TMDB del 2026-12-01: 113 film con dati TMDB, 18 senza.
+Report TMDB del 2026-12-02: 98 film con dati TMDB, 17 senza.
 
-- Alice nel paese dei coloni  [regia dichiarata: Yanis Mhamdi; anno: 2026; Wikipedia: no]
+- Alice nel paese dei coloni  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - CIAU CINE  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
@@ -19,11 +19,9 @@ Report TMDB del 2026-12-01: 113 film con dati TMDB, 18 senza.
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - LA FURIA  [regia dichiarata: Gemma Blasco; anno: 2025; Wikipedia: no]
-    motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 389 (1957): titolo diverso (somiglianza 0.40: 'La parola ai giurati' / '12 Angry Men'); TMDB scartato id 76341 (2015): titolo diverso (somiglianza 0.36: 'Mad Max: Fury Road' / 'Mad Max: Fury Road'); TMDB scartato id 637649 (2021): titolo diverso (somiglianza 0.48: 'La furia di un uomo - Wrath of Man' / 'Wrath of Man'); TMDB scartato id 580489 (2021): titolo diverso (somiglianza 0.33: 'Venom - La furia di Carnage' / 'Venom: Let There Be Carnage'); TMDB scartato id 594767 (2023): titolo diverso (somiglianza 0.42: 'Shazam! Furia degli dei' / 'Shazam! Fury of the Gods')
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 76341 (2015): titolo diverso (somiglianza 0.40: 'Mad Max: Fury Road' / 'Mad Max: Fury Road'); TMDB scartato id 389 (1957): titolo diverso (somiglianza 0.43: 'La parola ai giurati' / '12 Angry Men'); TMDB scartato id 637649 (2021): titolo diverso (somiglianza 0.54: 'La furia di un uomo - Wrath of Man' / 'Wrath of Man'); TMDB scartato id 580489 (2021): titolo diverso (somiglianza 0.36: 'Venom - La furia di Carnage' / 'Venom: Let There Be Carnage'); TMDB scartato id 594767 (2023): titolo diverso (somiglianza 0.43: 'Shazam! Furia degli dei' / 'Shazam! Fury of the Gods')
 - Novecento Atto II  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
-- PARADISE  [regia dichiarata: Jérémy Comte; anno: 2026; Wikipedia: no]
-    motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1231623 (2024): titolo diverso (somiglianza 0.40: 'A Christmas Castle Proposal: A Royal in Paradise 2' / 'A Christmas Castle Proposal: A Royal in Paradise 2'); TMDB scartato id 1492 (1992): titolo diverso (somiglianza 0.48: '1492 - La conquista del paradiso' / '1492: Conquest of Paradise'); TMDB scartato id 800939 (2022): titolo diverso (somiglianza 0.62: 'Ticket to Paradise' / 'Ticket to Paradise'); TMDB scartato id 939979 (2022): titolo diverso (somiglianza 0.67: 'Paradise Highway' / 'Paradise Highway'); TMDB scartato id 30347 (2006): titolo diverso (somiglianza 0.67: 'Missing - Dispersa' / 'Jesse Stone: Death in Paradise')
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
 - RADIO PRAGA – LE ONDE DELLA LIBERTA’  [regia dichiarata: Jirí Mádl; anno: 2026; Wikipedia: no]
@@ -31,7 +29,7 @@ Report TMDB del 2026-12-01: 113 film con dati TMDB, 18 senza.
 - Ragazzi al cinema  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - SUGAR  [regia dichiarata: Amira Duynhouwer; anno: 2026; Wikipedia: no]
-    motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1710886 (2026): titolo diverso (somiglianza 0.62: 'Sugar Mommy' / 'Sugar Mommy'); TMDB scartato id 1815447 (2026): titolo diverso (somiglianza 0.42: 'My Son’s Sugar Mama' / 'My Son’s Sugar Mama'); TMDB scartato id 1101401 (2024): titolo diverso (somiglianza 0.67: 'Sugar Baby' / 'Sugar Baby'); TMDB scartato id 1484708 (2026): titolo diverso (somiglianza 0.62: 'Sugar Beach' / 'Sugar Beach'); TMDB scartato id 1627985 (2026): titolo diverso (somiglianza 0.25: 'Sugar & Vice: A Hannah Swensen Mystery' / 'Sugar & Vice: A Hannah Swensen Mystery')
+    motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1710886 (2026): titolo diverso (somiglianza 0.65: 'Sugar Mommy' / 'Sugar Mommy'); TMDB scartato id 1815447 (2026): titolo diverso (somiglianza 0.48: 'My Son’s Sugar Mama' / 'My Son’s Sugar Mama'); TMDB scartato id 1101401 (2024): titolo diverso (somiglianza 0.69: 'Sugar Baby' / 'Sugar Baby'); TMDB scartato id 1627985 (2026): titolo diverso (somiglianza 0.27: 'Sugar & Vice: A Hannah Swensen Mystery' / 'Sugar & Vice: A Hannah Swensen Mystery'); TMDB scartato id 1484708 (2026): titolo diverso (somiglianza 0.65: 'Sugar Beach' / 'Sugar Beach')
 - Tavola rotonda  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 19957 (1953): titolo diverso (somiglianza 0.64: 'I cavalieri della tavola rotonda' / 'Knights of the Round Table'); TMDB scartato id 124057 (1995): titolo diverso (somiglianza 0.67: 'I ragazzi della Tavola Rotonda' / 'Kids of the Round Table'); TMDB scartato id 65596 (1979): titolo diverso (somiglianza 0.64: 'Un astronauta alla tavola rotonda' / 'Unidentified Flying Oddball')
 - UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14  [regia dichiarata: Pat Casey; anno: -; Wikipedia: no]
