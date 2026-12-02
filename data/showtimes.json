@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:32:00+01:00",
+ "generated_at": "2026-12-02T11:51:21+01:00",
  "today": "2026-12-02",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:12+01:00"
+    "fetched_at": "2026-12-02T11:50:37+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:14+01:00"
+    "fetched_at": "2026-12-02T11:50:39+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:17+01:00"
+    "fetched_at": "2026-12-02T11:50:41+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 24,
+    "n": 25,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:20+01:00"
+    "fetched_at": "2026-12-02T11:50:43+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 32,
+    "n": 31,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:23+01:00"
+    "fetched_at": "2026-12-02T11:50:46+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:25+01:00"
+    "fetched_at": "2026-12-02T11:50:48+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 71,
+    "n": 72,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:27+01:00"
+    "fetched_at": "2026-12-02T11:50:50+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:28+01:00"
+    "fetched_at": "2026-12-02T11:50:51+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:30+01:00"
+    "fetched_at": "2026-12-02T11:50:53+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:34+01:00"
+    "fetched_at": "2026-12-02T11:50:56+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:37+01:00"
+    "fetched_at": "2026-12-02T11:50:59+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 6,
+    "n": 4,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:39+01:00"
+    "fetched_at": "2026-12-02T11:51:01+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:44+01:00"
+    "fetched_at": "2026-12-02T11:51:05+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:48+01:00"
+    "fetched_at": "2026-12-02T11:51:08+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:49+01:00"
+    "fetched_at": "2026-12-02T11:51:10+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:52+01:00"
+    "fetched_at": "2026-12-02T11:51:12+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:31:55+01:00"
+    "fetched_at": "2026-12-02T11:51:16+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-02T07:32:00+01:00"
+    "fetched_at": "2026-12-02T11:51:20+01:00"
    }
   }
  ],
@@ -297,7 +297,7 @@
    "film": "LA FURIA",
    "date": "2026-12-02",
    "time": "21:30",
-   "tag": "VO",
+   "tag": "",
    "regia": "Gemma Blasco",
    "anno": 2025
   },
@@ -306,7 +306,7 @@
    "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
    "date": "2026-12-02",
    "time": "17:25",
-   "tag": "VO",
+   "tag": "",
    "regia": "Jirí Mádl",
    "anno": 2026
   },
@@ -776,6 +776,13 @@
    "film": "E' ANDATA COSI'",
    "date": "2026-12-02",
    "time": "20:30",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "L'ULTIMA MISSIONE: PROJECT HAIL MARY",
+   "date": "2026-12-02",
+   "time": "11:45",
    "tag": "Chico"
   },
   {
@@ -1377,6 +1384,13 @@
   },
   {
    "cinema": "thespace",
+   "film": "BUDDY",
+   "date": "2026-12-02",
+   "time": "22:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-02",
    "time": "14:30",
@@ -1393,7 +1407,7 @@
    "cinema": "thespace",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-02",
-   "time": "18:50",
+   "time": "19:00",
    "tag": ""
   },
   {
@@ -1421,6 +1435,13 @@
    "cinema": "thespace",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
+   "time": "18:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-02",
    "time": "20:50",
    "tag": ""
   },
@@ -1428,35 +1449,35 @@
    "cinema": "thespace",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
-   "time": "21:45",
+   "time": "21:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Ken il guerriero - Il film",
    "date": "2026-12-02",
-   "time": "18:30",
+   "time": "18:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
-   "time": "14:55",
+   "time": "14:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
-   "time": "18:10",
+   "time": "17:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
-   "time": "20:35",
+   "time": "19:35",
    "tag": ""
   },
   {
@@ -1470,63 +1491,49 @@
    "cinema": "thespace",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-02",
-   "time": "15:20",
+   "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-02",
-   "time": "21:15",
+   "time": "16:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-02",
-   "time": "15:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-02",
-   "time": "16:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-02",
-   "time": "19:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-02",
    "time": "22:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "SE DOMANI NON TORNO",
    "date": "2026-12-02",
-   "time": "14:00",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-02",
+   "time": "19:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
-   "time": "16:25",
+   "time": "14:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-02",
-   "time": "19:05",
+   "time": "16:20",
    "tag": ""
   },
   {
@@ -1538,16 +1545,23 @@
   },
   {
    "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-02",
+   "time": "22:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
    "film": "Un weekend artificiale",
    "date": "2026-12-02",
-   "time": "14:00",
+   "time": "14:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "FJORD",
    "date": "2026-12-02",
-   "time": "15:00",
+   "time": "15:20",
    "tag": ""
   },
   {
@@ -1576,6 +1590,13 @@
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-02",
    "time": "17:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-02",
+   "time": "18:30",
    "tag": ""
   },
   {
@@ -1624,7 +1645,7 @@
    "cinema": "uci",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-02",
-   "time": "18:00",
+   "time": "17:50",
    "tag": ""
   },
   {
@@ -1652,13 +1673,6 @@
    "cinema": "uci",
    "film": "Ken il guerriero - Il film",
    "date": "2026-12-02",
-   "time": "18:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Ken il guerriero - Il film",
-   "date": "2026-12-02",
    "time": "21:10",
    "tag": ""
   },
@@ -1666,14 +1680,14 @@
    "cinema": "uci",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
-   "time": "14:50",
+   "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-02",
-   "time": "17:20",
+   "time": "16:50",
    "tag": ""
   },
   {
@@ -1708,7 +1722,7 @@
    "cinema": "uci",
    "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-02",
-   "time": "19:45",
+   "time": "19:20",
    "tag": ""
   },
   {
@@ -1722,7 +1736,7 @@
    "cinema": "uci",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-02",
-   "time": "15:30",
+   "time": "15:20",
    "tag": ""
   },
   {
@@ -1758,13 +1772,6 @@
    "film": "Un weekend artificiale",
    "date": "2026-12-02",
    "time": "14:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Wildwood - I segreti del bosco proibito",
-   "date": "2026-12-02",
-   "time": "20:50",
    "tag": ""
   },
   {
@@ -2179,8 +2186,7 @@
    "date": "2026-12-03",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -2188,8 +2194,7 @@
    "date": "2026-12-03",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -2824,8 +2829,7 @@
    "date": "2026-12-04",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -2833,8 +2837,7 @@
    "date": "2026-12-04",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -3509,8 +3512,7 @@
    "date": "2026-12-05",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -3518,8 +3520,7 @@
    "date": "2026-12-05",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -4180,12 +4181,11 @@
   },
   {
    "cinema": "nazionale",
-   "film": "CODICE PENALE (THE CRIMINAL CODE)",
+   "film": "CODICE PENALE",
    "date": "2026-12-06",
    "time": "10:00",
    "tag": "",
-   "room": "1",
-   "rer": true
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -4225,8 +4225,7 @@
    "date": "2026-12-06",
    "time": "10:30",
    "tag": "",
-   "room": "3",
-   "rer": true
+   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -4234,8 +4233,7 @@
    "date": "2026-12-06",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -4243,8 +4241,7 @@
    "date": "2026-12-06",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -4913,8 +4910,7 @@
    "date": "2026-12-07",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -4922,8 +4918,7 @@
    "date": "2026-12-07",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -5591,8 +5586,7 @@
    "date": "2026-12-08",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -5600,8 +5594,7 @@
    "date": "2026-12-08",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -6064,8 +6057,7 @@
    "date": "2026-12-09",
    "time": "16:00",
    "tag": "",
-   "room": "2",
-   "rer": true
+   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -6073,8 +6065,7 @@
    "date": "2026-12-09",
    "time": "18:45",
    "tag": "",
-   "room": "4",
-   "rer": true
+   "room": "4"
   },
   {
    "cinema": "nazionale",

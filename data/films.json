@@ -8364,5 +8364,43 @@
    "anno": null
   },
   "checked": "2026-12-02"
+ },
+ "l ultima missione project hail mary": {
+  "title": "L'ULTIMA MISSIONE: PROJECT HAIL MARY",
+  "url": "https://it.wikipedia.org/wiki/L%27ultima_missione:_Project_Hail_Mary",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f0/Project_Hail_Mary.jpg/250px-Project_Hail_Mary.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Phil Lord e Christopher Miller",
+  "tmdb": {
+   "id": 687163,
+   "title": "L'ultima missione: Project Hail Mary",
+   "url": "https://www.themoviedb.org/movie/687163?language=it-IT",
+   "poster_path": "/gPC1X3mwqwX50Ye3qwwPt7iW3Ma.jpg",
+   "runtime": 156,
+   "director": "Phil Lord, Christopher Miller",
+   "year": 2026,
+   "overview": "L’insegnante di scienze Ryland Grace si sveglia su un’astronave lontano anni luce da casa senza alcun ricordo di chi sia o di come sia arrivato lì. Con il riaffiorare della sua memoria, torna alla luce lo scopo della sua missione: risolvere l’enigma della misteriosa sostanza che sta causando il collasso del Sole. Dovrà fare affidamento sulle sue conoscenze scientifiche e sulle sue capacità di pensare fuori dagli schemi per salvare dall’estinzione la vita sulla Terra, mentre un'inaspettata amicizia gli farà capire che non è solo in questa impresa.",
+   "genres": [
+    "Fantascienza",
+    "Avventura"
+   ],
+   "cast": [
+    "Ryan Gosling",
+    "Sandra Hüller",
+    "James Ortiz",
+    "Lionel Boyce",
+    "Milana Vayntrub",
+    "Ken Leung"
+   ],
+   "original_title": "Project Hail Mary",
+   "release_date": "2026-03-15"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-02"
  }
 }
