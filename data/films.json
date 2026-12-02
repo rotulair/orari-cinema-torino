@@ -8402,5 +8402,81 @@
    "anno": null
   },
   "checked": "2026-12-02"
+ },
+ "buddy v m 14": {
+  "title": "BUDDY - V.M. 14",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1514026,
+   "title": "Buddy",
+   "url": "https://www.themoviedb.org/movie/1514026?language=it-IT",
+   "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+   "runtime": 96,
+   "director": "Casper Kelly",
+   "year": 2026,
+   "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
+   "genres": [
+    "Horror",
+    "Commedia",
+    "Fantasy"
+   ],
+   "cast": [
+    "Keegan-Michael Key",
+    "Delaney Quinn",
+    "Tristan Borders",
+    "Madison Skyy Polan",
+    "Caleb Williams",
+    "Cristin Milioti"
+   ],
+   "original_title": "Buddy",
+   "release_date": "2026-08-27"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Casper Kelly; TMDB scartato id 1373445 (2025): titolo diverso (somiglianza 0.35: 'V/H/S/Halloween' / 'V/H/S/Halloween'); TMDB scartato id 301566 (2014): titolo diverso (somiglianza 0.15: 'Too Many Cooks' / 'Too Many Cooks')",
+  "ref": {
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  "checked": "2026-12-02"
+ },
+ "butterfly jam": {
+  "title": "BUTTERFLY JAM",
+  "url": "https://it.wikipedia.org/wiki/Butterfly_Jam",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/93/Butterfly_Jam_%28film%29.png/250px-Butterfly_Jam_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Kantemir Balagov, al suo esordio in un film in lingua inglese",
+  "tmdb": {
+   "id": 920647,
+   "title": "Butterfly Jam",
+   "url": "https://www.themoviedb.org/movie/920647?language=it-IT",
+   "poster_path": "/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
+   "runtime": 102,
+   "director": "Кантемир Балагов",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Talha Akdogan",
+    "Barry Keoghan",
+    "Riley Keough",
+    "Harry Melling",
+    "Jaliyah Richards",
+    "Monica Bellucci"
+   ],
+   "original_title": "Butterfly Jam",
+   "release_date": "2026-10-07"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-02"
  }
 }
