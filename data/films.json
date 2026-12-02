@@ -8312,5 +8312,57 @@
    "anno": null
   },
   "checked": "2026-12-01"
+ },
+ "ritorno a buenos aires": {
+  "title": "Ritorno a Buenos Aires",
+  "url": "https://it.wikipedia.org/wiki/Ritorno_a_Buenos_Aires",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/6/6e/Ritorno_a_Buenos_Aires.png/250px-Ritorno_a_Buenos_Aires.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Marco Bechis",
+  "tmdb": {
+   "id": 1597199,
+   "title": "Ritorno a Buenos Aires",
+   "url": "https://www.themoviedb.org/movie/1597199?language=it-IT",
+   "poster_path": "/42yQnX3vuZkxSo44KmL051xCTKN.jpg",
+   "runtime": 104,
+   "director": "Marco Bechis",
+   "year": 2026,
+   "overview": "Il film segue Mariano Guerra, chiamato a tornare in Argentina per testimoniare nel processo contro i militari che lo sequestrarono e torturarono durante la dittatura militare, la stessa che nel 1978 organizzò i Mondiali di calcio mentre il paese era attraversato dalla repressione clandestina.  Il film non racconta il ritorno di un eroe in cerca di rivalsa, ma il percorso di un uomo che porta dentro di sé la propria zona d’ombra: piegato dalla tortura, parlò denunciando i suoi compagni.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Adriano Giannini",
+    "Paula Cohen",
+    "Ana Celentano",
+    "Vero Geréz",
+    "Olivia Nuss",
+    "Adrián Fondari"
+   ],
+   "original_title": "Ritorno a Buenos Aires",
+   "release_date": "2026-09-11"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-02"
+ },
+ "spezie e bugie": {
+  "title": "Spezie e bugie",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1266826 (2025): titolo diverso (somiglianza 0.51: 'Spezie e bugie - La piccola cucina di Mehdi' / 'La Petite Cuisine de Mehdi')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-02"
  }
 }

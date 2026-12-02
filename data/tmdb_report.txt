@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-02: 98 film con dati TMDB, 17 senza.
+Report TMDB del 2026-12-02: 100 film con dati TMDB, 18 senza.
 
 - Alice nel paese dei coloni  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
@@ -28,6 +28,8 @@ Report TMDB del 2026-12-02: 98 film con dati TMDB, 17 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1251621 (2024): anno 2024 != 2026
 - Ragazzi al cinema  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
+- Spezie e bugie  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1266826 (2025): titolo diverso (somiglianza 0.51: 'Spezie e bugie - La piccola cucina di Mehdi' / 'La Petite Cuisine de Mehdi')
 - SUGAR  [regia dichiarata: Amira Duynhouwer; anno: 2026; Wikipedia: no]
     motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1710886 (2026): titolo diverso (somiglianza 0.65: 'Sugar Mommy' / 'Sugar Mommy'); TMDB scartato id 1815447 (2026): titolo diverso (somiglianza 0.48: 'My Son’s Sugar Mama' / 'My Son’s Sugar Mama'); TMDB scartato id 1101401 (2024): titolo diverso (somiglianza 0.69: 'Sugar Baby' / 'Sugar Baby'); TMDB scartato id 1627985 (2026): titolo diverso (somiglianza 0.27: 'Sugar & Vice: A Hannah Swensen Mystery' / 'Sugar & Vice: A Hannah Swensen Mystery'); TMDB scartato id 1484708 (2026): titolo diverso (somiglianza 0.65: 'Sugar Beach' / 'Sugar Beach')
 - Tavola rotonda  [regia dichiarata: -; anno: -; Wikipedia: no]
