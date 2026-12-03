@@ -8516,5 +8516,57 @@
    "anno": 1998
   },
   "checked": "2026-12-02"
+ },
+ "new": {
+  "title": "NEW!",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Roland Joffé; TMDB scartato id 969681 (2026): titolo diverso (somiglianza 0.24: 'Spider-Man: Brand New Day' / 'Spider-Man: Brand New Day'); TMDB scartato id 772 (1992): titolo diverso (somiglianza 0.31: 'Mamma, ho riperso l'aereo - Mi sono smarrito a New York' / 'Home Alone 2: Lost in New York'); TMDB scartato id 822119 (2025): titolo diverso (somiglianza 0.35: 'Captain America: Brave New World' / 'Captain America: Brave New World'); TMDB scartato id 823464 (2024): titolo diverso (somiglianza 0.23: 'Godzilla e Kong - Il nuovo impero' / 'Godzilla x Kong: The New Empire'); TMDB scartato id 18239 (2009): titolo diverso (somiglianza 0.58: 'The Twilight Saga: New Moon' / 'The Twilight Saga: New Moon')",
+  "ref": {
+   "regia": "Roland Joffé",
+   "anno": null
+  },
+  "checked": "2026-12-03"
+ },
+ "l anno nuovo che non arriva": {
+  "title": "L’ANNO NUOVO CHE NON ARRIVA",
+  "url": "https://it.wikipedia.org/wiki/L%27anno_nuovo_che_non_arriva",
+  "poster": null,
+  "director": "Bogdan Mureșanu al suo debutto alla regia",
+  "tmdb": {
+   "id": 1320276,
+   "title": "L'anno nuovo che non arriva",
+   "url": "https://www.themoviedb.org/movie/1320276?language=it-IT",
+   "poster_path": "/m9LR7PvAhOBPi2IoAhQxDJlAPhe.jpg",
+   "runtime": 138,
+   "director": "Bogdan Mureșanu",
+   "year": 2024,
+   "overview": "Sull'orlo della rivoluzione nella Romania del 1989, sei vite si incrociano tra proteste e lotte personali, portando alla caduta esplosiva di Ceausescu e del regime comunista.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Adrian Văncică",
+    "Nicoleta Hâncu",
+    "Emilia Dobrin",
+    "Iulian Postelnicu",
+    "Mihai Călin",
+    "Andrei Miercure"
+   ],
+   "original_title": "Anul Nou care n-a fost",
+   "release_date": "2024-09-27"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-03"
  }
 }
