@@ -8568,5 +8568,43 @@
    "anno": null
   },
   "checked": "2026-12-03"
+ },
+ "un altra notte violenta e silenziosa": {
+  "title": "Un'altra notte violenta e silenziosa",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1078446,
+   "title": "Un'altra notte violenta e silenziosa",
+   "url": "https://www.themoviedb.org/movie/1078446?language=it-IT",
+   "poster_path": "/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
+   "runtime": 110,
+   "director": "Tommy Wirkola",
+   "year": 2026,
+   "overview": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
+   "genres": [
+    "Azione",
+    "Commedia"
+   ],
+   "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Daniela Melchior",
+    "Jared Harris",
+    "Joe Pantoliano",
+    "Maxwell Jacob Friedman"
+   ],
+   "original_title": "Violent Night 2",
+   "release_date": "2026-12-02"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-03"
  }
 }
