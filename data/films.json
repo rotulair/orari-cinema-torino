@@ -8606,5 +8606,81 @@
    "anno": null
   },
   "checked": "2026-12-03"
+ },
+ "dune re release": {
+  "title": "DUNE - RE-RELEASE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 438631,
+   "title": "Dune",
+   "url": "https://www.themoviedb.org/movie/438631?language=it-IT",
+   "poster_path": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+   "runtime": 155,
+   "director": "Denis Villeneuve",
+   "year": 2021,
+   "overview": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+   "genres": [
+    "Fantascienza",
+    "Avventura"
+   ],
+   "cast": [
+    "Timothée Chalamet",
+    "Rebecca Ferguson",
+    "Oscar Isaac",
+    "Jason Momoa",
+    "Stellan Skarsgård",
+    "Stephen McKinley Henderson"
+   ],
+   "original_title": "Dune",
+   "release_date": "2021-09-15"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Denis Villeneuve; TMDB scartato id 329865 (2016): titolo diverso (somiglianza 0.48: 'Arrival' / 'Arrival'); TMDB scartato id 335984 (2017): titolo diverso (somiglianza 0.41: 'Blade Runner 2049' / 'Blade Runner 2049')",
+  "ref": {
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  "checked": "2026-12-04"
+ },
+ "dune parte due re release": {
+  "title": "DUNE PARTE DUE - RE-RELEASE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 438631,
+   "title": "Dune",
+   "url": "https://www.themoviedb.org/movie/438631?language=it-IT",
+   "poster_path": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+   "runtime": 155,
+   "director": "Denis Villeneuve",
+   "year": 2021,
+   "overview": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+   "genres": [
+    "Fantascienza",
+    "Avventura"
+   ],
+   "cast": [
+    "Timothée Chalamet",
+    "Rebecca Ferguson",
+    "Oscar Isaac",
+    "Jason Momoa",
+    "Stellan Skarsgård",
+    "Stephen McKinley Henderson"
+   ],
+   "original_title": "Dune",
+   "release_date": "2021-09-15"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Denis Villeneuve; TMDB scartato id 329865 (2016): titolo diverso (somiglianza 0.34: 'Arrival' / 'Arrival'); TMDB scartato id 335984 (2017): titolo diverso (somiglianza 0.38: 'Blade Runner 2049' / 'Blade Runner 2049')",
+  "ref": {
+   "regia": "Denis Villeneuve",
+   "anno": null
+  },
+  "checked": "2026-12-04"
  }
 }
