@@ -1,7 +1,5 @@
-Report TMDB del 2026-12-04: 73 film con dati TMDB, 17 senza.
+Report TMDB del 2026-12-05: 73 film con dati TMDB, 16 senza.
 
-- Alice nel paese dei coloni  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - CIAU CINE  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
