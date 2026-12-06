@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:27:44+01:00",
+ "generated_at": "2026-12-06T18:12:27+01:00",
  "today": "2026-12-06",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:26:49+01:00"
+    "fetched_at": "2026-12-06T18:11:43+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:26:52+01:00"
+    "fetched_at": "2026-12-06T18:11:45+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 104,
+    "n": 95,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:26:55+01:00"
+    "fetched_at": "2026-12-06T18:11:48+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:26:58+01:00"
+    "fetched_at": "2026-12-06T18:11:50+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:01+01:00"
+    "fetched_at": "2026-12-06T18:11:53+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 33,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:04+01:00"
+    "fetched_at": "2026-12-06T18:11:55+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 37,
+    "n": 34,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:05+01:00"
+    "fetched_at": "2026-12-06T18:11:57+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 33,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:07+01:00"
+    "fetched_at": "2026-12-06T18:11:58+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 48,
+    "n": 44,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:08+01:00"
+    "fetched_at": "2026-12-06T18:12:00+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:12+01:00"
+    "fetched_at": "2026-12-06T18:12:03+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:18+01:00"
+    "fetched_at": "2026-12-06T18:12:07+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:20+01:00"
+    "fetched_at": "2026-12-06T18:12:09+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:25+01:00"
+    "fetched_at": "2026-12-06T18:12:12+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:29+01:00"
+    "fetched_at": "2026-12-06T18:12:15+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 25,
+    "n": 23,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:30+01:00"
+    "fetched_at": "2026-12-06T18:12:17+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:36+01:00"
+    "fetched_at": "2026-12-06T18:12:19+01:00"
    }
   },
   {
@@ -250,11 +250,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 13,
+    "n": 20,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:40+01:00"
+    "fetched_at": "2026-12-06T18:12:22+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-06T14:27:44+01:00"
+    "fetched_at": "2026-12-06T18:12:26+01:00"
    }
   }
  ],
@@ -374,13 +374,6 @@
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-06",
-   "time": "16:00",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "CLUB KID",
-   "date": "2026-12-06",
    "time": "18:30",
    "tag": "Nirvana"
   },
@@ -391,13 +384,6 @@
    "time": "21:00",
    "tag": "VO",
    "hall": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-06",
-   "time": "16:15",
-   "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
@@ -417,13 +403,6 @@
    "cinema": "eliseo",
    "film": "FJORD",
    "date": "2026-12-06",
-   "time": "15:45",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-06",
    "time": "18:15",
    "tag": "Rosso"
   },
@@ -438,13 +417,6 @@
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-06",
-   "time": "16:15",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-06",
    "time": "18:30",
    "tag": "Grande"
   },
@@ -454,13 +426,6 @@
    "date": "2026-12-06",
    "time": "20:45",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -651,7 +616,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "15:15",
    "tag": "",
@@ -660,7 +625,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "18:15",
    "tag": "",
@@ -669,7 +634,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "21:15",
    "tag": "",
@@ -770,13 +735,6 @@
    "cinema": "marx",
    "film": "E' ANDATA COSI'",
    "date": "2026-12-06",
-   "time": "16:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-06",
    "time": "18:45",
    "tag": "Harpo"
   },
@@ -791,22 +749,8 @@
    "cinema": "marx",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-06",
-   "time": "16:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-06",
    "time": "21:15",
    "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-06",
-   "time": "16:15",
-   "tag": "Groucho"
   },
   {
    "cinema": "marx",
@@ -890,14 +834,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-06",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-06",
    "time": "18:00",
    "tag": "",
    "room": "2"
@@ -914,15 +850,6 @@
    "cinema": "nazionale",
    "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
    "date": "2026-12-06",
-   "time": "16:00",
-   "tag": "",
-   "room": "2",
-   "rer": true
-  },
-  {
-   "cinema": "nazionale",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
-   "date": "2026-12-06",
    "time": "18:45",
    "tag": "",
    "room": "4",
@@ -932,25 +859,9 @@
    "cinema": "nazionale",
    "film": "LA BALLATA DEL RE DELLE API",
    "date": "2026-12-06",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-06",
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-06",
-   "time": "16:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -1002,31 +913,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-06",
-   "time": "15:25",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-06",
-   "time": "17:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-06",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "18:30",
    "tag": "",
@@ -1034,34 +921,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Il Re dei Re. La più grande storia mai raccontata",
-   "date": "2026-12-06",
-   "time": "17:40",
-   "tag": "Sala 5 EVENTO"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-06",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-06",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -1070,22 +934,6 @@
    "time": "20:00",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-06",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-06",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1115,14 +963,6 @@
    "cinema": "reposi",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-06",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-06",
    "time": "19:50",
    "tag": "",
    "room": "5"
@@ -1134,14 +974,6 @@
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1163,14 +995,6 @@
    "cinema": "romano",
    "film": "BUTTERFLY JAM",
    "date": "2026-12-06",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-06",
    "time": "18:10",
    "tag": "",
    "room": "3"
@@ -1182,14 +1006,6 @@
    "time": "20:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-06",
-   "time": "15:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
@@ -1258,28 +1074,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "16:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "18:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "21:30",
    "tag": ""
@@ -1545,49 +1361,49 @@
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "10:30",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "14:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "21:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "21:30",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-06",
    "time": "22:20",
    "tag": ""
@@ -2146,7 +1962,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-07",
    "time": "15:15",
    "tag": "",
@@ -2155,7 +1971,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-07",
    "time": "18:15",
    "tag": "",
@@ -2164,7 +1980,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-07",
    "time": "21:15",
    "tag": "",
@@ -2523,7 +2339,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-07",
    "time": "15:30",
    "tag": "",
@@ -2531,7 +2347,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-07",
    "time": "18:30",
    "tag": "",
@@ -2539,7 +2355,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-07",
    "time": "21:30",
    "tag": "",
@@ -3059,7 +2875,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-08",
    "time": "15:15",
    "tag": "",
@@ -3068,7 +2884,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-08",
    "time": "18:15",
    "tag": "",
@@ -3077,7 +2893,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-08",
    "time": "21:15",
    "tag": "",
@@ -3437,7 +3253,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-08",
    "time": "15:30",
    "tag": "",
@@ -3445,7 +3261,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-08",
    "time": "18:30",
    "tag": "",
@@ -3453,7 +3269,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-08",
    "time": "21:30",
    "tag": "",
@@ -4129,7 +3945,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-09",
    "time": "15:30",
    "tag": "",
@@ -4137,7 +3953,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-09",
    "time": "18:30",
    "tag": "",
@@ -4145,7 +3961,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-09",
    "time": "21:30",
    "tag": "",
@@ -5534,10 +5350,78 @@
   },
   {
    "cinema": "baretti",
+   "film": "CATTIVI MAESTRI",
+   "date": "2027-01-17",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "EAT THE NIGHT",
+   "date": "2027-01-20",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Jonathan Vinel e Caroline Poggi"
+  },
+  {
+   "cinema": "baretti",
    "film": "JOU, SCIALPINISMO NEI PICOS DE EUROPA",
    "date": "2027-01-21",
    "time": "21:00",
    "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "MARIA",
+   "date": "2027-02-10",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Jessica Palud"
+  },
+  {
+   "cinema": "baretti",
+   "film": "“SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi",
+   "date": "2027-02-21",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "QUEL BRAVO RAGAZZO",
+   "date": "2027-03-14",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "LE ROMAN DE JIM",
+   "date": "2027-03-17",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Arnaud e Jean-Marie Larrieu"
+  },
+  {
+   "cinema": "baretti",
+   "film": "JULIETTE AU PRINTEMPS",
+   "date": "2027-04-14",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Blandine Lenoir"
+  },
+  {
+   "cinema": "baretti",
+   "film": "MATCH MADE IN HEAVEN",
+   "date": "2027-04-18",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "LA PAMPA",
+   "date": "2027-05-12",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Antoine Chevrollier"
   }
  ]
 }

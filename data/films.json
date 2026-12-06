@@ -8721,5 +8721,215 @@
    "anno": null
   },
   "checked": "2026-12-05"
+ },
+ "cattivi maestri": {
+  "title": "CATTIVI MAESTRI",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "eat the night": {
+  "title": "EAT THE NIGHT",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1552194 (2017): titolo diverso (somiglianza 0.38: '夜王誕生 ～女を喰らう男たち～' / '夜王誕生 ～女を喰らう男たち～'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato",
+  "ref": {
+   "regia": "Jonathan Vinel e Caroline Poggi",
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "maria": {
+  "title": "MARIA",
+  "url": "https://it.wikipedia.org/wiki/Maria_(film_2024_Palud)",
+  "poster": null,
+  "director": "Jessica Palud",
+  "tmdb": {
+   "id": 971968,
+   "title": "Maria",
+   "url": "https://www.themoviedb.org/movie/971968?language=it-IT",
+   "poster_path": "/o9RwBXjaTyHQvRQBvXKiMqU9HPa.jpg",
+   "runtime": 100,
+   "director": "Jessica Palud",
+   "year": 2024,
+   "overview": null,
+   "genres": [
+    "Storia",
+    "Dramma"
+   ],
+   "cast": [
+    "Anamaria Vartolomei",
+    "Céleste Brunnquell",
+    "Matt Dillon",
+    "Marie Gillain",
+    "Yvan Attal",
+    "Stanislas Merhar"
+   ],
+   "original_title": "Maria",
+   "release_date": "2024-06-19"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1038263 (2024): regista Pablo Larraín != 'Jessica Palud'; TMDB scartato id 1243381 (2024): regista D.J. Caruso != 'Jessica Palud'; TMDB scartato id 661 (1979): titolo diverso (somiglianza 0.43: 'Il matrimonio di Maria Braun' / 'Die Ehe der Maria Braun'); TMDB scartato id 959395 (2023): titolo diverso (somiglianza 0.48: 'Maria Montessori - La nouvelle femme' / 'La Nouvelle Femme')",
+  "ref": {
+   "regia": "Jessica Palud",
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "se mi accostano a toto e a eduardo a me sta benissimo sono loro che si offendono massimo troisi": {
+  "title": "“SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "quel bravo ragazzo": {
+  "title": "QUEL BRAVO RAGAZZO",
+  "url": "https://it.wikipedia.org/wiki/Quel_bravo_ragazzo",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3b/Quel_bravo_ragazzo.jpg/250px-Quel_bravo_ragazzo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Enrico Lando",
+  "tmdb": {
+   "id": 424014,
+   "title": "Quel bravo ragazzo",
+   "url": "https://www.themoviedb.org/movie/424014?language=it-IT",
+   "poster_path": "/tmmnyjIspgcyeQdW7wLsWcz9UmU.jpg",
+   "runtime": 83,
+   "director": "Enrico Lando",
+   "year": 2016,
+   "overview": "Cosa succede se un potentissimo boss mafioso sta per morire e vuole lasciare il comando della sua spietatissima cosca a un figlio che non ha mai riconosciuto? Ma, soprattutto, cosa succede se quel figlio è un innocuo, ingenuo e goffo ragazzotto di 35 anni che fa il chierichetto e che è vissuto in un orfanatrofio di un paesino del Sud Italia?",
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Herbert Ballerina",
+    "Tony Sperandeo",
+    "Enrico Lo Verso",
+    "Ninni Bruschetta",
+    "Daniela Virgilio",
+    "Mario Pupella"
+   ],
+   "original_title": "Quel bravo ragazzo",
+   "release_date": "2016-11-17"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "le roman de jim": {
+  "title": "LE ROMAN DE JIM",
+  "url": "https://it.wikipedia.org/wiki/Le_Roman_de_Jim",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3b/Le_Roman_de_Jim.png/250px-Le_Roman_de_Jim.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": null,
+  "tmdb": {
+   "id": 1102938,
+   "title": "Le Roman de Jim",
+   "url": "https://www.themoviedb.org/movie/1102938?language=it-IT",
+   "poster_path": "/4KKoLrfblH2AydjwI2vJS8tE3P2.jpg",
+   "runtime": 101,
+   "director": "Arnaud Larrieu, Jean-Marie Larrieu",
+   "year": 2024,
+   "overview": null,
+   "genres": [
+    "Commedia",
+    "Dramma"
+   ],
+   "cast": [
+    "Karim Leklou",
+    "Laetitia Dosch",
+    "Sara Giraudeau",
+    "Bertrand Belin",
+    "Noée Abita",
+    "Andranic Manet"
+   ],
+   "original_title": "Le Roman de Jim",
+   "release_date": "2024-08-14"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Arnaud e Jean-Marie Larrieu",
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "juliette au printemps": {
+  "title": "JULIETTE AU PRINTEMPS",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1000965,
+   "title": "Juliette au printemps",
+   "url": "https://www.themoviedb.org/movie/1000965?language=it-IT",
+   "poster_path": "/wwlSAHN15QD6ffSXwV1ZSntN96N.jpg",
+   "runtime": 95,
+   "director": "Blandine Lenoir",
+   "year": 2024,
+   "overview": null,
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Izïa Higelin",
+    "Jean-Pierre Darroussin",
+    "Sophie Guillemin",
+    "Salif Cissé",
+    "Noémie Lvovsky",
+    "Éric Caravaca"
+   ],
+   "original_title": "Juliette au printemps",
+   "release_date": "2024-06-12"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Blandine Lenoir",
+   "anno": null
+  },
+  "checked": "2026-12-06"
+ },
+ "match made in heaven": {
+  "title": "MATCH MADE IN HEAVEN",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 861205 (None): titolo diverso (somiglianza 0.74: 'The Executioner 3: Match Made in Heaven' / 'The Executioner 3: Match Made in Heaven'); TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-06"
  }
 }
