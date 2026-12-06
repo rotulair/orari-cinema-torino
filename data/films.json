@@ -8931,5 +8931,42 @@
    "anno": null
   },
   "checked": "2026-12-06"
+ },
+ "la pampa": {
+  "title": "LA PAMPA",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1001006,
+   "title": "La Pampa",
+   "url": "https://www.themoviedb.org/movie/1001006?language=it-IT",
+   "poster_path": "/qXfkPWAUd4RZdEYyrZUV8qCk3di.jpg",
+   "runtime": 103,
+   "director": "Antoine Chevrollier",
+   "year": 2025,
+   "overview": null,
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Sayyid El Alami",
+    "Amaury Foucher",
+    "Damien Bonnard",
+    "Florence Janas",
+    "Artus",
+    "Léonie Dahan-Lamort"
+   ],
+   "original_title": "La Pampa",
+   "release_date": "2025-02-05"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 40623 (2009): titolo diverso (somiglianza 0.48: 'Panico al villaggio' / 'Panique au village'); TMDB scartato id 110614 (1966): titolo diverso (somiglianza 0.57: 'El Cjorro' / 'Savage Pampas'); TMDB scartato id 581538 (2016): titolo diverso (somiglianza 0.48: 'El cruce de la pampa' / 'El cruce de la pampa'); TMDB scartato id 1043324 (2001): titolo diverso (somiglianza 0.35: 'Le marsupilami dans la Pampa' / 'Le marsupilami dans la Pampa')",
+  "ref": {
+   "regia": "Antoine Chevrollier",
+   "anno": null
+  },
+  "checked": "2026-12-06"
  }
 }
