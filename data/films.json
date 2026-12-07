@@ -9060,5 +9060,44 @@
    "anno": null
   },
   "checked": "2026-12-07"
+ },
+ "il corsetto": {
+  "title": "IL CORSETTO",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 947493,
+   "title": "Il corsetto",
+   "url": "https://www.themoviedb.org/movie/947493?language=it-IT",
+   "poster_path": "/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+   "runtime": 90,
+   "director": "Louis Clichy",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Famiglia"
+   ],
+   "cast": [
+    "Gary Clichy",
+    "Rod Paradot",
+    "Dimitri Colas",
+    "Aurélie Vassort",
+    "Brune Moulin",
+    "Alexandre Astier"
+   ],
+   "original_title": "Le Corset",
+   "release_date": "2026-10-14"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 888321 (2022): titolo diverso (somiglianza 0.80: 'Il corsetto dell'Imperatrice' / 'Corsage')",
+  "ref": {
+   "regia": "Louis Clichy",
+   "anno": null
+  },
+  "checked": "2026-12-07"
  }
 }

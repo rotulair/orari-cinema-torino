@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:48:54+01:00",
+ "generated_at": "2026-12-07T18:26:35+01:00",
  "today": "2026-12-07",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 136,
+    "n": 245,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:47:55+01:00"
+    "fetched_at": "2026-12-07T18:25:53+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:47:58+01:00"
+    "fetched_at": "2026-12-07T18:25:55+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 85,
+    "n": 76,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:00+01:00"
+    "fetched_at": "2026-12-07T18:25:58+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:03+01:00"
+    "fetched_at": "2026-12-07T18:26:00+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:06+01:00"
+    "fetched_at": "2026-12-07T18:26:02+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 27,
+    "n": 24,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:09+01:00"
+    "fetched_at": "2026-12-07T18:26:05+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 28,
+    "n": 25,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:10+01:00"
+    "fetched_at": "2026-12-07T18:26:07+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 27,
+    "n": 24,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:12+01:00"
+    "fetched_at": "2026-12-07T18:26:08+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 32,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:13+01:00"
+    "fetched_at": "2026-12-07T18:26:10+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:17+01:00"
+    "fetched_at": "2026-12-07T18:26:13+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:22+01:00"
+    "fetched_at": "2026-12-07T18:26:17+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:23+01:00"
+    "fetched_at": "2026-12-07T18:26:18+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:34+01:00"
+    "fetched_at": "2026-12-07T18:26:22+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:41+01:00"
+    "fetched_at": "2026-12-07T18:26:25+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 19,
+    "n": 17,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:42+01:00"
+    "fetched_at": "2026-12-07T18:26:26+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:46+01:00"
+    "fetched_at": "2026-12-07T18:26:29+01:00"
    }
   },
   {
@@ -250,11 +250,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 20,
-    "source": "Sito ufficiale",
+    "n": 0,
+    "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:50+01:00"
+    "fetched_at": "2026-12-07T18:26:31+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T14:48:54+01:00"
+    "fetched_at": "2026-12-07T18:26:34+01:00"
    }
   }
  ],
@@ -280,14 +280,6 @@
    "date": "2026-12-07",
    "time": "21:00",
    "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "FATHERLAND",
-   "date": "2026-12-07",
-   "time": "10:30",
-   "tag": "",
-   "regia": "Paweł Pawlikowski"
   },
   {
    "cinema": "centrale",
@@ -350,13 +342,6 @@
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-07",
-   "time": "16:00",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "CLUB KID",
-   "date": "2026-12-07",
    "time": "18:30",
    "tag": "Nirvana"
   },
@@ -367,13 +352,6 @@
    "time": "21:00",
    "tag": "VO",
    "hall": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-07",
-   "time": "16:15",
-   "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
@@ -393,13 +371,6 @@
    "cinema": "eliseo",
    "film": "FJORD",
    "date": "2026-12-07",
-   "time": "15:45",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-07",
    "time": "18:15",
    "tag": "Rosso"
   },
@@ -414,13 +385,6 @@
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-07",
-   "time": "16:15",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-07",
    "time": "18:30",
    "tag": "Grande"
   },
@@ -430,13 +394,6 @@
    "date": "2026-12-07",
    "time": "20:45",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-07",
-   "time": "16:00",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -586,7 +543,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "15:00",
    "tag": "",
@@ -595,7 +552,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "17:10",
    "tag": "",
@@ -604,7 +561,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "15:15",
    "tag": "",
@@ -613,7 +570,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "18:15",
    "tag": "",
@@ -622,7 +579,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "21:15",
    "tag": "",
@@ -631,7 +588,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Rocky",
+   "film": "ROCKY",
    "date": "2026-12-07",
    "time": "18:30",
    "tag": "4K",
@@ -641,7 +598,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "19:15",
    "tag": "",
@@ -679,7 +636,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "15:30",
    "tag": "",
@@ -688,7 +645,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "21:00",
    "tag": "",
@@ -733,13 +690,6 @@
    "cinema": "marx",
    "film": "E' ANDATA COSI'",
    "date": "2026-12-07",
-   "time": "16:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-07",
    "time": "18:45",
    "tag": "Harpo"
   },
@@ -754,22 +704,8 @@
    "cinema": "marx",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-07",
-   "time": "16:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-07",
    "time": "21:15",
    "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-07",
-   "time": "16:15",
-   "tag": "Groucho"
   },
   {
    "cinema": "marx",
@@ -853,14 +789,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-07",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-07",
    "time": "18:00",
    "tag": "",
    "room": "2"
@@ -877,15 +805,6 @@
    "cinema": "nazionale",
    "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
    "date": "2026-12-07",
-   "time": "16:00",
-   "tag": "",
-   "room": "2",
-   "rer": true
-  },
-  {
-   "cinema": "nazionale",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
-   "date": "2026-12-07",
    "time": "18:45",
    "tag": "",
    "room": "4",
@@ -895,25 +814,9 @@
    "cinema": "nazionale",
    "film": "LA BALLATA DEL RE DELLE API",
    "date": "2026-12-07",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-07",
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-07",
-   "time": "16:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -965,31 +868,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-07",
-   "time": "15:25",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-07",
-   "time": "17:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
-   "date": "2026-12-07",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "18:30",
    "tag": "",
@@ -997,34 +876,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Il Re dei Re. La più grande storia mai raccontata",
-   "date": "2026-12-07",
-   "time": "17:40",
-   "tag": "Sala 5 EVENTO"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-07",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-07",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -1038,29 +894,13 @@
    "cinema": "reposi",
    "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
    "date": "2026-12-07",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-07",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-07",
    "time": "19:50",
    "tag": "",
    "room": "1"
   },
   {
    "cinema": "reposi",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "22:00",
    "tag": "",
@@ -1078,14 +918,6 @@
    "cinema": "reposi",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-07",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-07",
    "time": "19:50",
    "tag": "",
    "room": "5"
@@ -1097,14 +929,6 @@
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-07",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1126,14 +950,6 @@
    "cinema": "romano",
    "film": "BUTTERFLY JAM",
    "date": "2026-12-07",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-07",
    "time": "18:10",
    "tag": "",
    "room": "3"
@@ -1145,14 +961,6 @@
    "time": "20:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-07",
-   "time": "15:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
@@ -1200,42 +1008,42 @@
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "15:35",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "16:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "15:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "21:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "23:15",
    "tag": ""
@@ -1284,28 +1092,28 @@
   },
   {
    "cinema": "thespace",
-   "film": "Rocky",
+   "film": "ROCKY",
    "date": "2026-12-07",
    "time": "21:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Rocky",
+   "film": "ROCKY",
    "date": "2026-12-07",
    "time": "22:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "14:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "19:20",
    "tag": ""
@@ -1347,14 +1155,14 @@
   },
   {
    "cinema": "thespace",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "21:00",
    "tag": ""
@@ -1452,63 +1260,63 @@
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "11:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-07",
    "time": "16:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "10:30",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "14:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "20:45",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-07",
    "time": "21:30",
    "tag": ""
@@ -1564,35 +1372,35 @@
   },
   {
    "cinema": "uci",
-   "film": "Rocky",
+   "film": "ROCKY",
    "date": "2026-12-07",
    "time": "10:45",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Rocky",
+   "film": "ROCKY",
    "date": "2026-12-07",
    "time": "21:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "11:15",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "16:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-07",
    "time": "22:00",
    "tag": ""
@@ -1641,42 +1449,42 @@
   },
   {
    "cinema": "uci",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "10:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "11:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "13:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "14:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "17:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-07",
    "time": "21:21",
    "tag": ""
@@ -2059,7 +1867,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-08",
    "time": "15:00",
    "tag": "",
@@ -2068,7 +1876,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-08",
    "time": "17:10",
    "tag": "",
@@ -2077,7 +1885,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "15:15",
    "tag": "",
@@ -2086,7 +1894,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "18:15",
    "tag": "",
@@ -2095,7 +1903,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "21:15",
    "tag": "",
@@ -2104,7 +1912,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Rocky",
+   "film": "ROCKY",
    "date": "2026-12-08",
    "time": "18:30",
    "tag": "4K",
@@ -2114,7 +1922,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "19:15",
    "tag": "",
@@ -2152,7 +1960,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-08",
    "time": "15:30",
    "tag": "",
@@ -2161,7 +1969,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Spider-Man: Brand New Day",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-08",
    "time": "21:00",
    "tag": "",
@@ -2439,7 +2247,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-08",
    "time": "15:25",
    "tag": "",
@@ -2447,7 +2255,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-08",
    "time": "17:30",
    "tag": "",
@@ -2455,7 +2263,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "15:30",
    "tag": "",
@@ -2463,7 +2271,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "18:30",
    "tag": "",
@@ -2471,7 +2279,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "21:30",
    "tag": "",
@@ -2534,7 +2342,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "22:00",
    "tag": "",
@@ -2912,6 +2720,36 @@
   },
   {
    "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-09",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-09",
+   "time": "15:20",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
    "film": "DUNE - RE-RELEASE",
    "date": "2026-12-09",
    "time": "21:00",
@@ -2919,6 +2757,116 @@
    "room": "1",
    "regia": "Denis Villeneuve",
    "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-09",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-09",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-09",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-09",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-09",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
   },
   {
    "cinema": "marx",
@@ -3139,7 +3087,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-09",
    "time": "15:25",
    "tag": "",
@@ -3147,7 +3095,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-09",
    "time": "15:30",
    "tag": "",
@@ -3155,7 +3103,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-09",
    "time": "18:30",
    "tag": "",
@@ -3163,7 +3111,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-09",
    "time": "21:30",
    "tag": "",
@@ -3226,7 +3174,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-09",
    "time": "22:00",
    "tag": "",
@@ -3338,6 +3286,36 @@
   },
   {
    "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-10",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
    "film": "DUNE - RE-RELEASE",
    "date": "2026-12-10",
    "time": "21:00",
@@ -3345,6 +3323,116 @@
    "room": "1",
    "regia": "Denis Villeneuve",
    "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-10",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-10",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-10",
+   "time": "15:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-10",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-10",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-10",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-10",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-10",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
   },
   {
    "cinema": "massimo",
@@ -3380,6 +3468,36 @@
   },
   {
    "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-11",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-11",
+   "time": "15:20",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
    "film": "DUNE - RE-RELEASE",
    "date": "2026-12-11",
    "time": "21:00",
@@ -3390,12 +3508,299 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "15:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL CORSETTO",
+   "date": "2026-12-11",
+   "time": "16:45",
+   "tag": "",
+   "room": "4",
+   "regia": "Louis Clichy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Shrek",
+   "date": "2026-12-11",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-12",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-12",
+   "time": "15:10",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
    "film": "DUNE PARTE DUE - RE-RELEASE",
    "date": "2026-12-12",
    "time": "21:00",
    "tag": "ATMOS",
    "room": "1",
    "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-12",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-12",
+   "time": "15:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-12",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-12",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL CORSETTO",
+   "date": "2026-12-12",
+   "time": "16:45",
+   "tag": "",
+   "room": "4",
+   "regia": "Louis Clichy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-12",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-12",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-12",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Shrek",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
   },
   {
    "cinema": "massimo",
@@ -3438,11 +3843,33 @@
    "room": "3"
   },
   {
-   "cinema": "baretti",
-   "film": "CIAU CINE",
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
    "date": "2026-12-13",
-   "time": "11:00",
-   "tag": ""
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-13",
+   "time": "15:10",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
   },
   {
    "cinema": "ideal",
@@ -3455,12 +3882,262 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE PARTE DUE - RE-RELEASE",
-   "date": "2026-12-14",
-   "time": "21:00",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-13",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-13",
+   "time": "15:15",
    "tag": "",
    "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-13",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-13",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL CORSETTO",
+   "date": "2026-12-13",
+   "time": "16:45",
+   "tag": "",
+   "room": "4",
+   "regia": "Louis Clichy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-13",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-13",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-13",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Shrek",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-14",
+   "time": "17:25",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-14",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-14",
+   "time": "16:30",
+   "tag": "ATMOS",
+   "room": "1",
    "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-14",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-14",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-14",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-14",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL CORSETTO",
+   "date": "2026-12-14",
+   "time": "16:45",
+   "tag": "",
+   "room": "4",
+   "regia": "Louis Clichy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-14",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-14",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-14",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-14",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Shrek",
+   "date": "2026-12-14",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
   },
   {
    "cinema": "massimo",
@@ -3487,14 +4164,6 @@
    "room": "3"
   },
   {
-   "cinema": "baretti",
-   "film": "WIND TALK TO ME",
-   "date": "2026-12-15",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Stefan Djordjevic"
-  },
-  {
    "cinema": "duegiardini",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-15",
@@ -3510,12 +4179,152 @@
   },
   {
    "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-15",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "BUDDY - V.M. 14",
+   "date": "2026-12-15",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Casper Kelly",
+   "anno": 2026
+  },
+  {
+   "cinema": "ideal",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-15",
    "time": "21:00",
    "tag": "ANTEPRIMA ATMOS",
    "room": "1",
    "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-15",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-15",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-15",
+   "time": "18:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-15",
+   "time": "21:15",
+   "tag": "",
+   "room": "2",
+   "regia": "Francis Lawrence"
+  },
+  {
+   "cinema": "ideal",
+   "film": "IL CORSETTO",
+   "date": "2026-12-15",
+   "time": "16:45",
+   "tag": "",
+   "room": "4",
+   "regia": "Louis Clichy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-15",
+   "time": "18:30",
+   "tag": "4K",
+   "room": "1",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-15",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-15",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-15",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-15",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-15",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Shrek",
+   "date": "2026-12-15",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Vicky Jenson, Andrew Adamson",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-15",
+   "time": "18:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Destin Daniel Cretton"
   },
   {
    "cinema": "marx",
@@ -3531,14 +4340,6 @@
    "time": "18:00",
    "tag": "VO",
    "room": "3"
-  },
-  {
-   "cinema": "baretti",
-   "film": "LE COURS DE LA VIE",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Frédéric Sojcher"
   },
   {
    "cinema": "esedra",
@@ -3698,22 +4499,6 @@
    "room": "3"
   },
   {
-   "cinema": "baretti",
-   "film": "DOMANI, Il viaggio di Maysoon Majidi",
-   "date": "2026-12-17",
-   "time": "21:00",
-   "tag": "",
-   "regia": "Vincenzo Caricari e Barbara Di Fabio"
-  },
-  {
-   "cinema": "baretti",
-   "film": "LOST LAND",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "tag": "VO",
-   "regia": "Akio Fujimoto"
-  },
-  {
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
@@ -3999,14 +4784,6 @@
    "room": "3"
   },
   {
-   "cinema": "baretti",
-   "film": "WIND TALK TO ME",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "tag": "VO",
-   "regia": "Stefan Djordjevic"
-  },
-  {
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
@@ -4152,14 +4929,6 @@
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "baretti",
-   "film": "UN TOPOLINO SOTTO L’ALBERO",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "",
-   "regia": "Henrik M. Dahlsbakken"
   },
   {
    "cinema": "ideal",
@@ -4981,81 +5750,6 @@
    "time": "20:30",
    "tag": "VO",
    "room": "3"
-  },
-  {
-   "cinema": "baretti",
-   "film": "CATTIVI MAESTRI",
-   "date": "2027-01-17",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "EAT THE NIGHT",
-   "date": "2027-01-20",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Jonathan Vinel e Caroline Poggi"
-  },
-  {
-   "cinema": "baretti",
-   "film": "JOU, SCIALPINISMO NEI PICOS DE EUROPA",
-   "date": "2027-01-21",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "MARIA",
-   "date": "2027-02-10",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Jessica Palud"
-  },
-  {
-   "cinema": "baretti",
-   "film": "“SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi",
-   "date": "2027-02-21",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "QUEL BRAVO RAGAZZO",
-   "date": "2027-03-14",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "LE ROMAN DE JIM",
-   "date": "2027-03-17",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Arnaud e Jean-Marie Larrieu"
-  },
-  {
-   "cinema": "baretti",
-   "film": "JULIETTE AU PRINTEMPS",
-   "date": "2027-04-14",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Blandine Lenoir"
-  },
-  {
-   "cinema": "baretti",
-   "film": "MATCH MADE IN HEAVEN",
-   "date": "2027-04-18",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "LA PAMPA",
-   "date": "2027-05-12",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Antoine Chevrollier"
   }
  ]
 }
