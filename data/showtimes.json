@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:47:04+01:00",
+ "generated_at": "2026-12-07T06:41:55+01:00",
  "today": "2026-12-07",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:13+01:00"
+    "fetched_at": "2026-12-07T06:41:11+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:16+01:00"
+    "fetched_at": "2026-12-07T06:41:14+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:18+01:00"
+    "fetched_at": "2026-12-07T06:41:16+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:22+01:00"
+    "fetched_at": "2026-12-07T06:41:19+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:24+01:00"
+    "fetched_at": "2026-12-07T06:41:22+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:28+01:00"
+    "fetched_at": "2026-12-07T06:41:24+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:29+01:00"
+    "fetched_at": "2026-12-07T06:41:25+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:31+01:00"
+    "fetched_at": "2026-12-07T06:41:27+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:32+01:00"
+    "fetched_at": "2026-12-07T06:41:28+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:36+01:00"
+    "fetched_at": "2026-12-07T06:41:32+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:41+01:00"
+    "fetched_at": "2026-12-07T06:41:35+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:43+01:00"
+    "fetched_at": "2026-12-07T06:41:37+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:48+01:00"
+    "fetched_at": "2026-12-07T06:41:41+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:52+01:00"
+    "fetched_at": "2026-12-07T06:41:44+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:53+01:00"
+    "fetched_at": "2026-12-07T06:41:45+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:46:57+01:00"
+    "fetched_at": "2026-12-07T06:41:48+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:47:00+01:00"
+    "fetched_at": "2026-12-07T06:41:51+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-07T02:47:03+01:00"
+    "fetched_at": "2026-12-07T06:41:54+01:00"
    }
   }
  ],
