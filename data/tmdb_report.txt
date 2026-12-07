@@ -1,9 +1,15 @@
-Report TMDB del 2026-12-07: 65 film con dati TMDB, 14 senza.
+Report TMDB del 2026-12-07: 76 film con dati TMDB, 20 senza.
 
+- CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
+- CIAU CINE  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 682153 (2020): titolo diverso (somiglianza 0.45: 'Doraemon: Il film - Nobita e il nuovo dinosauro' / '映画ドラえもん のび太の新恐竜'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦'); TMDB scartato id 728754 (2020): nessun riscontro e uscita 2020 non recente
 - Durata:  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1591054 (2017): titolo diverso (somiglianza 0.30: 'Canto alla durata: Omaggio a Peter Handke' / 'Canto alla durata: Omaggio a Peter Handke'); TMDB scartato id 978495 (2017): titolo diverso (somiglianza 0.30: 'Fragmente de scurta durata cu surori' / 'Fragmente de scurta durata cu surori'); TMDB scartato id 1420828 (1974): titolo diverso (somiglianza 0.69: 'Durata zilei' / 'Durata zilei'); TMDB scartato id 1461425 (None): nessun riscontro e uscita ? non recente
+- EAT THE NIGHT  [regia dichiarata: Jonathan Vinel e Caroline Poggi; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1552194 (2017): titolo diverso (somiglianza 0.38: '夜王誕生 ～女を喰らう男たち～' / '夜王誕生 ～女を喰らう男たち～'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
 - FRENEL STUDIO VOLUME 2  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Gojira  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -14,8 +20,12 @@ Report TMDB del 2026-12-07: 65 film con dati TMDB, 14 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 381418 (2016): titolo diverso (somiglianza 0.40: 'सनम तेरी कसम' / 'सनम तेरी कसम'); TMDB scartato id 18381 (2008): titolo diverso (somiglianza 0.51: 'C'est pas moi, je le jure!' / 'C'est pas moi, je le jure!'); TMDB scartato id 31981 (2009): titolo diverso (somiglianza 0.35: 'Jim Jefferies: I Swear to God' / 'Jim Jefferies: I Swear to God'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
 - Il Re dei Re. La più grande storia mai raccontata  [regia dichiarata: -; anno: -; Wikipedia: si]
     motivo: TMDB scartato id 1181107 (2025): anno 2025 != 1965
+- JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - LA FURIA  [regia dichiarata: Gemma Blasco; anno: 2025; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 76341 (2015): titolo diverso (somiglianza 0.40: 'Mad Max: Fury Road' / 'Mad Max: Fury Road'); TMDB scartato id 389 (1957): titolo diverso (somiglianza 0.43: 'La parola ai giurati' / '12 Angry Men'); TMDB scartato id 637649 (2021): titolo diverso (somiglianza 0.54: 'La furia di un uomo - Wrath of Man' / 'Wrath of Man'); TMDB scartato id 580489 (2021): titolo diverso (somiglianza 0.36: 'Venom - La furia di Carnage' / 'Venom: Let There Be Carnage'); TMDB scartato id 594767 (2023): titolo diverso (somiglianza 0.43: 'Shazam! Furia degli dei' / 'Shazam! Fury of the Gods')
+- MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 861205 (None): titolo diverso (somiglianza 0.74: 'The Executioner 3: Match Made in Heaven' / 'The Executioner 3: Match Made in Heaven'); TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente
 - Novecento Atto II  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -28,3 +38,5 @@ Report TMDB del 2026-12-07: 65 film con dati TMDB, 14 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1266826 (2025): titolo diverso (somiglianza 0.51: 'Spezie e bugie - La piccola cucina di Mehdi' / 'La Petite Cuisine de Mehdi')
 - UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14  [regia dichiarata: Pat Casey; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1078446 (2026): regista Tommy Wirkola != 'Pat Casey'
+- “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
