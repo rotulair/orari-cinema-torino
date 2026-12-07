@@ -8968,5 +8968,60 @@
    "anno": null
   },
   "checked": "2026-12-06"
+ },
+ "detective conan l angelo ribelle dell autostrada": {
+  "title": "Detective Conan - L'angelo ribelle dell'autostrada",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1545621,
+   "title": "Detective Conan: L'angelo ribelle dell'autostrada",
+   "url": "https://www.themoviedb.org/movie/1545621?language=it-IT",
+   "poster_path": "/qMzhkivbO2zgUohZCBDND7vrCHP.jpg",
+   "runtime": 109,
+   "director": "蓮井隆弘",
+   "year": 2026,
+   "overview": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
+   "genres": [
+    "Azione",
+    "Animazione",
+    "Mistero",
+    "Crime"
+   ],
+   "cast": [
+    "Minami Takayama",
+    "Miyuki Sawashiro",
+    "Wakana Yamazaki",
+    "Akio Ōtsuka",
+    "Rikiya Koyama",
+    "Megumi Hayashibara"
+   ],
+   "original_title": "名探偵コナン ハイウェイの堕天使",
+   "release_date": "2026-04-10"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-07"
+ },
+ "i swear": {
+  "title": "I Swear",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 381418 (2016): titolo diverso (somiglianza 0.40: 'सनम तेरी कसम' / 'सनम तेरी कसम'); TMDB scartato id 18381 (2008): titolo diverso (somiglianza 0.51: 'C'est pas moi, je le jure!' / 'C'est pas moi, je le jure!'); TMDB scartato id 31981 (2009): titolo diverso (somiglianza 0.35: 'Jim Jefferies: I Swear to God' / 'Jim Jefferies: I Swear to God'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-07"
  }
 }
