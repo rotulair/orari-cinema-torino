@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:46:39+01:00",
+ "generated_at": "2026-12-08T06:28:47+01:00",
  "today": "2026-12-08",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 187,
+    "n": 227,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:45:50+01:00"
+    "fetched_at": "2026-12-08T06:27:54+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:45:53+01:00"
+    "fetched_at": "2026-12-08T06:27:58+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:45:56+01:00"
+    "fetched_at": "2026-12-08T06:28:00+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:45:59+01:00"
+    "fetched_at": "2026-12-08T06:28:04+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:01+01:00"
+    "fetched_at": "2026-12-08T06:28:07+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:04+01:00"
+    "fetched_at": "2026-12-08T06:28:09+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:05+01:00"
+    "fetched_at": "2026-12-08T06:28:11+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:07+01:00"
+    "fetched_at": "2026-12-08T06:28:12+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:08+01:00"
+    "fetched_at": "2026-12-08T06:28:14+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:12+01:00"
+    "fetched_at": "2026-12-08T06:28:18+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:16+01:00"
+    "fetched_at": "2026-12-08T06:28:23+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:18+01:00"
+    "fetched_at": "2026-12-08T06:28:25+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:22+01:00"
+    "fetched_at": "2026-12-08T06:28:30+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:25+01:00"
+    "fetched_at": "2026-12-08T06:28:33+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:26+01:00"
+    "fetched_at": "2026-12-08T06:28:35+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:32+01:00"
+    "fetched_at": "2026-12-08T06:28:39+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:35+01:00"
+    "fetched_at": "2026-12-08T06:28:43+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T02:46:39+01:00"
+    "fetched_at": "2026-12-08T06:28:47+01:00"
    }
   }
  ],
@@ -655,6 +655,24 @@
    "room": "1",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-08",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-08",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
@@ -1060,7 +1078,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "22:00",
    "tag": "",
@@ -1298,14 +1316,14 @@
   },
   {
    "cinema": "thespace",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "14:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "19:20",
    "tag": ""
@@ -1578,21 +1596,21 @@
   },
   {
    "cinema": "uci",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "11:15",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "16:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-08",
    "time": "22:00",
    "tag": ""
@@ -2018,6 +2036,26 @@
   },
   {
    "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-09",
+   "time": "15:20",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-09",
    "time": "15:00",
@@ -2080,6 +2118,42 @@
    "room": "5",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-09",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-09",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
@@ -2396,7 +2470,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Scrooge e gli spiriti del Natale",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
    "date": "2026-12-09",
    "time": "22:00",
    "tag": "",
@@ -2528,6 +2602,26 @@
   },
   {
    "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-10",
    "time": "15:00",
@@ -2590,6 +2684,42 @@
    "room": "5",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-10",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-10",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-10",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
@@ -2654,6 +2784,26 @@
   },
   {
    "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-11",
+   "time": "15:20",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-11",
    "time": "15:00",
@@ -2725,6 +2875,42 @@
    "room": "5",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
@@ -2767,6 +2953,24 @@
   },
   {
    "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-12",
+   "time": "15:10",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-12",
    "time": "15:00",
@@ -2838,6 +3042,42 @@
    "room": "5",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-12",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-12",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-12",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
@@ -2927,6 +3167,24 @@
   },
   {
    "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-13",
+   "time": "15:10",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-13",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-13",
    "time": "15:00",
@@ -3001,6 +3259,42 @@
   },
   {
    "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-13",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-13",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-13",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
    "film": "Shrek",
    "date": "2026-12-13",
    "time": "15:00",
@@ -3037,6 +3331,15 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE DUE - RE-RELEASE",
+   "date": "2026-12-14",
+   "time": "16:30",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
   },
   {
    "cinema": "ideal",
@@ -3092,6 +3395,33 @@
    "room": "5",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-14",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-14",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-14",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
@@ -3251,6 +3581,42 @@
    "room": "5",
    "regia": "John G. Avildsen",
    "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-15",
+   "time": "19:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-15",
+   "time": "21:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Ti West"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-15",
+   "time": "17:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Paola Randi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-15",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
   },
   {
    "cinema": "ideal",
