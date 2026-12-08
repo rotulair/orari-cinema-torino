@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:44:04+01:00",
+ "generated_at": "2026-12-08T18:28:42+01:00",
  "today": "2026-12-08",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 227,
+    "n": 221,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:14+01:00"
+    "fetched_at": "2026-12-08T18:27:52+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:17+01:00"
+    "fetched_at": "2026-12-08T18:27:55+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 66,
+    "n": 57,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:19+01:00"
+    "fetched_at": "2026-12-08T18:27:57+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:22+01:00"
+    "fetched_at": "2026-12-08T18:28:00+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:24+01:00"
+    "fetched_at": "2026-12-08T18:28:02+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 18,
+    "n": 15,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:27+01:00"
+    "fetched_at": "2026-12-08T18:28:05+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 19,
+    "n": 17,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:29+01:00"
+    "fetched_at": "2026-12-08T18:28:07+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 18,
+    "n": 15,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:30+01:00"
+    "fetched_at": "2026-12-08T18:28:08+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 24,
+    "n": 20,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:32+01:00"
+    "fetched_at": "2026-12-08T18:28:10+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:35+01:00"
+    "fetched_at": "2026-12-08T18:28:13+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:40+01:00"
+    "fetched_at": "2026-12-08T18:28:18+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:42+01:00"
+    "fetched_at": "2026-12-08T18:28:20+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:46+01:00"
+    "fetched_at": "2026-12-08T18:28:24+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:50+01:00"
+    "fetched_at": "2026-12-08T18:28:28+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 13,
+    "n": 41,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:51+01:00"
+    "fetched_at": "2026-12-08T18:28:29+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:43:54+01:00"
+    "fetched_at": "2026-12-08T18:28:32+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:44:01+01:00"
+    "fetched_at": "2026-12-08T18:28:38+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T14:44:04+01:00"
+    "fetched_at": "2026-12-08T18:28:42+01:00"
    }
   }
  ],
@@ -360,13 +360,6 @@
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-08",
-   "time": "16:00",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "CLUB KID",
-   "date": "2026-12-08",
    "time": "18:30",
    "tag": "Nirvana"
   },
@@ -377,13 +370,6 @@
    "time": "21:00",
    "tag": "VO",
    "hall": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "16:15",
-   "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
@@ -403,13 +389,6 @@
    "cinema": "eliseo",
    "film": "FJORD",
    "date": "2026-12-08",
-   "time": "15:45",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-08",
    "time": "18:15",
    "tag": "Rosso"
   },
@@ -424,13 +403,6 @@
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-08",
-   "time": "16:00",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
    "time": "18:30",
    "tag": "Grande"
   },
@@ -440,13 +412,6 @@
    "date": "2026-12-08",
    "time": "20:45",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "16:00",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -750,13 +715,6 @@
    "cinema": "marx",
    "film": "E' ANDATA COSI'",
    "date": "2026-12-08",
-   "time": "16:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-08",
    "time": "18:45",
    "tag": "Harpo"
   },
@@ -766,13 +724,6 @@
    "date": "2026-12-08",
    "time": "21:00",
    "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-08",
-   "time": "16:15",
-   "tag": "Chico"
   },
   {
    "cinema": "marx",
@@ -871,14 +822,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-08",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-08",
    "time": "18:00",
    "tag": "",
    "room": "2"
@@ -893,16 +836,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
-   "date": "2026-12-08",
-   "time": "16:00",
-   "tag": "",
-   "room": "2",
-   "rer": true
-  },
-  {
-   "cinema": "nazionale",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
+   "film": "Kiki consegne a domicilio",
    "date": "2026-12-08",
    "time": "18:45",
    "tag": "",
@@ -913,25 +847,9 @@
    "cinema": "nazionale",
    "film": "LA BALLATA DEL RE DELLE API",
    "date": "2026-12-08",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-08",
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "16:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -983,30 +901,6 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-08",
-   "time": "15:25",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-08",
-   "time": "17:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-08",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
    "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
    "date": "2026-12-08",
    "time": "18:30",
@@ -1023,50 +917,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "Il Re dei Re. La più grande storia mai raccontata",
-   "date": "2026-12-08",
-   "time": "17:40",
-   "tag": "Sala 5 EVENTO"
-  },
-  {
-   "cinema": "reposi",
-   "film": "La notte delle fragole",
-   "date": "2026-12-08",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "La notte delle fragole",
-   "date": "2026-12-08",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
    "film": "La notte delle fragole",
    "date": "2026-12-08",
    "time": "20:00",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-08",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-08",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1096,14 +951,6 @@
    "cinema": "reposi",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-08",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-08",
    "time": "19:50",
    "tag": "",
    "room": "5"
@@ -1115,14 +962,6 @@
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-08",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1144,14 +983,6 @@
    "cinema": "romano",
    "film": "BUTTERFLY JAM",
    "date": "2026-12-08",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-08",
    "time": "18:10",
    "tag": "",
    "room": "3"
@@ -1163,14 +994,6 @@
    "time": "20:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-08",
-   "time": "15:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
@@ -1267,14 +1090,14 @@
   },
   {
    "cinema": "thespace",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
+   "film": "Kiki consegne a domicilio",
    "date": "2026-12-08",
    "time": "11:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
+   "film": "Kiki consegne a domicilio",
    "date": "2026-12-08",
    "time": "19:05",
    "tag": ""
@@ -1589,7 +1412,7 @@
   },
   {
    "cinema": "uci",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
+   "film": "Kiki consegne a domicilio",
    "date": "2026-12-08",
    "time": "19:30",
    "tag": ""
@@ -1859,42 +1682,41 @@
    "film": "CLUB KID",
    "date": "2026-12-09",
    "time": "16:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-09",
+   "time": "15:45",
    "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
-   "film": "CLUB KID",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-09",
    "time": "18:30",
    "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
-   "film": "CLUB KID",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-09",
-   "time": "21:00",
-   "tag": "VO",
-   "hall": "Nirvana"
+   "time": "21:01",
+   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
    "film": "WILD HORSE NINE",
    "date": "2026-12-09",
-   "time": "16:15",
+   "time": "18:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
    "film": "WILD HORSE NINE",
    "date": "2026-12-09",
-   "time": "18:45",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "21:15",
+   "time": "20:45",
    "tag": "Ombrerosse"
   },
   {
@@ -2075,26 +1897,6 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE - RE-RELEASE",
-   "date": "2026-12-09",
-   "time": "15:20",
-   "tag": "ATMOS",
-   "room": "1",
-   "regia": "Denis Villeneuve",
-   "anno": 2020
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE - RE-RELEASE",
-   "date": "2026-12-09",
-   "time": "21:00",
-   "tag": "ATMOS",
-   "room": "1",
-   "regia": "Denis Villeneuve",
-   "anno": 2020
   },
   {
    "cinema": "ideal",
@@ -2343,7 +2145,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
+   "film": "Kiki consegne a domicilio",
    "date": "2026-12-09",
    "time": "16:00",
    "tag": "",
@@ -2352,7 +2154,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "KIKI CONSEGNE A DOMICILIO (RIED. 2026)",
+   "film": "Kiki consegne a domicilio",
    "date": "2026-12-09",
    "time": "18:45",
    "tag": "",
@@ -2623,6 +2425,48 @@
    "room": "1"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-10",
+   "time": "15:45",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-10",
+   "time": "16:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-10",
+   "time": "20:45",
+   "tag": "Ombrerosse"
+  },
+  {
    "cinema": "ideal",
    "film": "BUDDY - V.M. 14",
    "date": "2026-12-10",
@@ -2641,26 +2485,6 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE - RE-RELEASE",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "tag": "",
-   "room": "4",
-   "regia": "Denis Villeneuve",
-   "anno": 2020
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE - RE-RELEASE",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "tag": "ATMOS",
-   "room": "1",
-   "regia": "Denis Villeneuve",
-   "anno": 2020
   },
   {
    "cinema": "ideal",
@@ -2805,6 +2629,48 @@
    "room": "3"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-11",
+   "time": "15:45",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-11",
+   "time": "20:45",
+   "tag": "Ombrerosse"
+  },
+  {
    "cinema": "ideal",
    "film": "BUDDY - V.M. 14",
    "date": "2026-12-11",
@@ -2823,26 +2689,6 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE - RE-RELEASE",
-   "date": "2026-12-11",
-   "time": "15:20",
-   "tag": "ATMOS",
-   "room": "1",
-   "regia": "Denis Villeneuve",
-   "anno": 2020
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE - RE-RELEASE",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "tag": "ATMOS",
-   "room": "1",
-   "regia": "Denis Villeneuve",
-   "anno": 2020
   },
   {
    "cinema": "ideal",
@@ -2891,7 +2737,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO",
+   "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-11",
    "time": "16:45",
    "tag": "",
@@ -2972,6 +2818,48 @@
    "tag": "",
    "room": "4",
    "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-12",
+   "time": "15:45",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-12",
+   "time": "16:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-12",
+   "time": "20:45",
+   "tag": "Ombrerosse"
   },
   {
    "cinema": "ideal",
@@ -3058,7 +2946,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO",
+   "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-12",
    "time": "16:45",
    "tag": "",
@@ -3188,6 +3076,48 @@
    "tag": ""
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-13",
+   "time": "15:45",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-13",
+   "time": "21:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-13",
+   "time": "20:45",
+   "tag": "Ombrerosse"
+  },
+  {
    "cinema": "ideal",
    "film": "BUDDY - V.M. 14",
    "date": "2026-12-13",
@@ -3272,7 +3202,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO",
+   "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-13",
    "time": "16:45",
    "tag": "",
@@ -3355,6 +3285,48 @@
    "regia": "Destin Daniel Cretton"
   },
   {
+   "cinema": "duegiardini",
+   "film": "CLUB KID",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-14",
+   "time": "15:45",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-14",
+   "time": "21:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-14",
+   "time": "16:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-14",
+   "time": "20:45",
+   "tag": "Ombrerosse"
+  },
+  {
    "cinema": "ideal",
    "film": "BUDDY - V.M. 14",
    "date": "2026-12-14",
@@ -3421,7 +3393,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO",
+   "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-14",
    "time": "16:45",
    "tag": "",
@@ -3597,7 +3569,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO",
+   "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-15",
    "time": "16:45",
    "tag": "",
