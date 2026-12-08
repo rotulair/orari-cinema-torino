@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:28:42+01:00",
+ "generated_at": "2026-12-08T22:14:40+01:00",
  "today": "2026-12-08",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 221,
+    "n": 227,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:27:52+01:00"
+    "fetched_at": "2026-12-08T22:13:53+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:27:55+01:00"
+    "fetched_at": "2026-12-08T22:13:57+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 57,
+    "n": 51,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:27:57+01:00"
+    "fetched_at": "2026-12-08T22:13:59+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:00+01:00"
+    "fetched_at": "2026-12-08T22:14:02+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:02+01:00"
+    "fetched_at": "2026-12-08T22:14:04+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 15,
+    "n": 9,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:05+01:00"
+    "fetched_at": "2026-12-08T22:14:06+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 17,
+    "n": 11,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:07+01:00"
+    "fetched_at": "2026-12-08T22:14:08+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 15,
+    "n": 9,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:08+01:00"
+    "fetched_at": "2026-12-08T22:14:09+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 20,
+    "n": 13,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:10+01:00"
+    "fetched_at": "2026-12-08T22:14:11+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:13+01:00"
+    "fetched_at": "2026-12-08T22:14:14+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:18+01:00"
+    "fetched_at": "2026-12-08T22:14:19+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:20+01:00"
+    "fetched_at": "2026-12-08T22:14:21+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:24+01:00"
+    "fetched_at": "2026-12-08T22:14:25+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:28+01:00"
+    "fetched_at": "2026-12-08T22:14:28+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 41,
+    "n": 37,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:29+01:00"
+    "fetched_at": "2026-12-08T22:14:30+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:32+01:00"
+    "fetched_at": "2026-12-08T22:14:32+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:38+01:00"
+    "fetched_at": "2026-12-08T22:14:36+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-08T18:28:42+01:00"
+    "fetched_at": "2026-12-08T22:14:39+01:00"
    }
   }
  ],
@@ -355,77 +355,6 @@
    "date": "2026-12-08",
    "time": "20:45",
    "tag": "VO"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "CLUB KID",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "CLUB KID",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "tag": "VO",
-   "hall": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "21:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-08",
-   "time": "18:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "21:15",
-   "tag": "Blu"
   },
   {
    "cinema": "esedra",
@@ -679,7 +608,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-08",
    "time": "19:20",
    "tag": "",
@@ -703,48 +632,6 @@
    "tag": "",
    "room": "2",
    "regia": "Pat Casey"
-  },
-  {
-   "cinema": "marx",
-   "film": "DIO RIDE",
-   "date": "2026-12-08",
-   "time": "18:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-08",
-   "time": "21:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "21:15",
-   "tag": "Groucho"
   },
   {
    "cinema": "massimo",
@@ -820,76 +707,11 @@
   },
   {
    "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "Kiki consegne a domicilio",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "tag": "",
-   "room": "4",
-   "rer": true
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-12-08",
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-08",
-   "time": "19:35",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -898,38 +720,6 @@
    "time": "22:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-08",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "La notte delle fragole",
-   "date": "2026-12-08",
-   "time": "20:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-08",
-   "time": "19:50",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -949,67 +739,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-08",
-   "time": "19:50",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-08",
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-08",
-   "time": "21:15",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-08",
-   "time": "18:10",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-08",
-   "time": "20:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "thespace",
@@ -1251,14 +985,14 @@
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-08",
    "time": "14:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-08",
    "time": "22:00",
    "tag": ""
@@ -1587,14 +1321,14 @@
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-08",
    "time": "15:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-08",
    "time": "18:10",
    "tag": ""
@@ -1897,6 +1631,26 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-09",
+   "time": "15:20",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
   },
   {
    "cinema": "ideal",
@@ -2330,7 +2084,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-09",
    "time": "15:30",
    "tag": "",
@@ -2338,7 +2092,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-09",
    "time": "19:50",
    "tag": "",
@@ -2346,7 +2100,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "Ti presento i Fotter",
    "date": "2026-12-09",
    "time": "22:00",
    "tag": "",
@@ -2485,6 +2239,26 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": "",
+   "room": "4",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
   },
   {
    "cinema": "ideal",
@@ -2689,6 +2463,26 @@
    "room": "3",
    "regia": "Casper Kelly",
    "anno": 2026
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-11",
+   "time": "15:20",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE - RE-RELEASE",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "tag": "ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve",
+   "anno": 2020
   },
   {
    "cinema": "ideal",
