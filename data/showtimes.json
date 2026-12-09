@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:15:04+01:00",
+ "generated_at": "2026-12-09T15:13:24+01:00",
  "today": "2026-12-09",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:04+01:00"
+    "fetched_at": "2026-12-09T15:12:12+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:07+01:00"
+    "fetched_at": "2026-12-09T15:12:15+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 47,
+    "n": 161,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:09+01:00"
+    "fetched_at": "2026-12-09T15:12:17+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:12+01:00"
+    "fetched_at": "2026-12-09T15:12:19+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:14+01:00"
+    "fetched_at": "2026-12-09T15:12:22+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:17+01:00"
+    "fetched_at": "2026-12-09T15:12:24+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:18+01:00"
+    "fetched_at": "2026-12-09T15:12:26+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:20+01:00"
+    "fetched_at": "2026-12-09T15:12:27+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:21+01:00"
+    "fetched_at": "2026-12-09T15:12:29+01:00"
    }
   },
   {
@@ -144,12 +144,12 @@
    "site": "https://www.cinemamassimotorino.it/",
    "info_url": null,
    "status": {
-    "ok": true,
-    "n": 105,
-    "source": "Sito ufficiale",
-    "error": null,
-    "stale": false,
-    "fetched_at": "2026-12-09T11:14:24+01:00"
+    "ok": false,
+    "n": 58,
+    "source": null,
+    "error": "massimo: download fallito: https://www.cinemamassimotorino.it/calendario-completo/ (<urlopen error [Errno 111] Connection refused>)",
+    "stale": true,
+    "fetched_at": "2026-12-09T15:12:44+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:28+01:00"
+    "fetched_at": "2026-12-09T15:12:48+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:30+01:00"
+    "fetched_at": "2026-12-09T15:12:50+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Movieplayer",
     "error": "grantorino: download fallito: https://www.circuitograntorino.com/ (HTTP Error 500: Internal Server Error)",
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:49+01:00"
+    "fetched_at": "2026-12-09T15:13:08+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Movieplayer",
     "error": "grantorino: download fallito: https://www.circuitograntorino.com/ (HTTP Error 500: Internal Server Error)",
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:53+01:00"
+    "fetched_at": "2026-12-09T15:13:12+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:54+01:00"
+    "fetched_at": "2026-12-09T15:13:13+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:14:56+01:00"
+    "fetched_at": "2026-12-09T15:13:16+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:15:00+01:00"
+    "fetched_at": "2026-12-09T15:13:19+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T11:15:03+01:00"
+    "fetched_at": "2026-12-09T15:13:24+01:00"
    }
   }
  ],
@@ -445,14 +445,14 @@
   },
   {
    "cinema": "greenwich",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "15:30",
    "tag": ""
   },
   {
    "cinema": "greenwich",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "20:30",
    "tag": "VO"
@@ -888,7 +888,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "22:00",
    "tag": "",
@@ -935,7 +935,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "15:30",
    "tag": "",
@@ -943,7 +943,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "17:40",
    "tag": "",
@@ -951,7 +951,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "20:00",
    "tag": "",
@@ -1023,7 +1023,7 @@
   },
   {
    "cinema": "romano",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "16:00",
    "tag": "",
@@ -1031,7 +1031,7 @@
   },
   {
    "cinema": "romano",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "18:30",
    "tag": "",
@@ -1039,7 +1039,7 @@
   },
   {
    "cinema": "romano",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "21:15",
    "tag": "",
@@ -1095,7 +1095,7 @@
   },
   {
    "cinema": "thespace",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "15:45",
    "tag": ""
@@ -1165,21 +1165,21 @@
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "14:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "16:55",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "19:00",
    "tag": ""
@@ -1270,7 +1270,7 @@
   },
   {
    "cinema": "uci",
-   "film": "Behemoth! Una Vita. Da Ricomporre.",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "14:15",
    "tag": ""
@@ -1375,14 +1375,14 @@
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "14:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-09",
    "time": "18:30",
    "tag": ""
@@ -1717,6 +1717,158 @@
    "room": "3"
   },
   {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-10",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-10",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-10",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-10",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-10",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-10",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-10",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-10",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-10",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-11",
@@ -1926,6 +2078,158 @@
    "tag": "",
    "room": "4",
    "regia": "Destin Daniel Cretton"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-11",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-11",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-11",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-11",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-11",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
   },
   {
    "cinema": "duegiardini",
@@ -2177,6 +2481,158 @@
    "room": "3"
   },
   {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-12",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-12",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-12",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-12",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-12",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-12",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-12",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-12",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-13",
@@ -2407,6 +2863,158 @@
    "regia": "Destin Daniel Cretton"
   },
   {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-13",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-13",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-13",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-13",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-13",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-13",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-13",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-13",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-13",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-14",
@@ -2610,6 +3218,158 @@
    "room": "3"
   },
   {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-14",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-14",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-14",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-14",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-14",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-14",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-14",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-14",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-14",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-14",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-14",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-14",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-14",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-14",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-14",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-14",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-14",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2026-12-15",
@@ -2801,6 +3561,158 @@
    "time": "18:00",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-15",
+   "time": "19:35",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+   "date": "2026-12-15",
+   "time": "22:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-15",
+   "time": "15:25",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-15",
+   "time": "17:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-15",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-15",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-15",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-15",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-15",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-15",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-15",
+   "time": "17:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
+   "date": "2026-12-15",
+   "time": "19:50",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-15",
+   "time": "22:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-15",
+   "time": "22:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-15",
+   "time": "15:30",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-15",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-15",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
   },
   {
    "cinema": "agnelli",
