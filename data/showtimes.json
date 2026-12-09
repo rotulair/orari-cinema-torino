@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:53:19+01:00",
+ "generated_at": "2026-12-09T22:30:11+01:00",
  "today": "2026-12-09",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:31+01:00"
+    "fetched_at": "2026-12-09T22:29:19+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:34+01:00"
+    "fetched_at": "2026-12-09T22:29:22+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 153,
+    "n": 148,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:36+01:00"
+    "fetched_at": "2026-12-09T22:29:25+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:39+01:00"
+    "fetched_at": "2026-12-09T22:29:28+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:42+01:00"
+    "fetched_at": "2026-12-09T22:29:31+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 76,
+    "n": 70,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:44+01:00"
+    "fetched_at": "2026-12-09T22:29:34+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 67,
+    "n": 61,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:46+01:00"
+    "fetched_at": "2026-12-09T22:29:35+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 67,
+    "n": 62,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:47+01:00"
+    "fetched_at": "2026-12-09T22:29:37+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 102,
+    "n": 95,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:49+01:00"
+    "fetched_at": "2026-12-09T22:29:38+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:53+01:00"
+    "fetched_at": "2026-12-09T22:29:42+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:56+01:00"
+    "fetched_at": "2026-12-09T22:29:47+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 29,
+    "n": 27,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:52:59+01:00"
+    "fetched_at": "2026-12-09T22:29:50+01:00"
    }
   },
   {
@@ -190,11 +190,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 21,
+    "n": 20,
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:53:03+01:00"
+    "fetched_at": "2026-12-09T22:29:56+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:53:06+01:00"
+    "fetched_at": "2026-12-09T22:29:59+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 40,
+    "n": 36,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:53:08+01:00"
+    "fetched_at": "2026-12-09T22:30:01+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:53:11+01:00"
+    "fetched_at": "2026-12-09T22:30:04+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:53:14+01:00"
+    "fetched_at": "2026-12-09T22:30:07+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-09T18:53:18+01:00"
+    "fetched_at": "2026-12-09T22:30:11+01:00"
    }
   }
  ],
@@ -280,115 +280,6 @@
    "date": "2026-12-09",
    "time": "21:00",
    "tag": ""
-  },
-  {
-   "cinema": "centrale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-09",
-   "time": "18:45",
-   "tag": "VO",
-   "regia": "Andrew Patterson",
-   "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
-   "date": "2026-12-09",
-   "time": "21:15",
-   "tag": "VO",
-   "regia": "Jirí Mádl",
-   "anno": 2026
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "18:15",
-   "tag": "VO"
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "20:45",
-   "tag": "VO"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-09",
-   "time": "21:01",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "20:45",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-09",
-   "time": "18:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-09",
-   "time": "21:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-09",
-   "time": "20:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "18:45",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "21:15",
-   "tag": "Blu"
   },
   {
    "cinema": "greenwich",
@@ -637,48 +528,6 @@
    "regia": "Destin Daniel Cretton"
   },
   {
-   "cinema": "marx",
-   "film": "DIO RIDE",
-   "date": "2026-12-09",
-   "time": "18:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-09",
-   "time": "18:45",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-09",
-   "time": "21:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-09",
-   "time": "21:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-09",
-   "time": "20:45",
-   "tag": "Groucho"
-  },
-  {
    "cinema": "massimo",
    "film": "I Swear",
    "date": "2026-12-09",
@@ -727,100 +576,12 @@
    "room": "1"
   },
   {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-09",
-   "time": "21:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "Kiki consegne a domicilio",
-   "date": "2026-12-09",
-   "time": "18:45",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-09",
-   "time": "21:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-09",
-   "time": "20:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "18:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-09",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
    "cinema": "reposi",
    "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
    "date": "2026-12-09",
    "time": "22:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-09",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-09",
-   "time": "19:50",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -842,57 +603,9 @@
    "cinema": "reposi",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-09",
-   "time": "19:50",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-09",
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-09",
-   "time": "21:15",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-09",
-   "time": "18:10",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-09",
-   "time": "20:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-09",
-   "time": "20:45",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "thespace",
@@ -1330,6 +1043,27 @@
    "anno": 2026
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-10",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-10",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-10",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-10",
@@ -1432,24 +1166,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-10",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-10",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-10",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "ideal",
@@ -2108,6 +1839,27 @@
    "anno": 2026
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-11",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-11",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-11",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-11",
@@ -2210,24 +1962,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-11",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-11",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-11",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "esedra",
@@ -2906,6 +2655,27 @@
    "anno": 2026
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-12",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-12",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-12",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-12",
@@ -3008,24 +2778,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-12",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-12",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-12",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "esedra",
@@ -3761,6 +3528,20 @@
    "anno": 2026
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-13",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-13",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-13",
@@ -3863,24 +3644,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-13",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-13",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-13",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "esedra",
@@ -4592,6 +4370,27 @@
    "anno": 2025
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-14",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-14",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-14",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "CLUB KID",
    "date": "2026-12-14",
@@ -4694,24 +4493,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-14",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-14",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-14",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "ideal",
@@ -5347,6 +5143,27 @@
    "anno": 2026
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-15",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-15",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-15",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-15",
@@ -5407,24 +5224,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-15",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-15",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-15",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "esedra",
@@ -6070,6 +5884,27 @@
    "anno": 2026
   },
   {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-16",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-16",
+   "time": "18:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-16",
+   "time": "20:45",
+   "tag": "VO"
+  },
+  {
    "cinema": "eliseo",
    "film": "FJORD",
    "date": "2026-12-16",
@@ -6123,24 +5958,21 @@
    "film": "WILD HORSE NINE",
    "date": "2026-12-16",
    "time": "15:45",
-   "tag": "VO",
-   "hall": "Blu"
+   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-16",
    "time": "18:45",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "WILD HORSE NINE",
    "date": "2026-12-16",
    "time": "21:00",
-   "tag": "VO",
-   "hall": "Rosso"
+   "tag": "Rosso"
   },
   {
    "cinema": "esedra",

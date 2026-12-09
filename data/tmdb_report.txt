@@ -1,13 +1,11 @@
-Report TMDB del 2026-12-09: 78 film con dati TMDB, 23 senza.
+Report TMDB del 2026-12-09: 80 film con dati TMDB, 21 senza.
 
-- Blade Runner  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: non ancora cercato (limite di ricerche per giro o errore di rete)
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
 - CIAU CINE  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Dio non guarda l’orologio  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: non ancora cercato (limite di ricerche per giro o errore di rete)
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - DONNE  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 26817 (1964): titolo diverso (somiglianza 0.29: 'Donne, v'insegno come si seduce un uomo' / 'Sex and the Single Girl'); TMDB scartato id 331482 (2019): titolo diverso (somiglianza 0.67: 'Piccole donne' / 'Little Women'); TMDB scartato id 65754 (2011): titolo diverso (somiglianza 0.27: 'Millennium - Uomini che odiano le donne' / 'The Girl with the Dragon Tattoo'); TMDB scartato id 3981 (2000): titolo diverso (somiglianza 0.40: 'What Women Want - Quello che le donne vogliono' / 'What Women Want'); TMDB scartato id 9587 (1994): titolo diverso (somiglianza 0.67: 'Piccole donne' / 'Little Women')
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -28,8 +26,6 @@ Report TMDB del 2026-12-09: 78 film con dati TMDB, 23 senza.
     motivo: TMDB scartato id 1181107 (2025): anno 2025 != 1965
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
-- Jurassic World  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: non ancora cercato (limite di ricerche per giro o errore di rete)
 - L’incontro  [regia dichiarata: -; anno: -; Wikipedia: si]
     motivo: TMDB scartato id 12665 (1995): titolo diverso (somiglianza 0.31: 'Powder - un incontro straordinario con un altro essere' / 'Powder'); TMDB scartato id 1623125 (2026): titolo diverso (somiglianza 0.38: 'A Gorilla Story: l'incontro di David Attenborough' / 'A Gorilla Story: Told by David Attenborough'); TMDB scartato id 39230 (1982): titolo diverso (somiglianza 0.30: 'Mobile Suit Gundam : The movie 3 - Incontro nello spazio' / '機動戦士ガンダム III めぐりあい宇宙編'); TMDB scartato id 728526 (2021): titolo diverso (somiglianza 0.82: 'Encounter - L'incontro' / 'Encounter'); TMDB scartato id 451499 (2017): titolo diverso (somiglianza 0.62: 'Un incontro per la vita' / 'L'École buissonnière')
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]

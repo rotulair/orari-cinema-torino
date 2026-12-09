@@ -9295,5 +9295,99 @@
    "anno": null
   },
   "checked": "2026-12-09"
+ },
+ "dio non guarda l orologio": {
+  "title": "Dio non guarda l’orologio",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "jurassic world": {
+  "title": "Jurassic World",
+  "url": "https://it.wikipedia.org/wiki/Jurassic_World",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/1/1d/Jurassic_World_personaggi.jpeg/250px-Jurassic_World_personaggi.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Colin Trevorrow",
+  "tmdb": {
+   "id": 135397,
+   "title": "Jurassic World",
+   "url": "https://www.themoviedb.org/movie/135397?language=it-IT",
+   "poster_path": "/rd7Baw7ne9zFOnyD0XZvc5fkC9A.jpg",
+   "runtime": 124,
+   "director": "Colin Trevorrow",
+   "year": 2015,
+   "overview": "Ventidue anni dopo gli eventi di Jurassic Park, Isla Nublar dispone di un parco a tema di dinosauri completamente rifatto che calamita milioni di turisti: il Jurassic World, proprio come il sogno originale dell'ormai deceduto magnate John Hammond, costruito sui resti del parco originale. Tra i membri dello staff vi è Owen Grady, un ex militare che svolge ricerche comportamentali su un branco di quattro velociraptor.  Passati alcuni anni dall'apertura, il numero di turisti in visita al Jurassic World inizia a calare. Per ravvivarne l'interesse, la responsabile delle operazioni e il genetista capo decidono di creare un nuovo dinosauro, combinando i DNA di diverse specie, e di chiamarlo Indomin",
+   "genres": [
+    "Avventura",
+    "Fantascienza",
+    "Thriller",
+    "Azione"
+   ],
+   "cast": [
+    "Chris Pratt",
+    "Bryce Dallas Howard",
+    "Irrfan Khan",
+    "Vincent D'Onofrio",
+    "Ty Simpkins",
+    "Nick Robinson"
+   ],
+   "original_title": "Jurassic World",
+   "release_date": "2015-06-06"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "blade runner": {
+  "title": "Blade Runner",
+  "url": "https://it.wikipedia.org/wiki/Blade_Runner",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Blade_Runner_box.svg/250px-Blade_Runner_box.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Ridley Scott",
+  "tmdb": {
+   "id": 78,
+   "title": "Blade Runner",
+   "url": "https://www.themoviedb.org/movie/78?language=it-IT",
+   "poster_path": "/2mPclQ5v9YK0eqCefvav3YsYPYI.jpg",
+   "runtime": 118,
+   "director": "Ridley Scott",
+   "year": 1982,
+   "overview": "Rick Deckard è un ex agente del dipartimento di polizia di Los Angeles, richiamato in servizio quando un gruppo di sofisticati androidi replicante Nexus 6 fugge dalle colonie Extra-Mondo e torna clandestinamente sulla Terra in cerca del loro costruttore, colpevole di averli dotati di una vita molto breve. La caccia di Deckard sarà violenta e serrata, resa più complessa dalla presenza di Rachael, un avanzato tipo sperimentale di replicante, femminile quanto e forse più di una donna autentica. I Nexus 6 saranno ritirati uno dopo l'altro fino allo scontro con l'elemento alfa del gruppo, l'angelico demone Roy Batty.",
+   "genres": [
+    "Fantascienza",
+    "Dramma",
+    "Thriller"
+   ],
+   "cast": [
+    "Harrison Ford",
+    "Rutger Hauer",
+    "Sean Young",
+    "Edward James Olmos",
+    "M. Emmet Walsh",
+    "Daryl Hannah"
+   ],
+   "original_title": "Blade Runner",
+   "release_date": "1982-06-25"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
  }
 }
