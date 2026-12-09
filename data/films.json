@@ -7454,15 +7454,38 @@
   "url": null,
   "poster": null,
   "director": null,
-  "tmdb": null,
+  "tmdb": {
+   "id": 1003494,
+   "title": "Il caso Marie-Claire",
+   "url": "https://www.themoviedb.org/movie/1003494?language=it-IT",
+   "poster_path": "/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+   "runtime": 102,
+   "director": "Yvo Muller, Lauriane Escaffre",
+   "year": 2026,
+   "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+   "genres": [
+    "Storia",
+    "Dramma"
+   ],
+   "cast": [
+    "Charlotte Gainsbourg",
+    "Cécile de France",
+    "Grégory Gadebois",
+    "Saül Benchetrit",
+    "Sarah Suco",
+    "Florence Loiret Caille"
+   ],
+   "original_title": "L’Affaire Marie-Claire",
+   "release_date": "2026-11-04"
+  },
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
   "ref": {
    "regia": null,
    "anno": null
   },
-  "checked": "2026-11-25"
+  "checked": "2026-12-09"
  },
  "diamond": {
   "title": "DIAMOND",
@@ -8363,7 +8386,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-09"
  },
  "l ultima missione project hail mary": {
   "title": "L'ULTIMA MISSIONE: PROJECT HAIL MARY",
@@ -9099,5 +9122,178 @@
    "anno": null
   },
   "checked": "2026-12-07"
+ },
+ "lei che brilla nella battaglia": {
+  "title": "LEI CHE BRILLA NELLA BATTAGLIA",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1308618,
+   "title": "Lei che brilla nella battaglia",
+   "url": "https://www.themoviedb.org/movie/1308618?language=it-IT",
+   "poster_path": "/1UwkSLVlF3V977Ic7vMivYfWPHG.jpg",
+   "runtime": 100,
+   "director": "Joséphine Japy",
+   "year": 2025,
+   "overview": "Una famiglia è alle prese con una malattia non diagnosticata della tredicenne Bertille. Suor Marion trova conforto in una relazione. Una nuova diagnosi rimodella il loro futuro, offrendo a Bertille e alla sua famiglia speranza e possibilità di andare avanti.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Mélanie Laurent",
+    "Pierre-Yves Cardinal",
+    "Sarah Pachoud",
+    "Angelina Woreth",
+    "Félix Kysyl",
+    "Stéphane Varupenne"
+   ],
+   "original_title": "Qui brille au combat",
+   "release_date": "2025-12-31"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Joséphine Japy",
+   "anno": 2025
+  },
+  "checked": "2026-12-09"
+ },
+ "giulio regeni": {
+  "title": "Giulio Regeni",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1606533 (2026): titolo diverso (somiglianza 0.54: 'Giulio Regeni - Tutto il male del mondo' / 'Giulio Regeni - Tutto il male del mondo')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "donne": {
+  "title": "DONNE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 26817 (1964): titolo diverso (somiglianza 0.29: 'Donne, v'insegno come si seduce un uomo' / 'Sex and the Single Girl'); TMDB scartato id 331482 (2019): titolo diverso (somiglianza 0.67: 'Piccole donne' / 'Little Women'); TMDB scartato id 65754 (2011): titolo diverso (somiglianza 0.27: 'Millennium - Uomini che odiano le donne' / 'The Girl with the Dragon Tattoo'); TMDB scartato id 3981 (2000): titolo diverso (somiglianza 0.40: 'What Women Want - Quello che le donne vogliono' / 'What Women Want'); TMDB scartato id 9587 (1994): titolo diverso (somiglianza 0.67: 'Piccole donne' / 'Little Women')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "la bestia uccide a sangue freddo": {
+  "title": "LA BESTIA UCCIDE A SANGUE FREDDO",
+  "url": "https://it.wikipedia.org/wiki/La_bestia_uccide_a_sangue_freddo",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/c/c0/La_bestia_uccide_a_sangue_freddo_-_Di_Leo.jpg/250px-La_bestia_uccide_a_sangue_freddo_-_Di_Leo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Fernando Di Leo",
+  "tmdb": {
+   "id": 27439,
+   "title": "La bestia uccide a sangue freddo",
+   "url": "https://www.themoviedb.org/movie/27439?language=it-IT",
+   "poster_path": "/rAbm5OOj9HPoIKafQdalF99gDPb.jpg",
+   "runtime": 93,
+   "director": "Fernando Di Leo",
+   "year": 1971,
+   "overview": "In una clinica per donne affette da problemi legati alla sfera sessuale, un ignoto maniaco si aggira silenziosamente, spiando le pazienti prima di ucciderle con i sistemi più cruenti. I sospetti si appuntano sul direttore dell'istituto, che ha una tresca con una delle ricoverate, ma anche il comportamento delle altre ospiti lascia spazio al dubbio che a uccidere possa essere una di loro. La polizia decide così di tendere una trappola al killer...",
+   "genres": [
+    "Horror",
+    "Mistero",
+    "Thriller"
+   ],
+   "cast": [
+    "Klaus Kinski",
+    "Margaret Lee",
+    "Rosalba Neri",
+    "Jane Garret",
+    "John Karlsen",
+    "Gioia Desideri"
+   ],
+   "original_title": "La bestia uccide a sangue freddo",
+   "release_date": "1971-08-02"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "l incontro": {
+  "title": "L’incontro",
+  "url": "https://it.wikipedia.org/wiki/Incontro_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a7/Incontro_%28film_1971%29.JPG/250px-Incontro_%28film_1971%29.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Piero Schivazappa",
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 12665 (1995): titolo diverso (somiglianza 0.31: 'Powder - un incontro straordinario con un altro essere' / 'Powder'); TMDB scartato id 1623125 (2026): titolo diverso (somiglianza 0.38: 'A Gorilla Story: l'incontro di David Attenborough' / 'A Gorilla Story: Told by David Attenborough'); TMDB scartato id 39230 (1982): titolo diverso (somiglianza 0.30: 'Mobile Suit Gundam : The movie 3 - Incontro nello spazio' / '機動戦士ガンダム III めぐりあい宇宙編'); TMDB scartato id 728526 (2021): titolo diverso (somiglianza 0.82: 'Encounter - L'incontro' / 'Encounter'); TMDB scartato id 451499 (2017): titolo diverso (somiglianza 0.62: 'Un incontro per la vita' / 'L'École buissonnière')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "controvento": {
+  "title": "Controvento",
+  "url": "https://it.wikipedia.org/wiki/Controvento_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/7/7d/Controvento_%28Peter_Del_Monte%2C_2000%29.jpg/250px-Controvento_%28Peter_Del_Monte%2C_2000%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Peter Del Monte",
+  "tmdb": {
+   "id": 667152,
+   "title": "Controvento",
+   "url": "https://www.themoviedb.org/movie/667152?language=it-IT",
+   "poster_path": "/gShCGCT3Wt9Op3zMj2fB49ZvDLJ.jpg",
+   "runtime": 98,
+   "director": "Peter Del Monte",
+   "year": 2000,
+   "overview": "Sono due sorelle, Nina (Golino) e Clara (Buy). La prima è pessima madre, cattiva attrice, negativa, incostante e disperata, forse. Appare Leo, infermiere e vagabondo alcolizzato. Ha avuto una storia con Nina e contatta Clara, che ne rimane sciaguratamente affascinata. Da quel momento i rapporti diventano imprevedibili e contorti. Leo rimane sempre legato a Nina mentre Clara non riesce a farsene una ragione. Alla fine il destino si compie. Le due sorelle hanno forse ciò che meritano",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Margherita Buy",
+    "Ennio Fantastichini",
+    "Valeria Golino",
+    "Maria Monti",
+    "Stefania Marsala",
+    "Stefano Abbati"
+   ],
+   "original_title": "Controvento",
+   "release_date": "2000-11-03"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
+ },
+ "sottodiciotto film festival campus": {
+  "title": "Sottodiciotto Film Festival & Campus",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-09"
  }
 }

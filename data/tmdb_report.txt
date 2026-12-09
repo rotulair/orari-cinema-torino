@@ -1,9 +1,15 @@
-Report TMDB del 2026-12-09: 72 film con dati TMDB, 16 senza.
+Report TMDB del 2026-12-09: 78 film con dati TMDB, 23 senza.
 
+- Blade Runner  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: non ancora cercato (limite di ricerche per giro o errore di rete)
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
 - CIAU CINE  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
+- Dio non guarda l’orologio  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: non ancora cercato (limite di ricerche per giro o errore di rete)
+- DONNE  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 26817 (1964): titolo diverso (somiglianza 0.29: 'Donne, v'insegno come si seduce un uomo' / 'Sex and the Single Girl'); TMDB scartato id 331482 (2019): titolo diverso (somiglianza 0.67: 'Piccole donne' / 'Little Women'); TMDB scartato id 65754 (2011): titolo diverso (somiglianza 0.27: 'Millennium - Uomini che odiano le donne' / 'The Girl with the Dragon Tattoo'); TMDB scartato id 3981 (2000): titolo diverso (somiglianza 0.40: 'What Women Want - Quello che le donne vogliono' / 'What Women Want'); TMDB scartato id 9587 (1994): titolo diverso (somiglianza 0.67: 'Piccole donne' / 'Little Women')
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 70841 (2006): titolo diverso (somiglianza 0.51: 'Doraemon: Il film - Il dinosauro di Nobita' / '映画ドラえもん のび太の恐竜2006'); TMDB scartato id 682153 (2020): titolo diverso (somiglianza 0.45: 'Doraemon: Il film - Nobita e il nuovo dinosauro' / '映画ドラえもん のび太の新恐竜'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦')
 - Durata:  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -12,6 +18,8 @@ Report TMDB del 2026-12-09: 72 film con dati TMDB, 16 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1552194 (2017): titolo diverso (somiglianza 0.38: '夜王誕生 ～女を喰らう男たち～' / '夜王誕生 ～女を喰らう男たち～'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
 - FRENEL STUDIO VOLUME 2  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
+- Giulio Regeni  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1606533 (2026): titolo diverso (somiglianza 0.54: 'Giulio Regeni - Tutto il male del mondo' / 'Giulio Regeni - Tutto il male del mondo')
 - Gojira  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1676006 (2007): titolo diverso (somiglianza 0.38: 'GOJIRA Radio Rebellion 2007' / 'GOJIRA Radio Rebellion 2007'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016')
 - I Swear  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -20,8 +28,10 @@ Report TMDB del 2026-12-09: 72 film con dati TMDB, 16 senza.
     motivo: TMDB scartato id 1181107 (2025): anno 2025 != 1965
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
-- LA FURIA  [regia dichiarata: Gemma Blasco; anno: 2025; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 76341 (2015): titolo diverso (somiglianza 0.40: 'Mad Max: Fury Road' / 'Mad Max: Fury Road'); TMDB scartato id 389 (1957): titolo diverso (somiglianza 0.43: 'La parola ai giurati' / '12 Angry Men'); TMDB scartato id 637649 (2021): titolo diverso (somiglianza 0.54: 'La furia di un uomo - Wrath of Man' / 'Wrath of Man'); TMDB scartato id 580489 (2021): titolo diverso (somiglianza 0.36: 'Venom - La furia di Carnage' / 'Venom: Let There Be Carnage'); TMDB scartato id 594767 (2023): titolo diverso (somiglianza 0.43: 'Shazam! Furia degli dei' / 'Shazam! Fury of the Gods')
+- Jurassic World  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: non ancora cercato (limite di ricerche per giro o errore di rete)
+- L’incontro  [regia dichiarata: -; anno: -; Wikipedia: si]
+    motivo: TMDB scartato id 12665 (1995): titolo diverso (somiglianza 0.31: 'Powder - un incontro straordinario con un altro essere' / 'Powder'); TMDB scartato id 1623125 (2026): titolo diverso (somiglianza 0.38: 'A Gorilla Story: l'incontro di David Attenborough' / 'A Gorilla Story: Told by David Attenborough'); TMDB scartato id 39230 (1982): titolo diverso (somiglianza 0.30: 'Mobile Suit Gundam : The movie 3 - Incontro nello spazio' / '機動戦士ガンダム III めぐりあい宇宙編'); TMDB scartato id 728526 (2021): titolo diverso (somiglianza 0.82: 'Encounter - L'incontro' / 'Encounter'); TMDB scartato id 451499 (2017): titolo diverso (somiglianza 0.62: 'Un incontro per la vita' / 'L'École buissonnière')
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 861205 (None): titolo diverso (somiglianza 0.74: 'The Executioner 3: Match Made in Heaven' / 'The Executioner 3: Match Made in Heaven'); TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente
 - Novecento Atto II  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -30,5 +40,9 @@ Report TMDB del 2026-12-09: 72 film con dati TMDB, 16 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
 - RADIO PRAGA – LE ONDE DELLA LIBERTA’  [regia dichiarata: Jirí Mádl; anno: 2026; Wikipedia: si]
     motivo: TMDB scartato id 1251621 (2024): anno 2024 != 2026
+- Sottodiciotto Film Festival & Campus  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
+- Spezie e bugie  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1266826 (2025): titolo diverso (somiglianza 0.51: 'Spezie e bugie - La piccola cucina di Mehdi' / 'La Petite Cuisine de Mehdi')
 - “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
