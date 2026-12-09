@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-08: 75 film con dati TMDB, 19 senza.
+Report TMDB del 2026-12-09: 72 film con dati TMDB, 16 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
@@ -28,13 +28,7 @@ Report TMDB del 2026-12-08: 75 film con dati TMDB, 19 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
-- RADIO PRAGA – LE ONDE DELLA LIBERTA’  [regia dichiarata: Jirí Mádl; anno: 2026; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1251621 (2024): anno 2024 != 2026
-- Ragazzi al cinema  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
-- Spezie e bugie  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1266826 (2025): titolo diverso (somiglianza 0.51: 'Spezie e bugie - La piccola cucina di Mehdi' / 'La Petite Cuisine de Mehdi')
-- UN'ALTRA NOTTE VIOLENTA E SILENZIOSA - V.M. 14  [regia dichiarata: Pat Casey; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1078446 (2026): regista Tommy Wirkola != 'Pat Casey'
+- RADIO PRAGA – LE ONDE DELLA LIBERTA’  [regia dichiarata: Jirí Mádl; anno: 2026; Wikipedia: si]
+    motivo: TMDB scartato id 1251621 (2024): anno 2024 != 2026
 - “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film

@@ -7123,7 +7123,7 @@
    "regia": "Gemma Blasco",
    "anno": 2025
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-09"
  },
  "minotauro": {
   "title": "MINOTAURO",
@@ -7398,18 +7398,18 @@
  },
  "radio praga le onde della liberta": {
   "title": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
-  "url": null,
+  "url": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0",
   "poster": null,
-  "director": null,
+  "director": "Jirí Mádl",
   "tmdb": null,
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1251621 (2024): anno 2024 != 2026",
+  "why": "TMDB scartato id 1251621 (2024): anno 2024 != 2026",
   "ref": {
    "regia": "Jirí Mádl",
    "anno": 2026
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-09"
  },
  "les clochettes de kaboul": {
   "title": "LES CLOCHETTES DE KABOUL",
