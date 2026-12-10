@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:22:45+01:00",
+ "generated_at": "2026-12-10T15:19:32+01:00",
  "today": "2026-12-10",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 193,
+    "n": 220,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:21:52+01:00"
+    "fetched_at": "2026-12-10T15:18:38+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 38120 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 39799 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-10T13:21:55+01:00"
+    "fetched_at": "2026-12-10T15:18:41+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:21:57+01:00"
+    "fetched_at": "2026-12-10T15:18:44+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:00+01:00"
+    "fetched_at": "2026-12-10T15:18:47+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:03+01:00"
+    "fetched_at": "2026-12-10T15:18:49+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:05+01:00"
+    "fetched_at": "2026-12-10T15:18:52+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:07+01:00"
+    "fetched_at": "2026-12-10T15:18:54+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:08+01:00"
+    "fetched_at": "2026-12-10T15:18:55+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:10+01:00"
+    "fetched_at": "2026-12-10T15:18:57+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:14+01:00"
+    "fetched_at": "2026-12-10T15:19:01+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 53893 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:19+01:00"
+    "fetched_at": "2026-12-10T15:19:05+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:20+01:00"
+    "fetched_at": "2026-12-10T15:19:07+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:26+01:00"
+    "fetched_at": "2026-12-10T15:19:13+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:32+01:00"
+    "fetched_at": "2026-12-10T15:19:19+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:34+01:00"
+    "fetched_at": "2026-12-10T15:19:21+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:37+01:00"
+    "fetched_at": "2026-12-10T15:19:24+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:40+01:00"
+    "fetched_at": "2026-12-10T15:19:27+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T13:22:44+01:00"
+    "fetched_at": "2026-12-10T15:19:31+01:00"
    }
   }
  ],
@@ -5628,6 +5628,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-16",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -5646,6 +5655,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-16",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-16",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -5658,6 +5676,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-16",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6011,6 +6038,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6029,6 +6065,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6041,6 +6086,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6076,7 +6130,7 @@
    "date": "2026-12-17",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6085,7 +6139,7 @@
    "date": "2026-12-17",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6094,7 +6148,7 @@
    "date": "2026-12-17",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6158,6 +6212,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-18",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6176,6 +6239,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-18",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6188,6 +6260,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6214,7 +6295,7 @@
    "date": "2026-12-18",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6223,7 +6304,7 @@
    "date": "2026-12-18",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6232,7 +6313,7 @@
    "date": "2026-12-18",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6304,6 +6385,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-19",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6322,6 +6412,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-19",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-19",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6334,6 +6433,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-19",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6369,7 +6477,7 @@
    "date": "2026-12-19",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6378,7 +6486,7 @@
    "date": "2026-12-19",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6387,7 +6495,7 @@
    "date": "2026-12-19",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6459,6 +6567,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-20",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6477,6 +6594,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-20",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6489,6 +6615,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-20",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6524,7 +6659,7 @@
    "date": "2026-12-20",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6533,7 +6668,7 @@
    "date": "2026-12-20",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6542,7 +6677,7 @@
    "date": "2026-12-20",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6606,6 +6741,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-21",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6624,6 +6768,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-21",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6636,6 +6789,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-21",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6662,7 +6824,7 @@
    "date": "2026-12-21",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6671,7 +6833,7 @@
    "date": "2026-12-21",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6680,8 +6842,17 @@
    "date": "2026-12-21",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
   },
   {
    "cinema": "ideal",
@@ -6705,6 +6876,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-22",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6717,6 +6897,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-22",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6752,7 +6941,7 @@
    "date": "2026-12-22",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6761,7 +6950,7 @@
    "date": "2026-12-22",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6770,7 +6959,7 @@
    "date": "2026-12-22",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6802,6 +6991,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-23",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6820,6 +7018,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-23",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6832,6 +7039,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6867,7 +7083,7 @@
    "date": "2026-12-23",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6876,7 +7092,7 @@
    "date": "2026-12-23",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6885,7 +7101,7 @@
    "date": "2026-12-23",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6917,6 +7133,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-24",
    "time": "17:00",
    "tag": "",
    "room": "4",
@@ -6935,6 +7160,15 @@
    "cinema": "ideal",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-24",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
    "room": "4",
@@ -6947,6 +7181,15 @@
    "time": "21:10",
    "tag": "INFINITY VISION",
    "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-24",
+   "time": "21:30",
+   "tag": "",
+   "room": "3",
    "regia": "Anthony Russo, Joe Russo"
   },
   {
@@ -6982,7 +7225,7 @@
    "date": "2026-12-24",
    "time": "15:40",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -6991,7 +7234,7 @@
    "date": "2026-12-24",
    "time": "18:20",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
@@ -7000,7 +7243,7 @@
    "date": "2026-12-24",
    "time": "21:00",
    "tag": "",
-   "room": "3",
+   "room": "5",
    "regia": "Ferzan Ozpetek"
   },
   {
