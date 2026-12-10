@@ -9467,5 +9467,58 @@
    "anno": null
   },
   "checked": "2026-12-10"
+ },
+ "dune": {
+  "title": "DUNE",
+  "url": "https://it.wikipedia.org/wiki/Dune_(film_2021)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a0/Dune_%28film_2021%29.png/250px-Dune_%28film_2021%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Denis Villeneuve",
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 841 (1984): anno 1984 != 2020; TMDB scartato id 320003 (2015): titolo diverso (somiglianza 0.32: 'Journal d'une femme de chambre' / 'Journal d'une femme de chambre'); TMDB scartato id 582887 (2019): titolo diverso (somiglianza 0.25: 'I migliori anni della nostra vita' / 'Les plus belles années d'une vie'); TMDB scartato id 744738 (2020): titolo diverso (somiglianza 0.51: 'Dune Drifter' / 'Dune Drifter'); TMDB scartato id 683405 (2020): titolo diverso (somiglianza 0.24: 'Chine : chronique d'une quarantaine' / 'Chine : chronique d'une quarantaine')",
+  "ref": {
+   "regia": "Denis Villeneuve",
+   "anno": 2020
+  },
+  "checked": "2026-12-10"
+ },
+ "dune parte due": {
+  "title": "DUNE PARTE DUE",
+  "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/2/2b/DunePart2.png/250px-DunePart2.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Denis Villeneuve",
+  "tmdb": {
+   "id": 693134,
+   "title": "Dune - Parte due",
+   "url": "https://www.themoviedb.org/movie/693134?language=it-IT",
+   "poster_path": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+   "runtime": 166,
+   "director": "Denis Villeneuve",
+   "year": 2024,
+   "overview": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
+   "genres": [
+    "Fantascienza",
+    "Avventura"
+   ],
+   "cast": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Rebecca Ferguson",
+    "Javier Bardem",
+    "Josh Brolin",
+    "Austin Butler"
+   ],
+   "original_title": "Dune: Part Two",
+   "release_date": "2024-02-27"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Denis Villeneuve",
+   "anno": null
+  },
+  "checked": "2026-12-10"
  }
 }
