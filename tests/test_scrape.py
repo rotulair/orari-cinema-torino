@@ -1031,5 +1031,16 @@ class LuxHomeTest(unittest.TestCase):
         self.assertEqual(scrape.decode_html("Venerdì".encode("latin-1")), "Venerdì")
         self.assertEqual(scrape.decode_html("Venerdì".encode("utf-8")), "Venerdì")
 
+
+class IdealPartiTest(unittest.TestCase):
+    def test_parte_nella_nota_resta_nel_titolo(self):
+        html = ("<h3>DUNE</h3><p>Regia: Denis Villeneuve</p><p>Durata: 155'</p><p>Venerdì 11/12</p>"
+                "<p>SALA 1</p><p>15:00</p><p>PARTE UNO</p><p>18:30</p><p>Parte due</p><p>21:45</p><p>Parte tre</p>")
+        rows = scrape.parse_ideal(html, "2026-12-09")
+        self.assertEqual(sorted(r["film"] for r in rows), ["DUNE PARTE UNO", "DUNE Parte due", "DUNE Parte tre"])
+        self.assertTrue(all(not r.get("tag") for r in rows))
+        scrape.unify_titles(rows)
+        self.assertEqual(len({r["film"] for r in rows}), 3)
+
 if __name__ == "__main__":
     unittest.main()
