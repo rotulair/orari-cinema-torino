@@ -129,6 +129,16 @@
         "type": "massimo",
         "label": "Sito ufficiale",
         "url": "https://www.cinemamassimotorino.it/calendario-completo/"
+      },
+      {
+        "type": "massimo",
+        "label": "Sito ufficiale (home)",
+        "url": "https://www.cinemamassimotorino.it/"
+      },
+      {
+        "type": "movieplayer",
+        "label": "Movieplayer",
+        "url": "https://movieplayer.it/cinema/massimo_1450/"
       }
     ]
   },

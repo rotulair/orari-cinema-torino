@@ -17,6 +17,7 @@ import re
 import sys
 import time
 import urllib.error
+import http.client
 import urllib.request
 import difflib
 import unicodedata
@@ -54,12 +55,14 @@ def fetch(url: str, retries: int = 3, timeout: int = 25) -> str:
     last: Exception | None = None
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
+            req = urllib.request.Request(url, headers={
+                "User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9",
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read()
                 charset = resp.headers.get_content_charset()
             return decode_html(raw, charset)
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, http.client.HTTPException) as exc:
             last = exc
             time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"download fallito: {url} ({last})")
@@ -108,6 +111,9 @@ def clean(text: str) -> str:
 
 def _valid_time(h: int, m: int) -> bool:
     return 0 <= h <= 29 and 0 <= m <= 59
+
+
+_PART_NOTE = re.compile(r"(?i)^(?:parte|part|capitolo|chapter|atto|episodio)\s+(?:\d{1,2}|uno|due|tre|quattro|cinque|i{1,3}|iv|v)\.?$")
 
 
 def _norm_tag(tag: str) -> str:
@@ -451,6 +457,10 @@ def parse_ideal(html: str, day: str) -> list[dict]:
             if hhmm:
                 _add(out, seen, title, cur, hhmm[0], "", room, regia)
             last = out[-1] if len(out) > before else None
+            continue
+        if last is not None and _PART_NOTE.match(text):
+            last["film"] = f"{last['film']} {text}"              # "Dune" + "Parte due" = film diverso
+            last = None
             continue
         if last is not None and len(text) <= 30 and not text.lower().startswith("scheda"):
             last["tag"] = _norm_tag(text)
