@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-10: 75 film con dati TMDB, 21 senza.
+Report TMDB del 2026-12-10: 76 film con dati TMDB, 21 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente

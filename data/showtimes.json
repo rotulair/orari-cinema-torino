@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:50:45+01:00",
+ "generated_at": "2026-12-10T13:22:45+01:00",
  "today": "2026-12-10",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:03+01:00"
+    "fetched_at": "2026-12-10T13:21:52+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 38120 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:05+01:00"
+    "fetched_at": "2026-12-10T13:21:55+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:08+01:00"
+    "fetched_at": "2026-12-10T13:21:57+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:10+01:00"
+    "fetched_at": "2026-12-10T13:22:00+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:12+01:00"
+    "fetched_at": "2026-12-10T13:22:03+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:14+01:00"
+    "fetched_at": "2026-12-10T13:22:05+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:16+01:00"
+    "fetched_at": "2026-12-10T13:22:07+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:17+01:00"
+    "fetched_at": "2026-12-10T13:22:08+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:19+01:00"
+    "fetched_at": "2026-12-10T13:22:10+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:22+01:00"
+    "fetched_at": "2026-12-10T13:22:14+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 53893 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:26+01:00"
+    "fetched_at": "2026-12-10T13:22:19+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:27+01:00"
+    "fetched_at": "2026-12-10T13:22:20+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:31+01:00"
+    "fetched_at": "2026-12-10T13:22:26+01:00"
    }
   },
   {
@@ -205,11 +205,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 84,
-    "source": "Sito ufficiale (PDF)",
+    "n": 13,
+    "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:34+01:00"
+    "fetched_at": "2026-12-10T13:22:32+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:36+01:00"
+    "fetched_at": "2026-12-10T13:22:34+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:38+01:00"
+    "fetched_at": "2026-12-10T13:22:37+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:41+01:00"
+    "fetched_at": "2026-12-10T13:22:40+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T11:50:45+01:00"
+    "fetched_at": "2026-12-10T13:22:44+01:00"
    }
   }
  ],
@@ -449,6 +449,97 @@
    "date": "2026-12-10",
    "time": "21:00",
    "tag": "Rosso"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-10",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-10",
+   "time": "21:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-10",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-10",
+   "time": "17:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'essere amato",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'essere amato",
+   "date": "2026-12-10",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'essere amato",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "tag": ""
   },
   {
    "cinema": "ideal",
