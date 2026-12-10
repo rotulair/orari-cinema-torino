@@ -42,22 +42,22 @@ def decode_html(raw: bytes, header_charset: str | None = None) -> str:
     m = re.search(rb"<meta[^>]+charset=[\"']?\s*([\w-]+)", raw[:4096], re.I)
     if m:
         cands.append(m.group(1).decode("ascii", "ignore"))
-    cands += ["utf-8", "cp1252"]
     for cs in cands:
         try:
             return raw.decode(cs)
         except (UnicodeDecodeError, LookupError):
             continue
-    return raw.decode("utf-8", errors="replace")
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("cp1252", errors="replace") if not cands else raw.decode("utf-8", errors="replace")
 
 
 def fetch(url: str, retries: int = 3, timeout: int = 25) -> str:
     last: Exception | None = None
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={
-                "User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9",
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read()
                 charset = resp.headers.get_content_charset()
@@ -1210,12 +1210,15 @@ def scrape_cinema(cfg: dict, day: str, fetcher, debug_dir: Path | None) -> tuple
     errors: list[str] = []
     used: list[str] = []
     fetched_ok = False
+    last_page = ""
 
     for i, src in enumerate(cfg["sources"]):
         parser = PARSERS[src["type"]]
         try:
             html = fetcher(src["url"])
             fetched_ok = True
+            tm = re.search(r"(?is)<title[^>]*>(.*?)</title>", html)
+            last_page = f"titolo pagina: {clean(tm.group(1))[:60]!r}, {len(html)} caratteri" if tm else f"{len(html)} caratteri"
             if src.get("follow"):  # pagina indice: segue il primo link che combacia (es. ultimo post)
                 link = next((h for h in re.findall(r'href=["\']([^"\']+)["\']', html)
                              if re.search(src["follow"], h)), None)
@@ -1247,6 +1250,10 @@ def scrape_cinema(cfg: dict, day: str, fetcher, debug_dir: Path | None) -> tuple
         unique.setdefault((r["film"].lower(), r["date"], r["time"]), r)
     rows = list(unique.values())
 
+    if fetched_ok and not rows and not errors:
+        # pagina scaricata ma senza nemmeno una proiezione: di solito sito cambiato o pagina di blocco, non cinema vuoto.
+        # Segnarlo come errore fa riusare i dati precedenti e compare l'avviso "non aggiornati".
+        errors.append(f"nessuna proiezione trovata nella pagina ({last_page or 'struttura cambiata o accesso bloccato?'})")
     status = {
         "ok": fetched_ok and not (errors and not rows),
         "n": len(rows),
