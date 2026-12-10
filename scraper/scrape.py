@@ -1202,6 +1202,9 @@ def unify_titles(rows: list[dict]) -> list[tuple[str, str]]:
 
 # --------------------------------------------------------------------------- orchestrazione
 
+FAIL_DIR: Path | None = None   # impostata da main(): cartella data/debug
+
+
 def scrape_cinema(cfg: dict, day: str, fetcher, debug_dir: Path | None) -> tuple[list[dict], dict]:
     """Prova le fonti in ordine. mode='first': si ferma alla prima che trova orari;
     mode='all': unisce tutte le fonti."""
@@ -1211,12 +1214,14 @@ def scrape_cinema(cfg: dict, day: str, fetcher, debug_dir: Path | None) -> tuple
     used: list[str] = []
     fetched_ok = False
     last_page = ""
+    last_html = ""
 
     for i, src in enumerate(cfg["sources"]):
         parser = PARSERS[src["type"]]
         try:
             html = fetcher(src["url"])
             fetched_ok = True
+            last_html = html
             tm = re.search(r"(?is)<title[^>]*>(.*?)</title>", html)
             last_page = f"titolo pagina: {clean(tm.group(1))[:60]!r}, {len(html)} caratteri" if tm else f"{len(html)} caratteri"
             if src.get("follow"):  # pagina indice: segue il primo link che combacia (es. ultimo post)
@@ -1250,6 +1255,13 @@ def scrape_cinema(cfg: dict, day: str, fetcher, debug_dir: Path | None) -> tuple
         unique.setdefault((r["film"].lower(), r["date"], r["time"]), r)
     rows = list(unique.values())
 
+    if fetched_ok and not rows and not errors and FAIL_DIR is not None:
+        try:                                      # la pagina com'e' arrivata al server: serve per capire cosa e' cambiato
+            FAIL_DIR.mkdir(parents=True, exist_ok=True)
+            slim = re.sub(r"(?is)<(script|style|svg)\b.*?</\1>", "", last_html)
+            (FAIL_DIR / f"{cfg['id']}.html").write_text(slim[:600_000], encoding="utf-8")
+        except OSError:
+            pass
     if fetched_ok and not rows and not errors:
         # pagina scaricata ma senza nemmeno una proiezione: di solito sito cambiato o pagina di blocco, non cinema vuoto.
         # Segnarlo come errore fa riusare i dati precedenti e compare l'avviso "non aggiornati".
@@ -1304,6 +1316,8 @@ def apply_festival(all_rows: list[dict], base: Path, day: str) -> dict:
 
 def run(config_path: Path, out_path: Path, only: str | None = None,
         debug_dir: Path | None = None, fetcher=fetch, today: str | None = None) -> dict:
+    global FAIL_DIR
+    FAIL_DIR = out_path.parent / "debug" if fetcher is fetch else None   # nei test non si scrive nulla
     cinemas = json.loads(config_path.read_text(encoding="utf-8"))
     day = today or dt.datetime.now(TZ).date().isoformat()
 
