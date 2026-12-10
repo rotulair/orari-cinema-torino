@@ -9389,5 +9389,83 @@
    "anno": null
   },
   "checked": "2026-12-09"
+ },
+ "exit 8": {
+  "title": "Exit 8",
+  "url": "https://it.wikipedia.org/wiki/Exit_8_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Exit_8_logo.svg/250px-The_Exit_8_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Genki Kawamura",
+  "tmdb": {
+   "id": 1408208,
+   "title": "Exit 8",
+   "url": "https://www.themoviedb.org/movie/1408208?language=it-IT",
+   "poster_path": "/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
+   "runtime": 95,
+   "director": "川村元気",
+   "year": 2025,
+   "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+   "genres": [
+    "Horror",
+    "Mistero"
+   ],
+   "cast": [
+    "Kazunari Ninomiya",
+    "河内大和",
+    "浅沼成",
+    "花瀬琴音",
+    "小松菜奈",
+    "大塚ヒロタ"
+   ],
+   "original_title": "８番出口",
+   "release_date": "2025-08-03"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-10"
+ },
+ "puella magi madoka magica the movie il risveglio di walpurgis": {
+  "title": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+  "url": "https://it.wikipedia.org/wiki/Puella_Magi_Madoka_Magica_The_Movie_-_Il_risveglio_di_Walpurgis",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/0/0e/Poster_Madoka_Magica_Movie_4.jpeg/250px-Poster_Madoka_Magica_Movie_4.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Akiyuki Shinbō e Yukihiro Miyamoto",
+  "tmdb": {
+   "id": 822653,
+   "title": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
+   "url": "https://www.themoviedb.org/movie/822653?language=it-IT",
+   "poster_path": "/fvlFTJlLT6kGbl5bGSbNYRA2iYu.jpg",
+   "runtime": 120,
+   "director": "宮本幸裕, 新房昭之",
+   "year": 2026,
+   "overview": "Ultimamente, una certa voce ha iniziato a circolare — sussurrata piano tra le ragazze di Mitakihara. Il “Telefono Lucertola” esaudisce i desideri — in cambio si deve combattere le maledizioni che affliggono questo mondo. Nel frattempo, una serie di anomalie aveva iniziato a manifestarsi: una “ragazza senza Soul Gem” stava dando la caccia ai Wraith. Homura osservava la scena con serena compostezza; regnando come un Demone di questo mondo, deteneva il dominio assoluto su ogni cosa. — O almeno, così avrebbe dovuto essere…",
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Mistero",
+    "Fantasy"
+   ],
+   "cast": [
+    "Aoi Yuuki",
+    "Chiwa Saitō",
+    "Eri Kitamura",
+    "Ai Nonaka",
+    "Kaori Mizuhashi",
+    "Kana Asumi"
+   ],
+   "original_title": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "release_date": "2026-08-28"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-10"
  }
 }
