@@ -1,6 +1,7 @@
 """Test dei parser su HTML sintetico, costruito sulla struttura osservata nelle pagine reali.
 Eseguire con:  python -m unittest discover -s tests -v
 """
+import datetime as dt
 import json
 import sys
 import tempfile
@@ -1041,6 +1042,35 @@ class IdealPartiTest(unittest.TestCase):
         self.assertTrue(all(not r.get("tag") for r in rows))
         scrape.unify_titles(rows)
         self.assertEqual(len({r["film"] for r in rows}), 3)
+
+
+class SagaDuneTest(unittest.TestCase):
+    def test_re_release_non_e_nel_titolo(self):
+        self.assertEqual(scrape.strip_noise("DUNE PARTE DUE - RE-RELEASE"), "DUNE PARTE DUE")
+        self.assertEqual(scrape.strip_noise("ATMOS - DUNE PARTE 2 (RE-RELEASE)"), "DUNE PARTE 2")
+        self.assertEqual(scrape.strip_noise("(ANTEPRIMA) ATMOS - DUNE PARTE TRE"), "DUNE PARTE TRE")
+
+    def test_tre_dune_restano_tre_film(self):
+        rows = [{"cinema": "ideal", "film": t, "date": "2026-12-11", "time": "21:00"} for t in
+                ["DUNE PARTE TRE", "DUNE PARTE DUE - RE-RELEASE", "DUNE [2020] - RE-RELEASE", "DUNE PARTE 2 (RE-RELEASE)"]]
+        scrape.unify_titles(rows)
+        self.assertEqual(len({r["film"] for r in rows}), 3)
+        self.assertTrue(all(r.get("rer") for r in rows[1:]))
+
+    def test_marcatore_di_capitolo(self):
+        self.assertEqual((films.part_marker("Dune parte due"), films.part_marker("Dune: Part Two"),
+                          films.part_marker("Dune - Parte tre"), films.part_marker("Dune")), (2, 2, 3, None))
+
+    def test_tmdb_non_scambia_i_capitoli(self):
+        def cand(i, title, orig, year, sim):
+            return {"id": i, "title": title, "original_title": orig, "year": year, "release_date": f"{year}-01-01",
+                    "directors": ["Denis Villeneuve"], "sim": sim, "runtime": 150, "poster_path": "/p.jpg",
+                    "overview": "", "genres": [], "cast": []}
+        cands = [cand(1, "Dune", "Dune", 2021, 0.9), cand(2, "Dune - Parte due", "Dune: Part Two", 2024, 0.95)]
+        _, t, _ = films.decide("Dune parte due", "Denis Villeneuve", None, None, cands, dt.date(2026, 12, 10), True, [])
+        self.assertEqual(t["id"], 2)
+        _, t, _ = films.decide("Dune", "Denis Villeneuve", 2021, None, cands, dt.date(2026, 12, 10), True, [])
+        self.assertEqual(t["id"], 1)
 
 if __name__ == "__main__":
     unittest.main()
