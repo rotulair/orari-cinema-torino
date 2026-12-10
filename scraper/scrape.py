@@ -1036,6 +1036,13 @@ _LANG_NOTE = re.compile(r"\s*(?:[-–—:|]\s*|[(\[]\s*)?\b(?:" + _LANG + r")\s*
 _VO_PREFIX = re.compile(r"^\s*\((?:o\.?\s?v\.?|v\.?\s?o\.?(?:\s?s\.?)?)\)\s*", re.I)   # "(O.V.) THE HUNGER GAMES"
 
 
+# "DUNE PARTE DUE - RE-RELEASE", "Titolo (Re-release)": e' un'informazione sulla programmazione, non il titolo.
+_RERELEASE = re.compile(r"\s*(?:[-–—:|]\s*|[(\[]\s*)re-?release\s*[)\]]?\s*$", re.I)
+# "(ANTEPRIMA) ATMOS - DUNE PARTE TRE": formato/anteprima davanti al titolo
+_FORMAT_PREFIX = re.compile(r"^\s*(?:\((?:anteprima|lingua orig\w*|v\.?o\.?)\)\s*)?"
+                            r"(?:(?:atmos|infinity vision|imax|4dx|screenx|dolby \w+)\s*[-–—]\s*)?", re.I)
+
+
 def strip_noise(title: str) -> str:
     """'Titolo - V. O.' -> 'Titolo'; 'Titolo (Film in inglese)' -> 'Titolo'; 'Titolo 4K – WB 100th Anniversary' -> 'Titolo'."""
     t = _VO_PREFIX.sub("", title)
@@ -1045,8 +1052,13 @@ def strip_noise(title: str) -> str:
     if m:
         t = t[:m.start()]
     t = _EDITION.sub("", t)
+    t = _FORMAT_PREFIX.sub("", t)
+    t = _RERELEASE.sub("", t)
     t = re.sub(r"\s+4k\b", "", t, flags=re.I)
     return t.strip()
+
+
+_PART_WORDS = {"uno": "1", "due": "2", "tre": "3", "quattro": "4", "cinque": "5"}
 
 
 def compare_key(title: str) -> str:
@@ -1056,6 +1068,9 @@ def compare_key(title: str) -> str:
     t = unicodedata.normalize("NFD", t)
     t = "".join(c for c in t if not unicodedata.combining(c))
     words = [w for w in re.sub(r"[^a-z0-9]+", " ", t).split()]
+    for k in range(1, len(words)):                      # "parte due" = "parte 2": le saghe si scrivono in entrambi i modi
+        if words[k - 1] in ("parte", "capitolo", "part") and words[k] in _PART_WORDS:
+            words[k] = _PART_WORDS[words[k]]
     while len(words) > 1 and words[0] in _ARTICLES:
         words.pop(0)
     return " ".join(words)
@@ -1171,7 +1186,7 @@ def unify_titles(rows: list[dict]) -> list[tuple[str, str]]:
             if n != best:
                 merged.append((n, best))
     for r in rows:
-        if re.search(r"(?i)\b4k\b|\bried\b|\brid\.|restaurat|rimasterizz|remaster|anniversar|riedizione|ritorna", r["film"]):
+        if re.search(r"(?i)\b4k\b|\bried\b|\brid\.|restaurat|rimasterizz|remaster|anniversar|riedizione|ritorna|re-?release", r["film"]):
             r["rer"] = True                                   # riedizione di un film vecchio: serve a TMDB
         if (_VO_SUFFIX.search(r["film"]) or _VO_PREFIX.search(r["film"]) or _LANG_NOTE.search(r["film"])
                 or _vo_tail_match(r["film"])) and r.get("tag") != "VO":

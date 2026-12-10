@@ -297,6 +297,17 @@ def _months_from(today: dt.date, release: str | None) -> float | None:
         return None
 
 
+_NUM = {"uno": 1, "one": 1, "i": 1, "1": 1, "due": 2, "two": 2, "ii": 2, "2": 2, "tre": 3, "three": 3, "iii": 3, "3": 3,
+        "quattro": 4, "four": 4, "iv": 4, "4": 4, "cinque": 5, "five": 5, "v": 5, "5": 5}
+_PART = re.compile(r"\b(?:parte|part|capitolo|chapter)\s+(\w+)", re.I)
+
+
+def part_marker(title: str | None) -> int | None:
+    """'Dune parte due' / 'Dune: Part Two' -> 2; 'Dune' -> None. Serve a non scambiare i capitoli di una saga."""
+    m = _PART.search(_fold(title or ""))
+    return _NUM.get(m.group(1)) if m else None
+
+
 def decide(title: str, ref_dir: str | None, hint_year: int | None, wiki: dict | None,
            cands: list[dict], today: dt.date | None = None, rerelease: bool = False,
            notes: list[str] | None = None) -> tuple[dict | None, dict | None, str]:
@@ -334,7 +345,11 @@ def decide(title: str, ref_dir: str | None, hint_year: int | None, wiki: dict | 
     for c in cands:
         why = None
         m = surname_match(check_dir, c["directors"]) if check_dir else None
-        if c["sim"] < 0.85 and not (m is True and c["sim"] >= 0.5):
+        want_part = part_marker(title)
+        got_parts = {part_marker(c.get("title")), part_marker(c.get("original_title"))} - {None}
+        if (want_part and want_part not in got_parts) or (not want_part and got_parts):
+            why = f"capitolo diverso della saga ('{title}' / '{c.get('title')}')"
+        elif c["sim"] < 0.85 and not (m is True and c["sim"] >= 0.5):
             why = f"titolo diverso (somiglianza {c['sim']:.2f}: '{c.get('title')}' / '{c.get('original_title')}')"
         elif year and c["year"] and abs(c["year"] - year) > 1:
             why = f"anno {c['year']} != {year}"
