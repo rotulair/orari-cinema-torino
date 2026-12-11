@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T22:43:20+01:00",
- "today": "2026-12-10",
+ "generated_at": "2026-12-11T03:07:48+01:00",
+ "today": "2026-12-11",
  "cinemas": [
   {
    "id": "ideal",
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 220,
+    "n": 204,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:26+01:00"
+    "fetched_at": "2026-12-11T03:06:57+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 39799 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 39452 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:29+01:00"
+    "fetched_at": "2026-12-11T03:07:00+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:32+01:00"
+    "fetched_at": "2026-12-11T03:07:02+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:35+01:00"
+    "fetched_at": "2026-12-11T03:07:05+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:38+01:00"
+    "fetched_at": "2026-12-11T03:07:07+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:41+01:00"
+    "fetched_at": "2026-12-11T03:07:10+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:42+01:00"
+    "fetched_at": "2026-12-11T03:07:12+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:44+01:00"
+    "fetched_at": "2026-12-11T03:07:13+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:45+01:00"
+    "fetched_at": "2026-12-11T03:07:15+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:49+01:00"
+    "fetched_at": "2026-12-11T03:07:20+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 53893 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 51501 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:54+01:00"
+    "fetched_at": "2026-12-11T03:07:25+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:42:56+01:00"
+    "fetched_at": "2026-12-11T03:07:26+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:43:01+01:00"
+    "fetched_at": "2026-12-11T03:07:30+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:43:07+01:00"
+    "fetched_at": "2026-12-11T03:07:36+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:43:08+01:00"
+    "fetched_at": "2026-12-11T03:07:38+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:43:11+01:00"
+    "fetched_at": "2026-12-11T03:07:40+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:43:15+01:00"
+    "fetched_at": "2026-12-11T03:07:43+01:00"
    }
   },
   {
@@ -269,650 +269,11 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-10T22:43:19+01:00"
+    "fetched_at": "2026-12-11T03:07:47+01:00"
    }
   }
  ],
  "showtimes": [
-  {
-   "cinema": "centrale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-10",
-   "time": "16:30",
-   "tag": "ITA",
-   "regia": "Andrew Patterson",
-   "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "LA GABBIANELLA E IL GATTO",
-   "date": "2026-12-10",
-   "time": "15:00",
-   "tag": "",
-   "regia": "Enzo D’Alò",
-   "anno": 1998
-  },
-  {
-   "cinema": "centrale",
-   "film": "LEI CHE BRILLA NELLA BATTAGLIA",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "tag": "VO",
-   "regia": "Joséphine Japy",
-   "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Jirí Mádl",
-   "anno": 2026
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-10",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-10",
-   "time": "18:15",
-   "tag": "VO"
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-10",
-   "time": "20:45",
-   "tag": "VO"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "CLUB KID",
-   "date": "2026-12-10",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "CLUB KID",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "CLUB KID",
-   "date": "2026-12-10",
-   "time": "21:15",
-   "tag": "VO"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-10",
-   "time": "18:15",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "tag": "VO"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-10",
-   "time": "17:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'essere amato",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'essere amato",
-   "date": "2026-12-10",
-   "time": "18:15",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'essere amato",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "tag": "VO"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-10",
-   "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "ideal",
-   "film": "BUDDY - V.M. 14",
-   "date": "2026-12-10",
-   "time": "15:15",
-   "tag": "",
-   "room": "3",
-   "regia": "Casper Kelly",
-   "anno": 2026
-  },
-  {
-   "cinema": "ideal",
-   "film": "BUDDY - V.M. 14",
-   "date": "2026-12-10",
-   "time": "21:30",
-   "tag": "",
-   "room": "3",
-   "regia": "Casper Kelly",
-   "anno": 2026
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "tag": "",
-   "room": "4",
-   "regia": "Denis Villeneuve",
-   "rer": true,
-   "anno": 2020
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "tag": "ATMOS",
-   "room": "1",
-   "regia": "Denis Villeneuve",
-   "rer": true,
-   "anno": 2020
-  },
-  {
-   "cinema": "ideal",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-10",
-   "time": "15:00",
-   "tag": "",
-   "room": "5",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-10",
-   "time": "17:10",
-   "tag": "",
-   "room": "5",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "15:15",
-   "tag": "",
-   "room": "2",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "18:15",
-   "tag": "",
-   "room": "2",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "21:15",
-   "tag": "",
-   "room": "2",
-   "regia": "Francis Lawrence"
-  },
-  {
-   "cinema": "ideal",
-   "film": "ROCKY",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "tag": "4K",
-   "room": "1",
-   "regia": "John G. Avildsen",
-   "rer": true
-  },
-  {
-   "cinema": "ideal",
-   "film": "ROCKY",
-   "date": "2026-12-10",
-   "time": "21:30",
-   "tag": "4K",
-   "room": "5",
-   "regia": "John G. Avildsen",
-   "rer": true
-  },
-  {
-   "cinema": "ideal",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "19:15",
-   "tag": "",
-   "room": "3",
-   "regia": "Ti West"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "21:30",
-   "tag": "",
-   "room": "4",
-   "regia": "Ti West"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-10",
-   "time": "17:10",
-   "tag": "",
-   "room": "3",
-   "regia": "Paola Randi"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-10",
-   "time": "19:20",
-   "tag": "",
-   "room": "5",
-   "regia": "Paola Randi"
-  },
-  {
-   "cinema": "ideal",
-   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "tag": "",
-   "room": "4",
-   "regia": "Destin Daniel Cretton"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Cenere e diamanti",
-   "date": "2026-12-10",
-   "time": "20:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Giulio Regeni",
-   "date": "2026-12-10",
-   "time": "20:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "massimo",
-   "film": "I dannati di Varsavia",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "massimo",
-   "film": "I Swear",
-   "date": "2026-12-10",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "I Swear",
-   "date": "2026-12-10",
-   "time": "18:00",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "I Swear",
-   "date": "2026-12-10",
-   "time": "20:30",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-10",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-10",
-   "time": "18:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Le signorine di Wilko",
-   "date": "2026-12-10",
-   "time": "16:00",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Lost Paradise",
-   "date": "2026-12-10",
-   "time": "20:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "thespace",
-   "film": "Exit 8",
-   "date": "2026-12-10",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Exit 8",
-   "date": "2026-12-10",
-   "time": "22:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-10",
-   "time": "14:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-10",
-   "time": "17:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "14:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "18:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "21:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-10",
-   "time": "16:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-10",
-   "time": "14:35",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-10",
-   "time": "17:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-10",
-   "time": "22:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-10",
-   "time": "19:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "ROCKY",
-   "date": "2026-12-10",
-   "time": "21:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "14:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "17:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "19:15",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "22:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-10",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-10",
-   "time": "19:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-10",
-   "time": "22:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-10",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-10",
-   "time": "18:35",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-10",
-   "time": "20:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-10",
-   "time": "14:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-10",
-   "time": "16:35",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-10",
-   "time": "22:25",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Exit 8",
-   "date": "2026-12-10",
-   "time": "22:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-10",
-   "time": "17:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-10",
-   "time": "16:30",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-10",
-   "time": "21:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "ROCKY",
-   "date": "2026-12-10",
-   "time": "21:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
-   "date": "2026-12-10",
-   "time": "22:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SHREK",
-   "date": "2026-12-10",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-   "date": "2026-12-10",
-   "time": "21:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "tag": ""
-  },
   {
    "cinema": "centrale",
    "film": "IL CANTO DELLA FORESTA",
@@ -1094,6 +455,97 @@
    "film": "Zustìssia",
    "date": "2026-12-11",
    "time": "21:15",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-11",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-11",
+   "time": "21:15",
+   "tag": "VO"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-11",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'essere amato",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'essere amato",
+   "date": "2026-12-11",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'essere amato",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-11",
+   "time": "21:30",
    "tag": ""
   },
   {
@@ -1712,6 +1164,265 @@
    "time": "20:45",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "thespace",
+   "film": "Exit 8",
+   "date": "2026-12-11",
+   "time": "15:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Exit 8",
+   "date": "2026-12-11",
+   "time": "22:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "14:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "17:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "14:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "21:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "IL CORSETTO (LE CORSET)",
+   "date": "2026-12-11",
+   "time": "16:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-11",
+   "time": "14:35",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-11",
+   "time": "22:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-11",
+   "time": "19:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "ROCKY",
+   "date": "2026-12-11",
+   "time": "21:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "14:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "19:15",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "19:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-11",
+   "time": "22:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-11",
+   "time": "18:35",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-11",
+   "time": "20:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-11",
+   "time": "16:35",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "date": "2026-12-11",
+   "time": "22:25",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Exit 8",
+   "date": "2026-12-11",
+   "time": "22:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-11",
+   "time": "16:30",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-11",
+   "time": "21:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "ROCKY",
+   "date": "2026-12-11",
+   "time": "21:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SCROOGE E GLI SPIRITI DEL NATALE",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SHREK",
+   "date": "2026-12-11",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+   "date": "2026-12-11",
+   "time": "21:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "tag": ""
   },
   {
    "cinema": "centrale",

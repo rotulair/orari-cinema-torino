@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-10: 76 film con dati TMDB, 21 senza.
+Report TMDB del 2026-12-11: 72 film con dati TMDB, 20 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
@@ -18,8 +18,6 @@ Report TMDB del 2026-12-10: 76 film con dati TMDB, 21 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1552194 (2017): titolo diverso (somiglianza 0.38: '夜王誕生 ～女を喰らう男たち～' / '夜王誕生 ～女を喰らう男たち～'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
 - FRENEL STUDIO VOLUME 2  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
-- Giulio Regeni  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1606533 (2026): titolo diverso (somiglianza 0.54: 'Giulio Regeni - Tutto il male del mondo' / 'Giulio Regeni - Tutto il male del mondo')
 - Gojira  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1676006 (2007): titolo diverso (somiglianza 0.38: 'GOJIRA Radio Rebellion 2007' / 'GOJIRA Radio Rebellion 2007'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016')
 - I Swear  [regia dichiarata: -; anno: -; Wikipedia: no]
