@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-11: 72 film con dati TMDB, 20 senza.
+Report TMDB del 2026-12-11: 75 film con dati TMDB, 21 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
@@ -22,6 +22,8 @@ Report TMDB del 2026-12-11: 72 film con dati TMDB, 20 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1676006 (2007): titolo diverso (somiglianza 0.38: 'GOJIRA Radio Rebellion 2007' / 'GOJIRA Radio Rebellion 2007'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016')
 - I Swear  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 381418 (2016): titolo diverso (somiglianza 0.40: 'सनम तेरी कसम' / 'सनम तेरी कसम'); TMDB scartato id 18381 (2008): titolo diverso (somiglianza 0.51: 'C'est pas moi, je le jure!' / 'C'est pas moi, je le jure!'); TMDB scartato id 31981 (2009): titolo diverso (somiglianza 0.35: 'Jim Jefferies: I Swear to God' / 'Jim Jefferies: I Swear to God'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
+- Il Re dei Re. La più grande storia mai raccontata  [regia dichiarata: -; anno: -; Wikipedia: si]
+    motivo: TMDB scartato id 1181107 (2025): anno 2025 != 1965
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - L’incontro  [regia dichiarata: -; anno: -; Wikipedia: si]
