@@ -9520,5 +9520,44 @@
    "anno": null
   },
   "checked": "2026-12-10"
+ },
+ "rose": {
+  "title": "rose",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1176962,
+   "title": "Rose",
+   "url": "https://www.themoviedb.org/movie/1176962?language=it-IT",
+   "poster_path": "/flnb7COkqD4dZNZiCacNkai22vz.jpg",
+   "runtime": 94,
+   "director": "Markus Schleinzer",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Dramma",
+    "Storia",
+    "Guerra"
+   ],
+   "cast": [
+    "Sandra Hüller",
+    "Caro Braun",
+    "Marisa Growaldt",
+    "Robert Gwisdek",
+    "Godehard Giese",
+    "Maria Dragus"
+   ],
+   "original_title": "Rose",
+   "release_date": "2026-04-17"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 192 (1986): titolo diverso (somiglianza 0.55: 'Il nome della rosa' / 'The Name of the Rose'); TMDB scartato id 8643 (2005): titolo diverso (somiglianza 0.36: 'The Exorcism of Emily Rose' / 'The Exorcism of Emily Rose'); TMDB scartato id 21430 (1999): titolo diverso (somiglianza 0.48: 'New Rose Hotel' / 'New Rose Hotel'); TMDB scartato id 529983 (2019): titolo diverso (somiglianza 0.55: 'La rosa velenosa' / 'The Poison Rose')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-11"
  }
 }
