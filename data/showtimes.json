@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:48:18+01:00",
+ "generated_at": "2026-12-12T18:29:54+01:00",
  "today": "2026-12-12",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:32+01:00"
+    "fetched_at": "2026-12-12T18:29:02+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 38376 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:35+01:00"
+    "fetched_at": "2026-12-12T18:29:05+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 106,
+    "n": 97,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:37+01:00"
+    "fetched_at": "2026-12-12T18:29:08+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:39+01:00"
+    "fetched_at": "2026-12-12T18:29:11+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:42+01:00"
+    "fetched_at": "2026-12-12T18:29:14+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 50,
+    "n": 46,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:44+01:00"
+    "fetched_at": "2026-12-12T18:29:17+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 41,
+    "n": 37,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:46+01:00"
+    "fetched_at": "2026-12-12T18:29:18+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 45,
+    "n": 42,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:47+01:00"
+    "fetched_at": "2026-12-12T18:29:20+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 70,
+    "n": 65,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:49+01:00"
+    "fetched_at": "2026-12-12T18:29:21+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:52+01:00"
+    "fetched_at": "2026-12-12T18:29:25+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 48831 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:56+01:00"
+    "fetched_at": "2026-12-12T18:29:30+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:47:57+01:00"
+    "fetched_at": "2026-12-12T18:29:32+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:48:02+01:00"
+    "fetched_at": "2026-12-12T18:29:36+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:48:07+01:00"
+    "fetched_at": "2026-12-12T18:29:42+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 22,
+    "n": 19,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:48:08+01:00"
+    "fetched_at": "2026-12-12T18:29:44+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:48:10+01:00"
+    "fetched_at": "2026-12-12T18:29:46+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:48:14+01:00"
+    "fetched_at": "2026-12-12T18:29:50+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-12T14:48:17+01:00"
+    "fetched_at": "2026-12-12T18:29:53+01:00"
    }
   }
  ],
@@ -360,13 +360,6 @@
    "cinema": "duegiardini",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-12",
-   "time": "15:45",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-12",
    "time": "18:30",
    "tag": "Nirvana"
   },
@@ -381,29 +374,8 @@
    "cinema": "duegiardini",
    "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-12",
    "time": "19:30",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-12",
-   "time": "17:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-12",
-   "time": "16:00",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -423,20 +395,6 @@
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-12",
-   "time": "17:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-12",
    "time": "19:30",
    "tag": "Grande"
   },
@@ -446,13 +404,6 @@
    "date": "2026-12-12",
    "time": "21:30",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-12",
-   "time": "15:45",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -753,13 +704,6 @@
    "cinema": "marx",
    "film": "E' ANDATA COSI'",
    "date": "2026-12-12",
-   "time": "15:45",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-12",
    "time": "18:15",
    "tag": "Harpo"
   },
@@ -774,29 +718,8 @@
    "cinema": "marx",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-12",
-   "time": "16:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-12",
    "time": "20:45",
    "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-12",
-   "time": "17:30",
-   "tag": "Groucho"
   },
   {
    "cinema": "marx",
@@ -904,14 +827,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-12",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-12",
    "time": "18:00",
    "tag": "",
    "room": "2"
@@ -921,14 +836,6 @@
    "film": "FJORD",
    "date": "2026-12-12",
    "time": "20:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-12",
-   "time": "16:15",
    "tag": "",
    "room": "2"
   },
@@ -952,22 +859,6 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-12",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-12",
    "time": "19:30",
    "tag": "",
    "room": "1"
@@ -979,14 +870,6 @@
    "time": "21:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-12",
-   "time": "15:45",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -1022,22 +905,6 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-12",
-   "time": "15:25",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-12",
-   "time": "17:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
    "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-12",
    "time": "18:00",
@@ -1054,59 +921,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-12",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-12",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-12",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-12",
    "time": "20:00",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-12",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1136,14 +955,6 @@
    "cinema": "reposi",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-12",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-12",
    "time": "19:50",
    "tag": "",
    "room": "5"
@@ -1168,25 +979,9 @@
    "cinema": "romano",
    "film": "BUTTERFLY JAM",
    "date": "2026-12-12",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-12",
    "time": "18:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-12",
-   "time": "16:15",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1203,14 +998,6 @@
    "time": "20:45",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-12",
-   "time": "15:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
