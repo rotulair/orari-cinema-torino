@@ -1,9 +1,7 @@
-Report TMDB del 2026-12-13: 73 film con dati TMDB, 18 senza.
+Report TMDB del 2026-12-13: 73 film con dati TMDB, 17 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
-- CIAU CINE  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Dio non guarda l’orologio  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
