@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-12: 76 film con dati TMDB, 20 senza.
+Report TMDB del 2026-12-13: 73 film con dati TMDB, 19 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
@@ -27,9 +27,7 @@ Report TMDB del 2026-12-12: 76 film con dati TMDB, 20 senza.
 - L’incontro  [regia dichiarata: -; anno: -; Wikipedia: si]
     motivo: TMDB scartato id 12665 (1995): titolo diverso (somiglianza 0.31: 'Powder - un incontro straordinario con un altro essere' / 'Powder'); TMDB scartato id 1623125 (2026): titolo diverso (somiglianza 0.38: 'A Gorilla Story: l'incontro di David Attenborough' / 'A Gorilla Story: Told by David Attenborough'); TMDB scartato id 39230 (1982): titolo diverso (somiglianza 0.30: 'Mobile Suit Gundam : The movie 3 - Incontro nello spazio' / '機動戦士ガンダム III めぐりあい宇宙編'); TMDB scartato id 728526 (2021): titolo diverso (somiglianza 0.82: 'Encounter - L'incontro' / 'Encounter'); TMDB scartato id 451499 (2017): titolo diverso (somiglianza 0.62: 'Un incontro per la vita' / 'L'École buissonnière')
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 861205 (None): titolo diverso (somiglianza 0.74: 'The Executioner 3: Match Made in Heaven' / 'The Executioner 3: Match Made in Heaven'); TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente
-- Novecento Atto II  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1707197 (None): nessun riscontro e uscita ? non recente
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
 - RADIO PRAGA – LE ONDE DELLA LIBERTA’  [regia dichiarata: Jirí Mádl; anno: 2026; Wikipedia: si]
