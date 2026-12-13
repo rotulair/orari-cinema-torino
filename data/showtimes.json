@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:30:56+01:00",
+ "generated_at": "2026-12-13T10:59:18+01:00",
  "today": "2026-12-13",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:29:56+01:00"
+    "fetched_at": "2026-12-13T10:58:26+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 38007 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-13T07:29:59+01:00"
+    "fetched_at": "2026-12-13T10:58:29+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:01+01:00"
+    "fetched_at": "2026-12-13T10:58:32+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 26,
+    "n": 35,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:04+01:00"
+    "fetched_at": "2026-12-13T10:58:35+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 43,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:07+01:00"
+    "fetched_at": "2026-12-13T10:58:38+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:10+01:00"
+    "fetched_at": "2026-12-13T10:58:41+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:12+01:00"
+    "fetched_at": "2026-12-13T10:58:42+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:13+01:00"
+    "fetched_at": "2026-12-13T10:58:44+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 57,
+    "n": 55,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:15+01:00"
+    "fetched_at": "2026-12-13T10:58:45+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:23+01:00"
+    "fetched_at": "2026-12-13T10:58:49+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 44887 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:28+01:00"
+    "fetched_at": "2026-12-13T10:58:53+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:31+01:00"
+    "fetched_at": "2026-12-13T10:58:55+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:37+01:00"
+    "fetched_at": "2026-12-13T10:59:00+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:44+01:00"
+    "fetched_at": "2026-12-13T10:59:07+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:45+01:00"
+    "fetched_at": "2026-12-13T10:59:08+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:48+01:00"
+    "fetched_at": "2026-12-13T10:59:11+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": true,
+    "ok": false,
     "n": 17,
-    "source": "Sito ufficiale",
-    "error": null,
-    "stale": false,
-    "fetched_at": "2026-12-13T07:30:52+01:00"
+    "source": null,
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 12040 caratteri)",
+    "stale": true,
+    "fetched_at": "2026-12-13T10:59:13+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-13T07:30:55+01:00"
+    "fetched_at": "2026-12-13T10:59:17+01:00"
    }
   }
  ],
@@ -555,7 +555,7 @@
    "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-13",
    "time": "19:30",
-   "tag": ""
+   "tag": "VO"
   },
   {
    "cinema": "greenwich",
@@ -568,14 +568,7 @@
    "cinema": "greenwich",
    "film": "L'essere amato",
    "date": "2026-12-13",
-   "time": "18:15",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'essere amato",
-   "date": "2026-12-13",
-   "time": "21:00",
+   "time": "18:00",
    "tag": ""
   },
   {
@@ -584,6 +577,13 @@
    "date": "2026-12-13",
    "time": "21:30",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "You Can See Everything",
+   "date": "2026-12-13",
+   "time": "20:30",
+   "tag": "VO"
   },
   {
    "cinema": "ideal",
@@ -874,14 +874,6 @@
   },
   {
    "cinema": "nazionale",
-   "film": "DONNE",
-   "date": "2026-12-13",
-   "time": "10:00",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-13",
    "time": "16:00",
@@ -980,14 +972,6 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-12-13",
-   "time": "09:45",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-13",
    "time": "15:45",
    "tag": "",
    "room": "4"
@@ -1074,7 +1058,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "15:30",
    "tag": "",
@@ -1082,7 +1066,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "17:40",
    "tag": "",
@@ -1090,7 +1074,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "20:00",
    "tag": "",
@@ -1236,35 +1220,49 @@
    "cinema": "thespace",
    "film": "Exit 8",
    "date": "2026-12-13",
-   "time": "00:30",
+   "time": "13:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Exit 8",
    "date": "2026-12-13",
-   "time": "22:00",
+   "time": "22:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-13",
-   "time": "14:00",
+   "time": "11:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "14:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-12-13",
+   "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-13",
-   "time": "16:10",
+   "time": "12:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Hunger Games: L'alba sulla mietitura",
+   "date": "2026-12-13",
+   "time": "17:00",
    "tag": ""
   },
   {
@@ -1278,49 +1276,49 @@
    "cinema": "thespace",
    "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-13",
-   "time": "20:55",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hunger Games: L'alba sulla mietitura",
-   "date": "2026-12-13",
-   "time": "22:10",
+   "time": "21:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-13",
-   "time": "15:45",
+   "time": "15:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
-   "time": "00:20",
+   "time": "11:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
-   "time": "14:05",
+   "time": "13:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
-   "time": "16:25",
+   "time": "15:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
-   "time": "19:45",
+   "time": "18:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-13",
+   "time": "16:40",
    "tag": ""
   },
   {
@@ -1328,13 +1326,6 @@
    "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
    "date": "2026-12-13",
    "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-13",
-   "time": "19:40",
    "tag": ""
   },
   {
@@ -1348,71 +1339,127 @@
    "cinema": "thespace",
    "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-13",
-   "time": "16:40",
+   "time": "11:35",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-13",
-   "time": "23:55",
+   "time": "14:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-12-13",
+   "time": "17:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Scrooge e gli spiriti del Natale",
+   "date": "2026-12-13",
+   "time": "22:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-13",
-   "time": "15:15",
+   "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-13",
-   "time": "22:35",
+   "time": "14:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-13",
+   "time": "16:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-13",
-   "time": "16:00",
+   "time": "11:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-13",
-   "time": "18:20",
+   "time": "16:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-13",
-   "time": "21:20",
+   "time": "20:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-13",
+   "time": "22:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-13",
-   "time": "00:20",
+   "time": "13:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-13",
-   "time": "14:15",
+   "time": "20:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-13",
-   "time": "18:45",
+   "time": "23:05",
    "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-12-13",
+   "time": "18:10",
+   "tag": "VO"
+  },
+  {
+   "cinema": "thespace",
+   "film": "You Can See Everything",
+   "date": "2026-12-13",
+   "time": "20:35",
+   "tag": "VO"
   },
   {
    "cinema": "uci",
@@ -1423,16 +1470,9 @@
   },
   {
    "cinema": "uci",
-   "film": "Buddy",
-   "date": "2026-12-13",
-   "time": "23:55",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
    "film": "Detective Conan - L'angelo ribelle dell'autostrada",
    "date": "2026-12-13",
-   "time": "18:50",
+   "time": "19:10",
    "tag": ""
   },
   {
@@ -1444,23 +1484,9 @@
   },
   {
    "cinema": "uci",
-   "film": "Exit 8",
-   "date": "2026-12-13",
-   "time": "23:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-13",
    "time": "11:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-13",
-   "time": "13:40",
    "tag": ""
   },
   {
@@ -1530,7 +1556,7 @@
    "cinema": "uci",
    "film": "I Swear",
    "date": "2026-12-13",
-   "time": "19:00",
+   "time": "18:30",
    "tag": ""
   },
   {
@@ -1544,7 +1570,7 @@
    "cinema": "uci",
    "film": "IL CORSETTO (LE CORSET)",
    "date": "2026-12-13",
-   "time": "16:40",
+   "time": "15:30",
    "tag": ""
   },
   {
@@ -1558,7 +1584,7 @@
    "cinema": "uci",
    "film": "Il mio nemico immaginario",
    "date": "2026-12-13",
-   "time": "18:30",
+   "time": "19:00",
    "tag": ""
   },
   {
@@ -1570,35 +1596,28 @@
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "10:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
-   "date": "2026-12-13",
-   "time": "13:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "16:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "19:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-13",
    "time": "21:40",
    "tag": ""
@@ -1607,7 +1626,7 @@
    "cinema": "uci",
    "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
    "date": "2026-12-13",
-   "time": "10:30",
+   "time": "10:10",
    "tag": "VO"
   },
   {
@@ -1684,7 +1703,7 @@
    "cinema": "uci",
    "film": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
    "date": "2026-12-13",
-   "time": "19:10",
+   "time": "16:00",
    "tag": ""
   },
   {
@@ -1698,21 +1717,28 @@
    "cinema": "uci",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-13",
-   "time": "14:10",
+   "time": "13:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-13",
-   "time": "16:20",
+   "time": "16:40",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-13",
-   "time": "19:40",
+   "time": "19:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-13",
+   "time": "22:10",
    "tag": ""
   },
   {
@@ -1731,9 +1757,9 @@
   },
   {
    "cinema": "uci",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+   "film": "You Can See Everything",
    "date": "2026-12-13",
-   "time": "22:20",
+   "time": "18:10",
    "tag": ""
   },
   {
@@ -2362,7 +2388,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-14",
    "time": "15:30",
    "tag": "",
@@ -2370,7 +2396,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-14",
    "time": "17:40",
    "tag": "",
@@ -2378,7 +2404,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-14",
    "time": "20:00",
    "tag": "",
@@ -3103,7 +3129,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-15",
    "time": "15:30",
    "tag": "",
@@ -3111,7 +3137,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-15",
    "time": "17:40",
    "tag": "",
@@ -3119,7 +3145,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "La notte delle fragole",
+   "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-15",
    "time": "20:00",
    "tag": "",
