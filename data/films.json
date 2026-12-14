@@ -8074,7 +8074,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-07"
+  "checked": "2026-12-14"
  },
  "durata": {
   "title": "Durata:",
@@ -9037,15 +9037,38 @@
   "url": null,
   "poster": null,
   "director": null,
-  "tmdb": null,
+  "tmdb": {
+   "id": 1317149,
+   "title": "I Swear - È più forte di me",
+   "url": "https://www.themoviedb.org/movie/1317149?language=it-IT",
+   "poster_path": "/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+   "runtime": 121,
+   "director": "Kirk Jones",
+   "year": 2025,
+   "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+   "genres": [
+    "Dramma",
+    "Storia"
+   ],
+   "cast": [
+    "Robert Aramayo",
+    "Maxine Peake",
+    "Peter Mullan",
+    "Shirley Henderson",
+    "Scott Ellis Watson",
+    "David Carlyle"
+   ],
+   "original_title": "I Swear",
+   "release_date": "2025-09-22"
+  },
   "t": true,
   "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 381418 (2016): titolo diverso (somiglianza 0.40: 'सनम तेरी कसम' / 'सनम तेरी कसम'); TMDB scartato id 18381 (2008): titolo diverso (somiglianza 0.51: 'C'est pas moi, je le jure!' / 'C'est pas moi, je le jure!'); TMDB scartato id 31981 (2009): titolo diverso (somiglianza 0.35: 'Jim Jefferies: I Swear to God' / 'Jim Jefferies: I Swear to God'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato",
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 381418 (2016): titolo diverso (somiglianza 0.40: 'सनम तेरी कसम' / 'सनम तेरी कसम'); TMDB scartato id 1044736 (2025): nessun riscontro e uscita 2025 non recente; TMDB scartato id 18381 (2008): titolo diverso (somiglianza 0.51: 'C'est pas moi, je le jure!' / 'C'est pas moi, je le jure!'); TMDB scartato id 31981 (2009): titolo diverso (somiglianza 0.35: 'Jim Jefferies: I Swear to God' / 'Jim Jefferies: I Swear to God')",
   "ref": {
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-07"
+  "checked": "2026-12-14"
  },
  "nella gioia e nel dolore": {
   "title": "NELLA GIOIA E NEL DOLORE",
