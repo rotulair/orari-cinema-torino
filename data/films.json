@@ -9582,5 +9582,43 @@
    "anno": null
   },
   "checked": "2026-12-11"
+ },
+ "it ends": {
+  "title": "It Ends",
+  "url": "https://it.wikipedia.org/wiki/It_Ends",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/93/It_Ends_scena_film.jpeg/250px-It_Ends_scena_film.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Alexander Ullom, al suo esordio alla regia",
+  "tmdb": {
+   "id": 1422011,
+   "title": "It Ends",
+   "url": "https://www.themoviedb.org/movie/1422011?language=it-IT",
+   "poster_path": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
+   "runtime": 89,
+   "director": "Alexander Ullom",
+   "year": 2026,
+   "overview": "Quattro amici appena diplomati partono per un giro in auto a tarda notte, sperando di godersi un’ultima serata insieme prima che le loro vie si dividano, ma si ritrovano intrappolati in una misteriosa strada senza fine, circondati da fenomeni inspiegabili e presenze terrificanti. Mentre la realtà sembra sgretolarsi intorno a loro, dovranno decidere se accettare il proprio destino o tentare una fuga impossibile.",
+   "genres": [
+    "Horror",
+    "Mistero"
+   ],
+   "cast": [
+    "Phinehas Yoon",
+    "Akira Jackson",
+    "Noah Toth",
+    "Mitchell Cole",
+    "Jenny Doyle",
+    "Jon Linstad"
+   ],
+   "original_title": "It Ends",
+   "release_date": "2026-08-21"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1301337 (2024): titolo diverso (somiglianza 0.61: 'Svemu dođe kraj' / 'Svemu dođe kraj'); TMDB scartato id 1434426 (2025): titolo diverso (somiglianza 0.47: 'Soneriada 4: It Ends Now' / 'Soneriada 4: It Ends Now')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-14"
  }
 }
