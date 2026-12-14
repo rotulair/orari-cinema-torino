@@ -9620,5 +9620,44 @@
    "anno": null
   },
   "checked": "2026-12-14"
+ },
+ "un talento per il crimine": {
+  "title": "Un talento per il crimine",
+  "url": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/4/40/TalentoCrimine2026.png/250px-TalentoCrimine2026.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Anton Corbijn",
+  "tmdb": {
+   "id": 1084409,
+   "title": "Un talento per il crimine",
+   "url": "https://www.themoviedb.org/movie/1084409?language=it-IT",
+   "poster_path": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
+   "runtime": 106,
+   "director": "Anton Corbijn",
+   "year": 2026,
+   "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
+   "genres": [
+    "Thriller",
+    "Dramma",
+    "Crime"
+   ],
+   "cast": [
+    "Helen Mirren",
+    "Alden Ehrenreich",
+    "Olivia Cooke",
+    "Juliet Stevenson",
+    "James Faulkner",
+    "Brid Brennan"
+   ],
+   "original_title": "A Talent for Murder",
+   "release_date": "2026-10-23"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-14"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:34:10+01:00",
+ "generated_at": "2026-12-14T18:55:32+01:00",
  "today": "2026-12-14",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 150,
+    "n": 163,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:25+01:00"
+    "fetched_at": "2026-12-14T18:54:37+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36454 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 38057 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:27+01:00"
+    "fetched_at": "2026-12-14T18:54:41+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 68,
+    "n": 58,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:30+01:00"
+    "fetched_at": "2026-12-14T18:54:44+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:32+01:00"
+    "fetched_at": "2026-12-14T18:54:46+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:35+01:00"
+    "fetched_at": "2026-12-14T18:54:48+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 20,
+    "n": 15,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:37+01:00"
+    "fetched_at": "2026-12-14T18:54:51+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 21,
+    "n": 17,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:39+01:00"
+    "fetched_at": "2026-12-14T18:54:52+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 27,
+    "n": 23,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:40+01:00"
+    "fetched_at": "2026-12-14T18:54:54+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 40,
+    "n": 34,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:42+01:00"
+    "fetched_at": "2026-12-14T18:54:56+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:45+01:00"
+    "fetched_at": "2026-12-14T18:55:00+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 52760 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:48+01:00"
+    "fetched_at": "2026-12-14T18:55:05+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 27,
+    "n": 21,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:50+01:00"
+    "fetched_at": "2026-12-14T18:55:07+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:54+01:00"
+    "fetched_at": "2026-12-14T18:55:13+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:33:59+01:00"
+    "fetched_at": "2026-12-14T18:55:19+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 8,
+    "n": 10,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:34:01+01:00"
+    "fetched_at": "2026-12-14T18:55:21+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:34:03+01:00"
+    "fetched_at": "2026-12-14T18:55:24+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:34:07+01:00"
+    "fetched_at": "2026-12-14T18:55:27+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-14T11:34:10+01:00"
+    "fetched_at": "2026-12-14T18:55:31+01:00"
    }
   }
  ],
@@ -298,15 +298,6 @@
    "tag": "ITA",
    "regia": "Andrew Patterson",
    "anno": 2025
-  },
-  {
-   "cinema": "centrale",
-   "film": "LA GABBIANELLA E IL GATTO",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "",
-   "regia": "Enzo D’Alò",
-   "anno": 1998
   },
   {
    "cinema": "centrale",
@@ -349,13 +340,6 @@
    "cinema": "duegiardini",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-14",
-   "time": "15:45",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-14",
    "time": "18:30",
    "tag": "Nirvana"
   },
@@ -368,38 +352,10 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "19:30",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-14",
-   "time": "17:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-14",
-   "time": "16:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-14",
-   "time": "18:00",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -407,20 +363,6 @@
    "date": "2026-12-14",
    "time": "20:45",
    "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-14",
-   "time": "17:30",
-   "tag": "Grande"
   },
   {
    "cinema": "eliseo",
@@ -435,13 +377,6 @@
    "date": "2026-12-14",
    "time": "21:30",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-14",
-   "time": "15:45",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -501,21 +436,21 @@
   },
   {
    "cinema": "greenwich",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "15:30",
    "tag": ""
   },
   {
    "cinema": "greenwich",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "greenwich",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "19:30",
    "tag": ""
@@ -616,7 +551,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "16:45",
    "tag": "",
@@ -690,13 +625,6 @@
    "cinema": "marx",
    "film": "E' ANDATA COSI'",
    "date": "2026-12-14",
-   "time": "15:45",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-14",
    "time": "18:15",
    "tag": "Harpo"
   },
@@ -711,29 +639,8 @@
    "cinema": "marx",
    "film": "SE DOMANI NON TORNO",
    "date": "2026-12-14",
-   "time": "16:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-14",
    "time": "20:45",
    "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-14",
-   "time": "17:30",
-   "tag": "Groucho"
   },
   {
    "cinema": "marx",
@@ -825,31 +732,7 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-14",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-14",
-   "time": "18:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-14",
    "time": "20:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-14",
-   "time": "16:15",
    "tag": "",
    "room": "2"
   },
@@ -873,22 +756,6 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-14",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-14",
    "time": "19:30",
    "tag": "",
    "room": "1"
@@ -900,14 +767,6 @@
    "time": "21:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-14",
-   "time": "15:45",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -943,30 +802,6 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-14",
-   "time": "15:25",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-14",
-   "time": "17:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hunger Games: L'alba sulla mietitura",
-   "date": "2026-12-14",
-   "time": "18:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
    "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-14",
    "time": "21:30",
@@ -975,59 +810,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-14",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL CORSETTO (LE CORSET)",
-   "date": "2026-12-14",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-14",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-14",
    "time": "20:00",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-14",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1057,14 +844,6 @@
    "cinema": "reposi",
    "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
    "date": "2026-12-14",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-   "date": "2026-12-14",
    "time": "19:50",
    "tag": "",
    "room": "5"
@@ -1089,25 +868,9 @@
    "cinema": "romano",
    "film": "BUTTERFLY JAM",
    "date": "2026-12-14",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-14",
    "time": "18:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-14",
-   "time": "16:15",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1124,22 +887,6 @@
    "time": "20:45",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-14",
-   "time": "15:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-14",
-   "time": "18:00",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
@@ -1186,14 +933,14 @@
   },
   {
    "cinema": "thespace",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "17:05",
    "tag": ""
@@ -1389,7 +1136,7 @@
   },
   {
    "cinema": "uci",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-14",
    "time": "17:40",
    "tag": ""
@@ -1611,9 +1358,44 @@
   },
   {
    "cinema": "duegiardini",
+   "film": "Club Kid",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-15",
    "time": "21:01",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-15",
+   "time": "15:45",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-15",
+   "time": "18:30",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-15",
+   "time": "21:00",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "Il corsetto",
+   "date": "2026-12-15",
+   "time": "16:00",
    "tag": "Nirvana"
   },
   {
@@ -1760,7 +1542,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-15",
    "time": "16:45",
    "tag": "",
@@ -1994,7 +1776,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-15",
    "time": "16:15",
    "tag": "",
@@ -2122,7 +1904,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-15",
    "time": "15:45",
    "tag": "",
@@ -2130,7 +1912,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-15",
    "time": "17:40",
    "tag": "",
@@ -2464,6 +2246,52 @@
    "regia": "Denis Villeneuve"
   },
   {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-16",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-16",
+   "time": "17:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Il corsetto",
+   "date": "2026-12-16",
+   "time": "15:15",
+   "tag": "",
+   "room": "4",
+   "regia": "Louis Clichy"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY",
+   "date": "2026-12-16",
+   "time": "21:30",
+   "tag": "4K",
+   "room": "5",
+   "regia": "John G. Avildsen",
+   "rer": true
+  },
+  {
+   "cinema": "ideal",
+   "film": "SE DOMANI NON TORNO",
+   "date": "2026-12-16",
+   "time": "19:20",
+   "tag": "",
+   "room": "5",
+   "regia": "Paola Randi"
+  },
+  {
    "cinema": "marx",
    "film": "FRENEL STUDIO VOLUME 2",
    "date": "2026-12-16",
@@ -2560,7 +2388,7 @@
   },
   {
    "cinema": "nazionale",
-   "film": "IL CORSETTO (LE CORSET)",
+   "film": "Il corsetto",
    "date": "2026-12-16",
    "time": "16:15",
    "tag": "",
@@ -2875,6 +2703,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-17",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-17",
    "time": "15:40",
@@ -2899,6 +2736,30 @@
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -3048,6 +2909,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-18",
    "time": "15:40",
@@ -3072,6 +2942,22 @@
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -3246,6 +3132,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-19",
    "time": "15:40",
@@ -3270,6 +3165,30 @@
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -3436,6 +3355,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-20",
    "time": "15:40",
@@ -3460,6 +3388,30 @@
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-20",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -3609,6 +3561,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-21",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-21",
    "time": "15:40",
@@ -3633,6 +3594,30 @@
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "ideal",
@@ -3726,6 +3711,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-22",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-22",
    "time": "15:40",
@@ -3753,6 +3747,30 @@
   },
   {
    "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-22",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
    "film": "Sul sentiero dei mostri",
    "date": "2026-12-22",
    "time": "20:30",
@@ -3766,6 +3784,30 @@
    "time": "18:00",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Un talento per il crimine",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Un talento per il crimine",
+   "date": "2026-12-22",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Un talento per il crimine",
+   "date": "2026-12-22",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
   },
   {
    "cinema": "ideal",
@@ -3865,6 +3907,15 @@
    "tag": "",
    "room": "2",
    "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-23",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
   },
   {
    "cinema": "ideal",
@@ -3903,11 +3954,59 @@
   },
   {
    "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
    "film": "Un milione di anni fa",
    "date": "2026-12-23",
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Un talento per il crimine",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Un talento per il crimine",
+   "date": "2026-12-23",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Un talento per il crimine",
+   "date": "2026-12-23",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
   },
   {
    "cinema": "ideal",
@@ -4007,6 +4106,15 @@
    "tag": "",
    "room": "2",
    "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
+   "date": "2026-12-24",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jason Hand, Fawn Veerasunthorn"
   },
   {
    "cinema": "ideal",
