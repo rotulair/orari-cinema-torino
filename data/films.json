@@ -9659,5 +9659,20 @@
    "anno": null
   },
   "checked": "2026-12-14"
+ },
+ "dune parte": {
+  "title": "DUNE - PARTE",
+  "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dune_part_three_title_with_orange_awesome_background.jpg/250px-Dune_part_three_title_with_orange_awesome_background.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Denis Villeneuve",
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1170608 (2026): capitolo diverso della saga ('DUNE - PARTE' / 'Dune - Parte tre'); TMDB scartato id 693134 (2024): capitolo diverso della saga ('DUNE - PARTE' / 'Dune - Parte due'); TMDB scartato id 438631 (2021): anno 2021 != 2026",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-15"
  }
 }
