@@ -1,9 +1,7 @@
-Report TMDB del 2026-12-15: 67 film con dati TMDB, 15 senza.
+Report TMDB del 2026-12-16: 63 film con dati TMDB, 13 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
-- Dio non guarda l’orologio  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 1372489 (2025): titolo diverso (somiglianza 0.42: 'Doraemon: Il film - Nobita e il racconto  del mondo della pittura' / '映画ドラえもん のび太の絵世界物語'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 70841 (2006): titolo diverso (somiglianza 0.51: 'Doraemon: Il film - Il dinosauro di Nobita' / '映画ドラえもん のび太の恐竜2006'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦')
 - DUNE - PARTE  [regia dichiarata: -; anno: -; Wikipedia: si]
@@ -24,8 +22,6 @@ Report TMDB del 2026-12-15: 67 film con dati TMDB, 15 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1707197 (None): nessun riscontro e uscita ? non recente
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
-- RADIO PRAGA – LE ONDE DELLA LIBERTA’  [regia dichiarata: Jirí Mádl; anno: 2026; Wikipedia: si]
-    motivo: TMDB scartato id 1251621 (2024): anno 2024 != 2026
 - Sottodiciotto Film Festival & Campus  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
