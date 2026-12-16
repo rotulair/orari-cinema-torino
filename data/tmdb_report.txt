@@ -1,9 +1,11 @@
-Report TMDB del 2026-12-16: 64 film con dati TMDB, 13 senza.
+Report TMDB del 2026-12-16: 59 film con dati TMDB, 13 senza.
 
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 1372489 (2025): titolo diverso (somiglianza 0.42: 'Doraemon: Il film - Nobita e il racconto  del mondo della pittura' / '映画ドラえもん のび太の絵世界物語'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 70841 (2006): titolo diverso (somiglianza 0.51: 'Doraemon: Il film - Il dinosauro di Nobita' / '映画ドラえもん のび太の恐竜2006'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦')
+- Dune  [regia dichiarata: -; anno: -; Wikipedia: si]
+    motivo: TMDB scartato id 841 (1984): anno 1984 != 2020; TMDB scartato id 320003 (2015): titolo diverso (somiglianza 0.32: 'Journal d'une femme de chambre' / 'Journal d'une femme de chambre'); TMDB scartato id 582887 (2019): titolo diverso (somiglianza 0.25: 'I migliori anni della nostra vita' / 'Les plus belles années d'une vie'); TMDB scartato id 744738 (2020): titolo diverso (somiglianza 0.51: 'Dune Drifter' / 'Dune Drifter'); TMDB scartato id 683405 (2020): titolo diverso (somiglianza 0.24: 'Chine : chronique d'une quarantaine' / 'Chine : chronique d'une quarantaine')
 - DUNE - PARTE  [regia dichiarata: -; anno: -; Wikipedia: si]
     motivo: TMDB scartato id 1170608 (2026): capitolo diverso della saga ('DUNE - PARTE' / 'Dune - Parte tre'); TMDB scartato id 693134 (2024): capitolo diverso della saga ('DUNE - PARTE' / 'Dune - Parte due'); TMDB scartato id 438631 (2021): anno 2021 != 2026
 - Durata:  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -14,8 +16,6 @@ Report TMDB del 2026-12-16: 64 film con dati TMDB, 13 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Gojira  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016'); TMDB scartato id 1560792 (2025): titolo diverso (somiglianza 0.58: 'Gojira e Monstro' / 'Gojira e Monstro'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks')
-- Il Re dei Re. La più grande storia mai raccontata  [regia dichiarata: -; anno: -; Wikipedia: si]
-    motivo: TMDB scartato id 1181107 (2025): anno 2025 != 1965
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]
