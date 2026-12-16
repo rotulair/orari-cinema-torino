@@ -9711,5 +9711,43 @@
    "anno": null
   },
   "checked": "2026-12-16"
+ },
+ "dune part three": {
+  "title": "DUNE PART THREE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1170608,
+   "title": "Dune - Parte tre",
+   "url": "https://www.themoviedb.org/movie/1170608?language=it-IT",
+   "poster_path": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+   "runtime": 150,
+   "director": "Denis Villeneuve",
+   "year": 2026,
+   "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+   "genres": [
+    "Fantascienza",
+    "Avventura"
+   ],
+   "cast": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson",
+    "Isaach de Bankolé"
+   ],
+   "original_title": "Dune: Part Three",
+   "release_date": "2026-12-15"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1877852 (2026): titolo diverso (somiglianza 0.77: 'On Set of Dune: Part Three' / 'On Set of Dune: Part Three'); TMDB scartato id 1880951 (2026): titolo diverso (somiglianza 0.75: 'The Making of Dune: Part Three' / 'The Making of Dune: Part Three')",
+  "ref": {
+   "regia": "Denis Villeneuve",
+   "anno": null
+  },
+  "checked": "2026-12-16"
  }
 }
