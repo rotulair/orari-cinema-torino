@@ -9749,5 +9749,82 @@
    "anno": null
   },
   "checked": "2026-12-16"
+ },
+ "milano calibro 9": {
+  "title": "MILANO CALIBRO 9",
+  "url": "https://it.wikipedia.org/wiki/Milano_calibro_9",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f6/Milano_calibro_9_%28Titoli_di_testa%29.PNG/250px-Milano_calibro_9_%28Titoli_di_testa%29.PNG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Fernando Di Leo",
+  "tmdb": {
+   "id": 40022,
+   "title": "Milano Calibro 9",
+   "url": "https://www.themoviedb.org/movie/40022?language=it-IT",
+   "poster_path": "/clTWmsGVvtjNOnjBaVEushpzrBZ.jpg",
+   "runtime": 100,
+   "director": "Fernando Di Leo",
+   "year": 1972,
+   "overview": "Il malavitoso Rocco Musco e un compare sorvegliano una spedizione di valuta clandestina in dollari, trasferita a Milano ad opera di alcuni corrieri; il plico, nel percorso che parte da piazza del Duomo e prosegue in metropolitana, durante gli scambi tra i vari corrieri viene misteriosamente sostituito e i soldi spariscono...",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "cast": [
+    "Gastone Moschin",
+    "Barbara Bouchet",
+    "Mario Adorf",
+    "Frank Wolff",
+    "Luigi Pistilli",
+    "Ivo Garrani"
+   ],
+   "original_title": "Milano Calibro 9",
+   "release_date": "1972-02-15"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-16"
+ },
+ "my fair lady": {
+  "title": "MY FAIR LADY",
+  "url": "https://it.wikipedia.org/wiki/My_Fair_Lady_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/2/25/My_Fair_Lady_%28film%29.png/250px-My_Fair_Lady_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "George Cukor",
+  "tmdb": {
+   "id": 11113,
+   "title": "My Fair Lady",
+   "url": "https://www.themoviedb.org/movie/11113?language=it-IT",
+   "poster_path": "/hymgOhroTX5XyLRMmZhWTU2F8KL.jpg",
+   "runtime": 170,
+   "director": "George Cukor",
+   "year": 1964,
+   "overview": "Il professor Higgins (Rex Harrison), glottologo britannico di fama internazionale, scommette con l'amico Pickering (Wilfrid Hyde-White) di riuscire a trasformare la povera fioraia Eliza Doolittle (Audrey Hepburn) in una dama di alta classe, entro sei mesi. Dopo estenuanti tentativi ed un fallimento iniziale, all'ippodromo con tutti i signori più illustri, Eliza viene apprezzata per i modi e l'eleganza dall'alta società londinese. Concluso l'esperimento la fioraia dovrebbe tornare al suo contesto sociale, ma i cambiamenti avvenuti e l'innamoramento verso il suo mentore Higgins, fanno sì che Eliza decida di restare in casa del professore. Rifiutata da quest'ultimo fugge disperata, e solo allor",
+   "genres": [
+    "Commedia",
+    "Musica",
+    "Dramma"
+   ],
+   "cast": [
+    "Audrey Hepburn",
+    "Rex Harrison",
+    "Stanley Holloway",
+    "Wilfrid Hyde-White",
+    "Gladys Cooper",
+    "Jeremy Brett"
+   ],
+   "original_title": "My Fair Lady",
+   "release_date": "1964-12-01"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1584970 (1964): titolo diverso (somiglianza 0.59: 'Von 'Brigadoon' zu 'My Fair Lady'' / 'Von 'Brigadoon' zu 'My Fair Lady'')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-16"
  }
 }

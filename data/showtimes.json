@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:24:54+01:00",
+ "generated_at": "2026-12-16T18:03:52+01:00",
  "today": "2026-12-16",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:03+01:00"
+    "fetched_at": "2026-12-16T18:03:03+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 32337 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:05+01:00"
+    "fetched_at": "2026-12-16T18:03:06+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 76,
+    "n": 69,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:08+01:00"
+    "fetched_at": "2026-12-16T18:03:08+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:11+01:00"
+    "fetched_at": "2026-12-16T18:03:11+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:13+01:00"
+    "fetched_at": "2026-12-16T18:03:13+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 80,
+    "n": 77,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:16+01:00"
+    "fetched_at": "2026-12-16T18:03:16+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 74,
+    "n": 77,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:17+01:00"
+    "fetched_at": "2026-12-16T18:03:18+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 72,
+    "n": 69,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:19+01:00"
+    "fetched_at": "2026-12-16T18:03:19+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 14,
+    "n": 104,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:20+01:00"
+    "fetched_at": "2026-12-16T18:03:21+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:24+01:00"
+    "fetched_at": "2026-12-16T18:03:24+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 60960 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 59845 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:28+01:00"
+    "fetched_at": "2026-12-16T18:03:29+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 5,
+    "n": 3,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:30+01:00"
+    "fetched_at": "2026-12-16T18:03:31+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:35+01:00"
+    "fetched_at": "2026-12-16T18:03:37+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:39+01:00"
+    "fetched_at": "2026-12-16T18:03:40+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 48,
+    "n": 46,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:40+01:00"
+    "fetched_at": "2026-12-16T18:03:41+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:45+01:00"
+    "fetched_at": "2026-12-16T18:03:44+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:49+01:00"
+    "fetched_at": "2026-12-16T18:03:47+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T14:24:53+01:00"
+    "fetched_at": "2026-12-16T18:03:52+01:00"
    }
   }
  ],
@@ -341,13 +341,6 @@
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
    "time": "18:15",
    "tag": "Ombrerosse"
   },
@@ -362,13 +355,6 @@
    "cinema": "duegiardini",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-16",
-   "time": "15:45",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-16",
    "time": "18:30",
    "tag": "Nirvana"
   },
@@ -378,13 +364,6 @@
    "date": "2026-12-16",
    "time": "21:15",
    "tag": "Nirvana"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:00",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -418,13 +397,6 @@
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
    "time": "17:30",
    "tag": "Grande"
   },
@@ -441,13 +413,6 @@
    "date": "2026-12-16",
    "time": "21:30",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "15:45",
-   "tag": "Rosso"
   },
   {
    "cinema": "esedra",
@@ -723,13 +688,6 @@
    "cinema": "marx",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
    "time": "18:15",
    "tag": "Groucho"
   },
@@ -742,24 +700,10 @@
   },
   {
    "cinema": "marx",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-16",
-   "time": "16:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
    "film": "FRENEL STUDIO VOLUME 2",
    "date": "2026-12-16",
    "time": "21:00",
    "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "Chico"
   },
   {
    "cinema": "marx",
@@ -850,14 +794,6 @@
    "cinema": "nazionale",
    "film": "FJORD",
    "date": "2026-12-16",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-16",
    "time": "18:00",
    "tag": "",
    "room": "2"
@@ -867,14 +803,6 @@
    "film": "FJORD",
    "date": "2026-12-16",
    "time": "20:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "IL CORSETTO",
-   "date": "2026-12-16",
-   "time": "16:15",
    "tag": "",
    "room": "2"
   },
@@ -893,14 +821,6 @@
    "time": "20:45",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -930,14 +850,6 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-12-16",
-   "time": "15:45",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
    "time": "18:45",
    "tag": "",
    "room": "3"
@@ -949,22 +861,6 @@
    "time": "21:00",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1000,30 +896,6 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-16",
-   "time": "15:25",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-16",
    "time": "18:30",
@@ -1042,14 +914,6 @@
    "cinema": "reposi",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-16",
    "time": "17:40",
    "tag": "",
    "room": "2"
@@ -1061,14 +925,6 @@
    "time": "20:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-   "date": "2026-12-16",
-   "time": "15:25",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -1090,25 +946,9 @@
    "cinema": "romano",
    "film": "BUTTERFLY JAM",
    "date": "2026-12-16",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-16",
    "time": "18:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-16",
-   "time": "16:15",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1125,14 +965,6 @@
    "time": "20:45",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-16",
-   "time": "15:15",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "romano",
@@ -1935,6 +1767,110 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-17",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-17",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-17",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-17",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-17",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-17",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
    "cinema": "reposi",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
@@ -2475,11 +2411,107 @@
   },
   {
    "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-18",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-18",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
    "film": "rose",
    "date": "2026-12-18",
    "time": "21:00",
    "tag": "",
    "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -3058,6 +3090,110 @@
    "time": "20:30",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-19",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-19",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-19",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-19",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-19",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-19",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-19",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -3653,6 +3789,142 @@
    "room": "1"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-20",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-20",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-20",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "MILANO CALIBRO 9",
+   "date": "2026-12-20",
+   "time": "10:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "MY FAIR LADY",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-20",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-20",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-20",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-20",
+   "time": "10:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-20",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-20",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-20",
+   "time": "09:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
    "cinema": "reposi",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
@@ -4068,6 +4340,48 @@
   },
   {
    "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-21",
+   "time": "18:15",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "18:40",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "21:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-21",
    "time": "15:30",
@@ -4117,6 +4431,110 @@
    "time": "20:30",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-21",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-21",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-21",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "15:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "17:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-21",
+   "time": "20:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-21",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-21",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -4579,6 +4997,110 @@
    "room": "2"
   },
   {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-22",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-22",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-22",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-22",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-22",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-22",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-22",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-22",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
    "cinema": "romano",
    "film": "E' ANDATA COSI'",
    "date": "2026-12-22",
@@ -5038,6 +5560,110 @@
    "time": "20:30",
    "tag": "VO",
    "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "FJORD",
+   "date": "2026-12-23",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-23",
+   "time": "18:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-23",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BALLATA DEL RE DELLE API",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-23",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
   },
   {
    "cinema": "romano",
