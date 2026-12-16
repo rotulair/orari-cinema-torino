@@ -9674,5 +9674,42 @@
    "anno": null
   },
   "checked": "2026-12-15"
+ },
+ "un biglietto in due": {
+  "title": "Un biglietto in due",
+  "url": "https://it.wikipedia.org/wiki/Un_biglietto_in_due",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/d/d1/Un_biglietto_in_due.png/250px-Un_biglietto_in_due.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "John Hughes",
+  "tmdb": {
+   "id": 2609,
+   "title": "Un biglietto in due",
+   "url": "https://www.themoviedb.org/movie/2609?language=it-IT",
+   "poster_path": "/wQIbHZgVGTjbE2XWFYmwF6OUbNz.jpg",
+   "runtime": 93,
+   "director": "John Hughes",
+   "year": 1987,
+   "overview": "Facoltoso pubblicitario viaggia verso Chicago in forzata compagnia di un commesso viaggiatore, trippone loquace, ficcanaso e mammalucco. Spasso assicurato, nonostante eccessi di patetismo e superficialità. Buona colonna musicale.",
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Steve Martin",
+    "John Candy",
+    "Laila Robins",
+    "Michael McKean",
+    "Dylan Baker",
+    "Kevin Bacon"
+   ],
+   "original_title": "Planes, Trains and Automobiles",
+   "release_date": "1987-11-25"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-16"
  }
 }
