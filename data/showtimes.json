@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:06:36+01:00",
+ "generated_at": "2026-12-17T18:59:05+01:00",
  "today": "2026-12-17",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:05:46+01:00"
+    "fetched_at": "2026-12-17T18:58:13+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 32153 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-17T12:05:49+01:00"
+    "fetched_at": "2026-12-17T18:58:16+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 66,
+    "n": 58,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:05:52+01:00"
+    "fetched_at": "2026-12-17T18:58:18+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:05:54+01:00"
+    "fetched_at": "2026-12-17T18:58:21+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:05:57+01:00"
+    "fetched_at": "2026-12-17T18:58:24+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 70,
+    "n": 66,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:00+01:00"
+    "fetched_at": "2026-12-17T18:58:27+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 70,
+    "n": 66,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:02+01:00"
+    "fetched_at": "2026-12-17T18:58:29+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 63,
+    "n": 59,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:03+01:00"
+    "fetched_at": "2026-12-17T18:58:30+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 95,
+    "n": 93,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:05+01:00"
+    "fetched_at": "2026-12-17T18:58:32+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:08+01:00"
+    "fetched_at": "2026-12-17T18:58:36+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 55934 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:12+01:00"
+    "fetched_at": "2026-12-17T18:58:41+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:14+01:00"
+    "fetched_at": "2026-12-17T18:58:43+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:19+01:00"
+    "fetched_at": "2026-12-17T18:58:49+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:23+01:00"
+    "fetched_at": "2026-12-17T18:58:53+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 42,
+    "n": 40,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:24+01:00"
+    "fetched_at": "2026-12-17T18:58:54+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:30+01:00"
+    "fetched_at": "2026-12-17T18:58:58+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": false,
+    "ok": true,
     "n": 18,
-    "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 11919 caratteri)",
-    "stale": true,
-    "fetched_at": "2026-12-17T12:06:32+01:00"
+    "source": "Sito ufficiale",
+    "error": null,
+    "stale": false,
+    "fetched_at": "2026-12-17T18:59:01+01:00"
    }
   },
   {
@@ -265,11 +265,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 9,
+    "n": 5,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-17T12:06:36+01:00"
+    "fetched_at": "2026-12-17T18:59:05+01:00"
    }
   }
  ],
@@ -342,13 +342,6 @@
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-17",
    "time": "18:15",
    "tag": "Ombrerosse"
   },
@@ -358,13 +351,6 @@
    "date": "2026-12-17",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-17",
-   "time": "15:45",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -384,13 +370,6 @@
    "cinema": "eliseo",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
-   "time": "15:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-17",
    "time": "18:15",
    "tag": "Rosso"
   },
@@ -399,13 +378,6 @@
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-17",
    "time": "21:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-17",
-   "time": "15:30",
    "tag": "Rosso"
   },
   {
@@ -421,20 +393,6 @@
    "date": "2026-12-17",
    "time": "21:15",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-17",
-   "time": "17:30",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -693,13 +651,6 @@
    "cinema": "marx",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-17",
    "time": "18:15",
    "tag": "Groucho"
   },
@@ -714,13 +665,6 @@
    "cinema": "marx",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-17",
-   "time": "16:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-17",
    "time": "18:40",
    "tag": "Harpo"
   },
@@ -730,20 +674,6 @@
    "date": "2026-12-17",
    "time": "21:15",
    "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-17",
-   "time": "17:30",
-   "tag": "Chico"
   },
   {
    "cinema": "marx",
@@ -795,14 +725,6 @@
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-17",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-17",
    "time": "18:15",
    "tag": "",
    "room": "3"
@@ -814,22 +736,6 @@
    "time": "20:45",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-17",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -846,22 +752,6 @@
    "time": "21:15",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-17",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -886,22 +776,6 @@
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-17",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -937,43 +811,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-17",
    "time": "18:30",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-17",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-17",
-   "time": "17:35",
-   "tag": "",
-   "room": "5"
   },
   {
    "cinema": "reposi",
@@ -995,41 +837,9 @@
    "cinema": "reposi",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-17",
-   "time": "15:20",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-17",
-   "time": "17:50",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-17",
    "time": "21:15",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "romano",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-17",
-   "time": "16:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "romano",
@@ -1051,25 +861,9 @@
    "cinema": "romano",
    "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
    "date": "2026-12-17",
-   "time": "18:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-17",
    "time": "20:45",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-17",
-   "time": "16:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -6438,6 +6232,30 @@
    "time": "18:00",
    "tag": "",
    "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "Cambiare acqua ai fiori",
+   "date": "2026-12-31",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "ELSINORE",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "LA BOLA NEGRA",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "massimo",

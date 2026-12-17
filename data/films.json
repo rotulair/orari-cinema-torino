@@ -9955,5 +9955,117 @@
    "anno": 2025
   },
   "checked": "2026-12-17"
+ },
+ "cambiare acqua ai fiori": {
+  "title": "Cambiare acqua ai fiori",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1421967,
+   "title": "Cambiare l'acqua ai fiori",
+   "url": "https://www.themoviedb.org/movie/1421967?language=it-IT",
+   "poster_path": "/25eenKeAqHEMwwrvigDUfgnMqko.jpg",
+   "runtime": 132,
+   "director": "Jean-Pierre Jeunet",
+   "year": 2026,
+   "overview": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Leïla Bekhti",
+    "Matthias Schoenaerts",
+    "Melvil Poupaud",
+    "Anouk Grinberg",
+    "Sergio Castellitto",
+    "Alban Lenoir"
+   ],
+   "original_title": "Changer l'Eau des Fleurs",
+   "release_date": "2026-12-09"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-17"
+ },
+ "elsinore": {
+  "title": "ELSINORE",
+  "url": "https://it.wikipedia.org/wiki/Elsinore_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/ad/Elsinore2026.png/250px-Elsinore2026.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Simon Stone",
+  "tmdb": {
+   "id": 1599230,
+   "title": "Elsinore",
+   "url": "https://www.themoviedb.org/movie/1599230?language=it-IT",
+   "poster_path": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "runtime": 111,
+   "director": "Simon Stone",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Andrew Scott",
+    "Olivia Colman",
+    "Billie Piper",
+    "Johnny Flynn",
+    "Luke Thompson",
+    "David Dawson"
+   ],
+   "original_title": "Elsinore",
+   "release_date": "2026-11-20"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-17"
+ },
+ "la bola negra": {
+  "title": "LA BOLA NEGRA",
+  "url": "https://it.wikipedia.org/wiki/La_bola_negra",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/b/bf/La_bola_negra.png/250px-La_bola_negra.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Javier Calvo e Javier Ambrossi",
+  "tmdb": {
+   "id": 1422041,
+   "title": "La bola negra",
+   "url": "https://www.themoviedb.org/movie/1422041?language=it-IT",
+   "poster_path": "/bn8iuRIRUjt2JacUroWQzbEqf0U.jpg",
+   "runtime": 159,
+   "director": "Javier Ambrossi, Javier Calvo",
+   "year": 2026,
+   "overview": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+   "genres": [
+    "Dramma",
+    "Guerra"
+   ],
+   "cast": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Lola Dueñas",
+    "Penélope Cruz"
+   ],
+   "original_title": "La bola negra",
+   "release_date": "2026-09-25"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1858155 (2026): titolo diverso (somiglianza 0.67: 'Making LA BOLA NEGRA' / 'Making LA BOLA NEGRA')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-17"
  }
 }
