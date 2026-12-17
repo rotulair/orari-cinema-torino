@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T18:03:52+01:00",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17T02:29:37+01:00",
+ "today": "2026-12-17",
  "cinemas": [
   {
    "id": "ideal",
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 133,
+    "n": 117,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:03+01:00"
+    "fetched_at": "2026-12-17T02:28:49+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 32337 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 32144 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:06+01:00"
+    "fetched_at": "2026-12-17T02:28:52+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 69,
+    "n": 60,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:08+01:00"
+    "fetched_at": "2026-12-17T02:28:54+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:11+01:00"
+    "fetched_at": "2026-12-17T02:28:57+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:13+01:00"
+    "fetched_at": "2026-12-17T02:29:00+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 77,
+    "n": 70,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:16+01:00"
+    "fetched_at": "2026-12-17T02:29:02+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 77,
+    "n": 70,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:18+01:00"
+    "fetched_at": "2026-12-17T02:29:04+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 69,
+    "n": 63,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:19+01:00"
+    "fetched_at": "2026-12-17T02:29:05+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 104,
+    "n": 95,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:21+01:00"
+    "fetched_at": "2026-12-17T02:29:07+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:24+01:00"
+    "fetched_at": "2026-12-17T02:29:11+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 59845 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 55462 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:29+01:00"
+    "fetched_at": "2026-12-17T02:29:15+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 3,
+    "n": 26,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:31+01:00"
+    "fetched_at": "2026-12-17T02:29:18+01:00"
    }
   },
   {
@@ -190,11 +190,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 20,
+    "n": 11,
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:37+01:00"
+    "fetched_at": "2026-12-17T02:29:23+01:00"
    }
   },
   {
@@ -205,11 +205,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 26,
+    "n": 91,
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:40+01:00"
+    "fetched_at": "2026-12-17T02:29:26+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 42,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:41+01:00"
+    "fetched_at": "2026-12-17T02:29:28+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:44+01:00"
+    "fetched_at": "2026-12-17T02:29:30+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": true,
-    "n": 19,
-    "source": "Sito ufficiale",
-    "error": null,
-    "stale": false,
-    "fetched_at": "2026-12-16T18:03:47+01:00"
+    "ok": false,
+    "n": 18,
+    "source": null,
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 12170 caratteri)",
+    "stale": true,
+    "fetched_at": "2026-12-17T02:29:33+01:00"
    }
   },
   {
@@ -269,1146 +269,11 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-16T18:03:52+01:00"
+    "fetched_at": "2026-12-17T02:29:37+01:00"
    }
   }
  ],
  "showtimes": [
-  {
-   "cinema": "agnelli",
-   "film": "Durata:",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "LE COURS DE LA VIE",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "VO",
-   "regia": "Frédéric Sojcher"
-  },
-  {
-   "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "VO",
-   "regia": "Denis Villeneuve",
-   "anno": 2026
-  },
-  {
-   "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "VO",
-   "regia": "Denis Villeneuve",
-   "anno": 2026
-  },
-  {
-   "cinema": "centrale",
-   "film": "IL CANTO DELLA FORESTA",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "VO",
-   "regia": "Vincent Munier",
-   "anno": 2025
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "18:15",
-   "tag": "VO"
-  },
-  {
-   "cinema": "classico",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "VO"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "18:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-16",
-   "time": "21:15",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:50",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "FJORD",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "esedra",
-   "film": "L’ANNO NUOVO CHE NON ARRIVA",
-   "date": "2026-12-16",
-   "time": "17:15",
-   "tag": ""
-  },
-  {
-   "cinema": "esedra",
-   "film": "L’ANNO NUOVO CHE NON ARRIVA",
-   "date": "2026-12-16",
-   "time": "21:15",
-   "tag": ""
-  },
-  {
-   "cinema": "greenwich",
-   "film": "CLUB KID",
-   "date": "2026-12-16",
-   "time": "15:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "CLUB KID",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "CLUB KID",
-   "date": "2026-12-16",
-   "time": "21:15",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "DUNE PART THREE",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "DUNE PART THREE",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-16",
-   "time": "18:15",
-   "tag": "VO",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "FJORD",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "VO",
-   "room": "2"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CORSETTO",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "IL CORSETTO",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-16",
-   "time": "18:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "L'ESSERE AMATO",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "VO",
-   "room": "4"
-  },
-  {
-   "cinema": "greenwich",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "17:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:00",
-   "tag": "INFINITY VISION",
-   "room": "1",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "3",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:00",
-   "tag": "",
-   "room": "4",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:05",
-   "tag": "INFINITY VISION",
-   "room": "1",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "",
-   "room": "3",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:10",
-   "tag": "FILM IN INGLESE",
-   "room": "4",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:10",
-   "tag": "INFINITY VISION",
-   "room": "1",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "",
-   "room": "3",
-   "regia": "Anthony Russo, Joe Russo"
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "2",
-   "regia": "Denis Villeneuve"
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "",
-   "room": "2",
-   "regia": "Denis Villeneuve"
-  },
-  {
-   "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "",
-   "room": "2",
-   "regia": "Denis Villeneuve"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-16",
-   "time": "15:00",
-   "tag": "",
-   "room": "5",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-16",
-   "time": "17:10",
-   "tag": "",
-   "room": "5",
-   "regia": "Jason Hand, Fawn Veerasunthorn"
-  },
-  {
-   "cinema": "ideal",
-   "film": "IL CORSETTO",
-   "date": "2026-12-16",
-   "time": "15:15",
-   "tag": "",
-   "room": "4",
-   "regia": "Louis Clichy"
-  },
-  {
-   "cinema": "ideal",
-   "film": "ROCKY",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "4K",
-   "room": "5",
-   "regia": "John G. Avildsen",
-   "rer": true
-  },
-  {
-   "cinema": "ideal",
-   "film": "SE DOMANI NON TORNO",
-   "date": "2026-12-16",
-   "time": "19:20",
-   "tag": "",
-   "room": "5",
-   "regia": "Paola Randi"
-  },
-  {
-   "cinema": "marx",
-   "film": "Dio ride",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "18:15",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "FRENEL STUDIO VOLUME 2",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Blade Runner",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "tag": "VO",
-   "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "I Swear",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-16",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Il fuoco che ti porti dentro",
-   "date": "2026-12-16",
-   "time": "20:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Il postino suona sempre due volte",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Sottodiciotto Film Festival & Campus",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Sottodiciotto Film Festival & Campus",
-   "date": "2026-12-16",
-   "time": "20:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Todo modo",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-16",
-   "time": "18:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "18:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-16",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "romano",
-   "film": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "BUTTERFLY JAM",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-16",
-   "time": "20:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "11:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "12:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "13:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "13:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "14:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "14:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "16:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "16:55",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "22:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "23:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Exit 8",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-16",
-   "time": "11:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "19:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "09:10",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "09:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "10:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "11:40",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "12:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "13:00",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "13:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "14:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "14:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "16:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "16:50",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "17:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "18:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "19:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "20:40",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "21:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "22:10",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "22:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "23:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-16",
-   "time": "23:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Buddy",
-   "date": "2026-12-16",
-   "time": "00:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Dune",
-   "date": "2026-12-16",
-   "time": "11:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Exit 8",
-   "date": "2026-12-16",
-   "time": "00:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Exit 8",
-   "date": "2026-12-16",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "I Swear",
-   "date": "2026-12-16",
-   "time": "10:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "IL CORSETTO",
-   "date": "2026-12-16",
-   "time": "10:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Il mio nemico immaginario",
-   "date": "2026-12-16",
-   "time": "13:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-   "date": "2026-12-16",
-   "time": "09:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-16",
-   "time": "14:10",
-   "tag": ""
-  },
   {
    "cinema": "baretti",
    "film": "DOMANI, Il viaggio di Maysoon Majidi",
@@ -1426,6 +291,54 @@
    "regia": "Akio Fujimoto"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-17",
+   "time": "17:50",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-17",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "classico",
+   "film": "CALLE MALAGA (versione",
+   "date": "2026-12-17",
+   "time": "15:45",
+   "tag": "VO"
+  },
+  {
+   "cinema": "classico",
+   "film": "L'AMORE CHE RIMANE",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "SILENT FRIEND",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-17",
@@ -1536,6 +449,110 @@
    "date": "2026-12-17",
    "time": "21:30",
    "tag": "Blu"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-17",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-17",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-17",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-17",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-17",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -2071,12 +1088,487 @@
    "room": "2"
   },
   {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "11:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "12:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "13:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "13:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "14:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "14:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "15:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "16:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "16:55",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "17:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "18:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "21:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "22:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "23:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Exit 8",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-17",
+   "time": "11:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-17",
+   "time": "19:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "09:10",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "09:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "10:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "11:40",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "12:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "13:00",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "13:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "14:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "14:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "15:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "16:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "16:50",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "17:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "17:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "18:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "18:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "19:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "20:40",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "21:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "21:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "22:10",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "22:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "23:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-17",
+   "time": "23:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Buddy",
+   "date": "2026-12-17",
+   "time": "00:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE",
+   "date": "2026-12-17",
+   "time": "11:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Exit 8",
+   "date": "2026-12-17",
+   "time": "00:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Exit 8",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "I Swear",
+   "date": "2026-12-17",
+   "time": "10:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "IL CORSETTO",
+   "date": "2026-12-17",
+   "time": "10:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Il mio nemico immaginario",
+   "date": "2026-12-17",
+   "time": "13:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+   "date": "2026-12-17",
+   "time": "09:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-17",
+   "time": "14:10",
+   "tag": ""
+  },
+  {
    "cinema": "baretti",
    "film": "LA BALLATA DEL RE DELLE API",
    "date": "2026-12-18",
    "time": "10:30",
    "tag": "",
    "regia": "Andrew Patterson"
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-18",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-18",
+   "time": "18:20",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "classico",
+   "film": "CALLE MALAGA",
+   "date": "2026-12-18",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "L'AMORE CHE RIMANE",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "SILENT FRIEND",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "tag": "VO"
   },
   {
    "cinema": "duegiardini",
@@ -2196,6 +1688,110 @@
    "date": "2026-12-18",
    "time": "21:00",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-18",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-18",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-18",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-18",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -2730,6 +2326,72 @@
    "regia": "Stefan Djordjevic"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-19",
+   "time": "17:50",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-19",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA GABBIANELLA E IL GATTO",
+   "date": "2026-12-19",
+   "time": "11:30",
+   "tag": "",
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  {
+   "cinema": "centrale",
+   "film": "MARY ANNING. Cacciatrice di fossili",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "tag": "",
+   "regia": "Marcel Barelli",
+   "anno": 2025
+  },
+  {
+   "cinema": "classico",
+   "film": "CALLE MALAGA",
+   "date": "2026-12-19",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "L'AMORE CHE RIMANE",
+   "date": "2026-12-19",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "SILENT FRIEND",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "tag": "VO"
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-19",
@@ -2861,6 +2523,110 @@
    "date": "2026-12-19",
    "time": "18:30",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-19",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-19",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-19",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-19",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-19",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -3426,6 +3192,74 @@
    "regia": "Henrik M. Dahlsbakken"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-20",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-20",
+   "time": "18:20",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA GABBIANELLA E IL GATTO",
+   "date": "2026-12-20",
+   "time": "12:30",
+   "tag": "",
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  {
+   "cinema": "centrale",
+   "film": "MARY ANNING. Cacciatrice di fossili",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "tag": "",
+   "regia": "Marcel Barelli",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "MARY ANNING. Cacciatrice di fossili",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "tag": "",
+   "regia": "Marcel Barelli",
+   "anno": 2025
+  },
+  {
+   "cinema": "classico",
+   "film": "CALLE MALAGA",
+   "date": "2026-12-20",
+   "time": "15:45",
+   "tag": ""
+  },
+  {
+   "cinema": "classico",
+   "film": "SILENT FRIEND",
+   "date": "2026-12-20",
+   "time": "18:15",
+   "tag": ""
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-20",
@@ -3557,6 +3391,110 @@
    "date": "2026-12-20",
    "time": "18:30",
    "tag": ""
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-20",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-20",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-20",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-20",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-20",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-20",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -4100,6 +4038,33 @@
    "regia": "Andrew Patterson"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-21",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-21",
+   "time": "18:20",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-21",
@@ -4210,6 +4175,110 @@
    "date": "2026-12-21",
    "time": "21:30",
    "tag": "Blu"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-21",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-21",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-21",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-21",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-21",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-21",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-21",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -4624,6 +4693,33 @@
    "tag": ""
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-22",
+   "time": "17:50",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-22",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-22",
@@ -4734,6 +4830,110 @@
    "date": "2026-12-22",
    "time": "21:30",
    "tag": "Blu"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-22",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-22",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-22",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-22",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-22",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-22",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",
@@ -5180,6 +5380,33 @@
    "tag": ""
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-23",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-23",
+   "time": "18:20",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-23",
@@ -5290,6 +5517,110 @@
    "date": "2026-12-23",
    "time": "21:30",
    "tag": "Blu"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-23",
+   "time": "15:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-23",
+   "time": "18:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "CLUB KID",
+   "date": "2026-12-23",
+   "time": "21:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "DUNE",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "4"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-23",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "FJORD",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "IL CORSETTO",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-23",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-23",
+   "time": "18:15",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "tag": "VO",
+   "room": "1"
+  },
+  {
+   "cinema": "greenwich",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-23",
+   "time": "17:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "ideal",

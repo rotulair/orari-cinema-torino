@@ -9826,5 +9826,134 @@
    "anno": null
   },
   "checked": "2026-12-16"
+ },
+ "calle malaga versione": {
+  "title": "CALLE MALAGA (versione",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-17"
+ },
+ "l amore che rimane": {
+  "title": "L'AMORE CHE RIMANE",
+  "url": "https://it.wikipedia.org/wiki/L%27amore_che_rimane",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/4/4c/L%27amore_che_rimane.png/250px-L%27amore_che_rimane.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Hlynur Pálmason",
+  "tmdb": {
+   "id": 1258509,
+   "title": "L'amore che rimane",
+   "url": "https://www.themoviedb.org/movie/1258509?language=it-IT",
+   "poster_path": "/7HUkyrptprlTludHPFST1vQhOwT.jpg",
+   "runtime": 109,
+   "director": "Hlynur Pálmason",
+   "year": 2025,
+   "overview": "Anna e Magnus, detto Maggi, si stanno separando: è un processo graduale, che la coppia porta avanti trascorrendo ancora del tempo insieme ai tre figli, in escursioni o in cene a casa. Mentre l'unità coniugale si va sfaldando, Anna si concentra sul suo lavoro di artista, anche se i riconoscimenti tardano ad arrivare; Maggi, invece, lavora su un peschereccio ed è quasi sempre in mare aperto. Quando i genitori non ci sono, i figli si dedicano a passatempi curiosi: in particolare i due gemelli, che tendono a creare giochi bizzarri e talora pericolosi per la loro incolumità.",
+   "genres": [
+    "Dramma",
+    "Commedia"
+   ],
+   "cast": [
+    "Saga Garðarsdóttir",
+    "Sverrir Gudnason",
+    "Ída Mekkín Hlynsdóttir",
+    "Þorgils Hlynsson",
+    "Grímur Hlynsson",
+    "Ingvar E. Sigurðsson"
+   ],
+   "original_title": "Ástin sem eftir er",
+   "release_date": "2025-08-08"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-17"
+ },
+ "calle malaga": {
+  "title": "CALLE MALAGA",
+  "url": "https://it.wikipedia.org/wiki/Calle_M%C3%A1laga",
+  "poster": null,
+  "director": "Maryam Touzani",
+  "tmdb": {
+   "id": 1399462,
+   "title": "Calle Malaga",
+   "url": "https://www.themoviedb.org/movie/1399462?language=it-IT",
+   "poster_path": "/azbn8uDQ7kAyDX57EKjsrUFSCSr.jpg",
+   "runtime": 116,
+   "director": "Maryam Touzani",
+   "year": 2025,
+   "overview": "L'anima di Calle Malaga racconta la storia di Maria Angeles, un'anziana signora spagnola che vive da sempre a Tangeri, profondamente legata alla sua casa e alla sua comunità. Quando la figlia, in difficoltà economiche, arriva per vendere l'abitazione e trasferirla, Maria Angeles si oppone per difendere la sua indipendenza e i suoi ricordi.  Il film vede protagonista una straordinaria Carmen Maura nei panni di un'ottantenne vitale e risolta, diretta dalla regista marocchina Maryam Touzani in un delicato ritratto di famiglia, legami e libertà personale.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Carmen Maura",
+    "Marta Etura",
+    "Ahmed Boulane",
+    "Miguel Garcés",
+    "María Alfonsa Rosso",
+    "La Imèn"
+   ],
+   "original_title": "Calle Málaga",
+   "release_date": "2025-10-31"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-17"
+ },
+ "mary anning cacciatrice di fossili": {
+  "title": "MARY ANNING. Cacciatrice di fossili",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 947520,
+   "title": "Mary Anning - Cacciatrice di fossili",
+   "url": "https://www.themoviedb.org/movie/947520?language=it-IT",
+   "poster_path": "/9WR9LP4EH4AS5HidnnVdeP6SAal.jpg",
+   "runtime": 70,
+   "director": "Marcel Barelli",
+   "year": 2025,
+   "overview": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
+   "genres": [
+    "Animazione",
+    "Famiglia",
+    "Avventura"
+   ],
+   "cast": [
+    "Camille D'Hainaut",
+    "Jason Vansilliette",
+    "Alexia Depicker",
+    "Bastien Van Dyck",
+    "Johanne Pastore",
+    "Laurent Bonnet"
+   ],
+   "original_title": "Mary Anning, chasseuse de fossiles",
+   "release_date": "2025-09-17"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Marcel Barelli",
+   "anno": 2025
+  },
+  "checked": "2026-12-17"
  }
 }

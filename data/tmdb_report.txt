@@ -1,17 +1,17 @@
-Report TMDB del 2026-12-16: 61 film con dati TMDB, 12 senza.
+Report TMDB del 2026-12-17: 54 film con dati TMDB, 11 senza.
 
+- CALLE MALAGA (versione  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 1372489 (2025): titolo diverso (somiglianza 0.42: 'Doraemon: Il film - Nobita e il racconto  del mondo della pittura' / '映画ドラえもん のび太の絵世界物語'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 70841 (2006): titolo diverso (somiglianza 0.51: 'Doraemon: Il film - Il dinosauro di Nobita' / '映画ドラえもん のび太の恐竜2006'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦')
-- Dune  [regia dichiarata: -; anno: -; Wikipedia: si]
+- DUNE  [regia dichiarata: -; anno: -; Wikipedia: si]
     motivo: TMDB scartato id 841 (1984): anno 1984 != 2020; TMDB scartato id 320003 (2015): titolo diverso (somiglianza 0.32: 'Journal d'une femme de chambre' / 'Journal d'une femme de chambre'); TMDB scartato id 582887 (2019): titolo diverso (somiglianza 0.25: 'I migliori anni della nostra vita' / 'Les plus belles années d'une vie'); TMDB scartato id 744738 (2020): titolo diverso (somiglianza 0.51: 'Dune Drifter' / 'Dune Drifter'); TMDB scartato id 683405 (2020): titolo diverso (somiglianza 0.24: 'Chine : chronique d'une quarantaine' / 'Chine : chronique d'une quarantaine')
 - Durata:  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1420828 (1974): titolo diverso (somiglianza 0.69: 'Durata zilei' / 'Durata zilei'); TMDB scartato id 1591054 (2017): titolo diverso (somiglianza 0.30: 'Canto alla durata: Omaggio a Peter Handke' / 'Canto alla durata: Omaggio a Peter Handke'); TMDB scartato id 978495 (2017): titolo diverso (somiglianza 0.30: 'Fragmente de scurta durata cu surori' / 'Fragmente de scurta durata cu surori'); TMDB scartato id 1461425 (None): nessun riscontro e uscita ? non recente
 - EAT THE NIGHT  [regia dichiarata: Jonathan Vinel e Caroline Poggi; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1552194 (2017): titolo diverso (somiglianza 0.38: '夜王誕生 ～女を喰らう男たち～' / '夜王誕生 ～女を喰らう男たち～'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
-- FRENEL STUDIO VOLUME 2  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - Gojira  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016'); TMDB scartato id 1560792 (2025): titolo diverso (somiglianza 0.58: 'Gojira e Monstro' / 'Gojira e Monstro'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks')
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
@@ -20,7 +20,5 @@ Report TMDB del 2026-12-16: 61 film con dati TMDB, 12 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1707197 (None): nessun riscontro e uscita ? non recente
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
-- Sottodiciotto Film Festival & Campus  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
