@@ -10460,5 +10460,231 @@
    "anno": null
   },
   "checked": "2026-12-18"
+ },
+ "jumanji open world": {
+  "title": "JUMANJI: OPEN WORLD",
+  "url": "https://it.wikipedia.org/wiki/Jumanji:_Open_World",
+  "poster": null,
+  "director": "Jake Kasdan",
+  "tmdb": {
+   "id": 1260649,
+   "title": "Jumanji: Open World",
+   "url": "https://www.themoviedb.org/movie/1260649?language=it-IT",
+   "poster_path": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+   "runtime": 121,
+   "director": "Jake Kasdan",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Avventura",
+    "Commedia",
+    "Fantasy"
+   ],
+   "cast": [
+    "Dwayne Johnson",
+    "Kevin Hart",
+    "Jack Black",
+    "Karen Gillan",
+    "Alex Wolff",
+    "Morgan Turner"
+   ],
+   "original_title": "Jumanji: Open World",
+   "release_date": "2026-12-23"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Jake Kasdan",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "salute": {
+  "title": "SALUTE!",
+  "url": "https://it.wikipedia.org/wiki/Salute!_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/e/e1/Salute%21_Trailer_ufficiale.jpeg/250px-Salute%21_Trailer_ufficiale.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Riccardo Milani",
+  "tmdb": {
+   "id": 1698043,
+   "title": "Salute!",
+   "url": "https://www.themoviedb.org/movie/1698043?language=it-IT",
+   "poster_path": "/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
+   "runtime": 97,
+   "director": "Riccardo Milani",
+   "year": 2026,
+   "overview": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Antonio Albanese",
+    "Virginia Raffaele",
+    "Francesco Paolantoni",
+    "Biagio Izzo",
+    "Emilio Solfrizzi",
+    "Leo Gullotta"
+   ],
+   "original_title": "Salute!",
+   "release_date": "2026-12-25"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 248507 (2014): titolo diverso (somiglianza 0.40: 'Supercondriaco - Ridere fa bene alla salute' / 'Supercondriaque'); TMDB scartato id 1756450 (2026): titolo diverso (somiglianza 0.73: 'The Last Salute' / 'The Last Salute'); TMDB scartato id 1698842 (2026): titolo diverso (somiglianza 0.24: 'Forever Young: A Grammy Salute to Rod Stewart Live' / 'Forever Young: A Grammy Salute to Rod Stewart Live')",
+  "ref": {
+   "regia": "Riccardo Milani",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "la maison des femmes": {
+  "title": "LA MAISON DES FEMMES",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1318417,
+   "title": "La maison des femmes - La casa delle donne",
+   "url": "https://www.themoviedb.org/movie/1318417?language=it-IT",
+   "poster_path": "/deNnRUbRnImW2n5RQrQHWwH5ox6.jpg",
+   "runtime": 110,
+   "director": "Mélisa Godet",
+   "year": 2026,
+   "overview": "Alla Maison des femmes vengono accudite, ascoltate e curate tutte quelle donne vittima di violenza che richiedono assistenza, fisica e psicologica. Altrove vengono minacciate, sminuite, violentate, mutilate e la loro sofferenza viene ignorata. Qui vengono credute e sostenute. Diane, Manon, Inès, Awa e le altre operatrici della Casa, sono disposte a dare tutto pur di aiutare le donne in difficoltà, anche se questo significa mettere a repentaglio il proprio equilibrio mentale ed emotivo.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Karin Viard",
+    "Laetitia Dosch",
+    "Oulaya Amamra",
+    "Eye Haïdara",
+    "Pierre Deladonchamps",
+    "Juliette Armanet"
+   ],
+   "original_title": "La Maison des Femmes",
+   "release_date": "2026-03-01"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1796577 (2026): titolo diverso (somiglianza 0.83: 'La Maison des Femmes : Action !' / 'La Maison des Femmes : Action !')",
+  "ref": {
+   "regia": "Melisa Godet",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "million dollar baby": {
+  "title": "MILLION DOLLAR BABY",
+  "url": "https://it.wikipedia.org/wiki/Million_Dollar_Baby",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/6/66/Million_Dollar_Baby.png/250px-Million_Dollar_Baby.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Clint Eastwood",
+  "tmdb": {
+   "id": 70,
+   "title": "Million Dollar Baby",
+   "url": "https://www.themoviedb.org/movie/70?language=it-IT",
+   "poster_path": "/3ehWHEKe54gTpYoTZ19q2qRCCyH.jpg",
+   "runtime": 132,
+   "director": "Clint Eastwood",
+   "year": 2004,
+   "overview": "Maggie Fitzgerald fa la cameriera, ha passato i trent'anni ma ancora sogna di affermarsi come boxeuse, e ha anche incontrato l'allenatore che fa al caso suo. Peccato che Frankie Dunn non voglia saperne di allenare una donna...",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Clint Eastwood",
+    "Hilary Swank",
+    "Morgan Freeman",
+    "Jay Baruchel",
+    "Mike Colter",
+    "Lucia Rijker"
+   ],
+   "original_title": "Million Dollar Baby",
+   "release_date": "2004-12-05"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Clint Eastwood",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "cleo dalle 5 alle 7": {
+  "title": "CLÉO DALLE 5 ALLE 7",
+  "url": "https://it.wikipedia.org/wiki/Cleo_dalle_5_alle_7",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/e/e0/Cleo_dalle_5_alle_7.png/250px-Cleo_dalle_5_alle_7.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Agnès Varda",
+  "tmdb": {
+   "id": 499,
+   "title": "Cleo dalle 5 alle 7",
+   "url": "https://www.themoviedb.org/movie/499?language=it-IT",
+   "poster_path": "/z50gvTngGZth0N3tiR972xuZyP2.jpg",
+   "runtime": 90,
+   "director": "Agnès Varda",
+   "year": 1962,
+   "overview": "Una cantante aspetta un referto, sicura di essere molto malata. D'un tratto, nella sua vita di ragazza egoista e viziata, s'insinua una nuova emozione che le apre gli occhi: la paura della morte. Quel giorno nota anche lei parecchie cose, alle quali non aveva badato prima.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Corinne Marchand",
+    "Antoine Bourseiller",
+    "Dominique Davray",
+    "Dorothée Blanck",
+    "Michel Legrand",
+    "José Luis de Vilallonga"
+   ],
+   "original_title": "Cléo de 5 à 7",
+   "release_date": "1962-04-11"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Agnès Varda",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "fuori orario": {
+  "title": "FUORI ORARIO",
+  "url": "https://it.wikipedia.org/wiki/Fuori_orario",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/4/4d/Fuori_orario_%281985%29.jpg/250px-Fuori_orario_%281985%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Martin Scorsese",
+  "tmdb": {
+   "id": 10843,
+   "title": "Fuori orario",
+   "url": "https://www.themoviedb.org/movie/10843?language=it-IT",
+   "poster_path": "/gOxIM3dGS3yLJvWNwgbeX6mA960.jpg",
+   "runtime": 97,
+   "director": "Martin Scorsese",
+   "year": 1985,
+   "overview": "Esperienze decisamente fuori dall'ordinario per Paul Hackett, introverso e ordinatissimo tecnico di computer, capitato per caso nel quartiere newyorkese di Soho. Scorsese torna agli inferni urbani di Mean Streets e di Taxi Driver, ma con meno astio e più ironia. È l'avventura, quasi hitchcockiana e un po' kafkiana, di un personaggio catapultato in un mondo non suo. Tutto da godere. Una delle grandi commedie nere degli anni '80.",
+   "genres": [
+    "Commedia",
+    "Thriller",
+    "Dramma"
+   ],
+   "cast": [
+    "Griffin Dunne",
+    "Rosanna Arquette",
+    "Verna Bloom",
+    "Tommy Chong",
+    "Linda Fiorentino",
+    "Teri Garr"
+   ],
+   "original_title": "After Hours",
+   "release_date": "1985-09-13"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Martin Scorsese",
+   "anno": null
+  },
+  "checked": "2026-12-18"
  }
 }
