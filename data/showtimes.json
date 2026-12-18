@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:39:45+01:00",
+ "generated_at": "2026-12-18T16:08:53+01:00",
  "today": "2026-12-18",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:38:59+01:00"
+    "fetched_at": "2026-12-18T16:08:09+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 31916 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 31977 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:02+01:00"
+    "fetched_at": "2026-12-18T16:08:11+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 50,
+    "n": 45,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:04+01:00"
+    "fetched_at": "2026-12-18T16:08:14+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 28,
+    "n": 29,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:06+01:00"
+    "fetched_at": "2026-12-18T16:08:16+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 38,
+    "n": 40,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:09+01:00"
+    "fetched_at": "2026-12-18T16:08:18+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:12+01:00"
+    "fetched_at": "2026-12-18T16:08:21+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:13+01:00"
+    "fetched_at": "2026-12-18T16:08:22+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:15+01:00"
+    "fetched_at": "2026-12-18T16:08:24+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:16+01:00"
+    "fetched_at": "2026-12-18T16:08:25+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:19+01:00"
+    "fetched_at": "2026-12-18T16:08:28+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 53331 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:23+01:00"
+    "fetched_at": "2026-12-18T16:08:32+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:25+01:00"
+    "fetched_at": "2026-12-18T16:08:34+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:29+01:00"
+    "fetched_at": "2026-12-18T16:08:38+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:32+01:00"
+    "fetched_at": "2026-12-18T16:08:41+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:33+01:00"
+    "fetched_at": "2026-12-18T16:08:43+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:38+01:00"
+    "fetched_at": "2026-12-18T16:08:46+01:00"
    }
   },
   {
@@ -250,11 +250,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 18,
+    "n": 43,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:41+01:00"
+    "fetched_at": "2026-12-18T16:08:50+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-18T06:39:45+01:00"
+    "fetched_at": "2026-12-18T16:08:52+01:00"
    }
   }
  ],
@@ -873,14 +873,6 @@
    "cinema": "reposi",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-18",
    "time": "17:30",
    "tag": "",
    "room": "1"
@@ -919,35 +911,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-18",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-18",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
    "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
    "date": "2026-12-18",
    "time": "18:30",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-18",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -972,14 +940,6 @@
    "time": "21:45",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-18",
-   "time": "15:20",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -1087,13 +1047,6 @@
    "cinema": "thespace",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
-   "time": "12:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-18",
    "time": "12:40",
    "tag": ""
   },
@@ -1129,13 +1082,6 @@
    "cinema": "thespace",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
-   "time": "15:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2026-12-18",
    "time": "16:20",
    "tag": ""
   },
@@ -1150,7 +1096,7 @@
    "cinema": "thespace",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
-   "time": "18:05",
+   "time": "18:15",
    "tag": ""
   },
   {
@@ -1158,6 +1104,13 @@
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
    "time": "18:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-18",
+   "time": "18:50",
    "tag": ""
   },
   {
@@ -1185,14 +1138,14 @@
    "cinema": "thespace",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
-   "time": "21:55",
+   "time": "22:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
-   "time": "22:00",
+   "time": "22:20",
    "tag": ""
   },
   {
@@ -1211,23 +1164,44 @@
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Exit 8",
    "date": "2026-12-18",
-   "time": "23:45",
+   "time": "23:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "NELLA GIOIA E NEL DOLORE",
+   "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-18",
    "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-18",
+   "time": "00:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "LA NOTTE DELLE FRAGOLE",
+   "date": "2026-12-18",
+   "time": "11:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-18",
-   "time": "14:55",
+   "time": "11:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "15:00",
    "tag": ""
   },
   {
@@ -1246,23 +1220,16 @@
   },
   {
    "cinema": "thespace",
-   "film": "NELLA GIOIA E NEL DOLORE",
+   "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-18",
-   "time": "23:55",
+   "time": "13:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-18",
-   "time": "11:05",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-18",
-   "time": "19:15",
+   "time": "16:10",
    "tag": ""
   },
   {
@@ -1381,6 +1348,13 @@
    "cinema": "uci",
    "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-18",
+   "time": "18:30",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-18",
    "time": "18:40",
    "tag": ""
   },
@@ -1449,16 +1423,9 @@
   },
   {
    "cinema": "uci",
-   "film": "Buddy",
-   "date": "2026-12-18",
-   "time": "00:45",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
    "film": "Exit 8",
    "date": "2026-12-18",
-   "time": "00:50",
+   "time": "00:30",
    "tag": ""
   },
   {
@@ -1472,7 +1439,7 @@
    "cinema": "uci",
    "film": "HEXE - IL REGNO DELLE STREGHE",
    "date": "2026-12-18",
-   "time": "16:00",
+   "time": "16:20",
    "tag": ""
   },
   {
@@ -1484,16 +1451,37 @@
   },
   {
    "cinema": "uci",
+   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "date": "2026-12-18",
+   "time": "12:10",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Il Re dei Re. La più grande storia mai raccontata",
+   "date": "2026-12-18",
+   "time": "09:15",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-18",
-   "time": "13:10",
+   "time": "13:20",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-18",
-   "time": "15:20",
+   "time": "09:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-18",
+   "time": "15:00",
    "tag": ""
   },
   {
@@ -1507,28 +1495,21 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-18",
-   "time": "21:30",
+   "time": "21:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-18",
-   "time": "00:30",
+   "time": "00:15",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-18",
-   "time": "13:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-18",
-   "time": "18:50",
+   "time": "15:45",
    "tag": ""
   },
   {
@@ -5764,10 +5745,42 @@
   },
   {
    "cinema": "baretti",
+   "film": "ALICE NEL PAESE DEI COLONI",
+   "date": "2027-01-12",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Yanis Mhamdi"
+  },
+  {
+   "cinema": "baretti",
+   "film": "ALICE NEL PAESE DEI COLONI",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "tag": "VO",
+   "regia": "Yanis Mhamdi"
+  },
+  {
+   "cinema": "baretti",
    "film": "CATTIVI MAESTRI",
    "date": "2027-01-17",
    "time": "11:00",
    "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "4 MESI, 3 SETTIMANE, 2 GIORNI",
+   "date": "2027-01-18",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Cristian Mungiu"
+  },
+  {
+   "cinema": "baretti",
+   "film": "NINA ROZA",
+   "date": "2027-01-19",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Genviève Dulude de Celles"
   },
   {
    "cinema": "baretti",
@@ -5786,11 +5799,91 @@
   },
   {
    "cinema": "baretti",
+   "film": "NINA ROZA",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "tag": "VO",
+   "regia": "Genviève Dulude de Celles"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IL DONO PIÙ PREZIOSO",
+   "date": "2027-01-26",
+   "time": "21:00",
+   "tag": "",
+   "regia": "Michel Hazanavicius"
+  },
+  {
+   "cinema": "baretti",
+   "film": "RICCARDO III – UN UOMO, UN RE",
+   "date": "2027-02-01",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Al Pacino"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IL MOHICANO",
+   "date": "2027-02-02",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Frédéric Farrucci"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IL MOHICANO",
+   "date": "2027-02-06",
+   "time": "18:00",
+   "tag": "VO",
+   "regia": "Frédéric Farrucci"
+  },
+  {
+   "cinema": "baretti",
+   "film": "KOKON",
+   "date": "2027-02-09",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Leonie Krippendorff"
+  },
+  {
+   "cinema": "baretti",
    "film": "MARIA",
    "date": "2027-02-10",
    "time": "21:00",
    "tag": "VO",
    "regia": "Jessica Palud"
+  },
+  {
+   "cinema": "baretti",
+   "film": "KOKON",
+   "date": "2027-02-13",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Leonie Krippendorff"
+  },
+  {
+   "cinema": "baretti",
+   "film": "I CENTO PASSI",
+   "date": "2027-02-15",
+   "time": "21:15",
+   "tag": "",
+   "regia": "Marco Tullio Giordana"
+  },
+  {
+   "cinema": "baretti",
+   "film": "LA TORTA DEL PRESIDENTE",
+   "date": "2027-02-16",
+   "time": "21:00",
+   "tag": "",
+   "regia": "Hasan Hadi"
+  },
+  {
+   "cinema": "baretti",
+   "film": "LA TORTA DEL PRESIDENTE",
+   "date": "2027-02-20",
+   "time": "18:00",
+   "tag": "",
+   "regia": "Hasan Hadi"
   },
   {
    "cinema": "baretti",
@@ -5801,10 +5894,82 @@
   },
   {
    "cinema": "baretti",
+   "film": "BAISE-EN-VILLE",
+   "date": "2027-02-23",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Martin Jauvat"
+  },
+  {
+   "cinema": "baretti",
+   "film": "BAISE-EN-VILLE",
+   "date": "2027-02-27",
+   "time": "18:00",
+   "tag": "VO",
+   "regia": "Martin Jauvat"
+  },
+  {
+   "cinema": "baretti",
+   "film": "SEVEN",
+   "date": "2027-03-01",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "David Fincher"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IO E IL SECCO",
+   "date": "2027-03-02",
+   "time": "21:00",
+   "tag": "",
+   "regia": "Gianluca Fantoni"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IO E IL SECCO",
+   "date": "2027-03-06",
+   "time": "18:00",
+   "tag": "",
+   "regia": "Gianluca Fantoni"
+  },
+  {
+   "cinema": "baretti",
+   "film": "LA MAISON DES FEMMES",
+   "date": "2027-03-09",
+   "time": "21:00",
+   "tag": "",
+   "regia": "Melisa Godet"
+  },
+  {
+   "cinema": "baretti",
+   "film": "LA MAISON DES FEMMES",
+   "date": "2027-03-13",
+   "time": "18:00",
+   "tag": "",
+   "regia": "Melisa Godet"
+  },
+  {
+   "cinema": "baretti",
    "film": "QUEL BRAVO RAGAZZO",
    "date": "2027-03-14",
    "time": "11:00",
    "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "MILLION DOLLAR BABY",
+   "date": "2027-03-15",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Clint Eastwood"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IL SENTIERO AZZURRO",
+   "date": "2027-03-16",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Gabriel Mascaro"
   },
   {
    "cinema": "baretti",
@@ -5813,6 +5978,14 @@
    "time": "21:00",
    "tag": "VO",
    "regia": "Arnaud e Jean-Marie Larrieu"
+  },
+  {
+   "cinema": "baretti",
+   "film": "IL SENTIERO AZZURRO",
+   "date": "2027-03-20",
+   "time": "18:00",
+   "tag": "VO",
+   "regia": "Gabriel Mascaro"
   },
   {
    "cinema": "baretti",
@@ -5828,6 +6001,22 @@
    "date": "2027-04-18",
    "time": "11:00",
    "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "CLÉO DALLE 5 ALLE 7",
+   "date": "2027-04-19",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Agnès Varda"
+  },
+  {
+   "cinema": "baretti",
+   "film": "FUORI ORARIO",
+   "date": "2027-05-03",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Martin Scorsese"
   },
   {
    "cinema": "baretti",

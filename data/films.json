@@ -7382,7 +7382,7 @@
   "checked": "2026-11-25"
  },
  "alice nel paese dei coloni": {
-  "title": "Alice nel paese dei coloni",
+  "title": "ALICE NEL PAESE DEI COLONI",
   "url": null,
   "poster": null,
   "director": null,
@@ -7391,10 +7391,10 @@
   "v": 7,
   "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
   "ref": {
-   "regia": null,
+   "regia": "Yanis Mhamdi",
    "anno": null
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-18"
  },
  "radio praga le onde della liberta": {
   "title": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
@@ -10067,5 +10067,398 @@
    "anno": null
   },
   "checked": "2026-12-17"
+ },
+ "4 mesi 3 settimane 2 giorni": {
+  "title": "4 MESI, 3 SETTIMANE, 2 GIORNI",
+  "url": "https://it.wikipedia.org/wiki/4_mesi,_3_settimane,_2_giorni",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/c/c3/4_mesi%2C_3_settimane_e_2_giorni_%282007%29.png/250px-4_mesi%2C_3_settimane_e_2_giorni_%282007%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Cristian Mungiu",
+  "tmdb": {
+   "id": 2009,
+   "title": "4 mesi, 3 settimane, 2 giorni",
+   "url": "https://www.themoviedb.org/movie/2009?language=it-IT",
+   "poster_path": "/fJ2s9nAHOnYcLXxWPIpZQpH09bh.jpg",
+   "runtime": 108,
+   "director": "Cristian Mungiu",
+   "year": 2007,
+   "overview": "Otilia e Gabita dividono la stanza in un pensionato universitario di una cittadina rumena negli ultimi anni del regime Ceauşescu. Quando scoprono che una delle due è incinta inizia per loro il calvario per trovare il modo di abortire illegalmente.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Anamaria Marinca",
+    "Laura Vasiliu",
+    "Vlad Ivanov",
+    "Alexandru Potocean",
+    "Luminița Gheorghiu",
+    "Adi Cărăuleanu"
+   ],
+   "original_title": "4 luni, 3 săptămâni și 2 zile",
+   "release_date": "2007-08-24"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Cristian Mungiu",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "nina roza": {
+  "title": "NINA ROZA",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1527449,
+   "title": "Nina Roza",
+   "url": "https://www.themoviedb.org/movie/1527449?language=it-IT",
+   "poster_path": "/wnQXp1CJhBDhY2ZyNQdswls3FMD.jpg",
+   "runtime": 103,
+   "director": "Geneviève Dulude-De Celles",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Galin Stoev",
+    "Ekatarina Stanina",
+    "Sofia Stanina",
+    "Chiara Caselli",
+    "Christian Bégin",
+    "Michelle Tzontchev"
+   ],
+   "original_title": "Nina Roza",
+   "release_date": "2026-04-24"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Genviève Dulude de Celles",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "il dono piu prezioso": {
+  "title": "IL DONO PIÙ PREZIOSO",
+  "url": "https://it.wikipedia.org/wiki/Il_dono_pi%C3%B9_prezioso",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f9/La_Plus_Pr%C3%A9cieuse_des_marchandises.png/250px-La_Plus_Pr%C3%A9cieuse_des_marchandises.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Michel Hazanavicius",
+  "tmdb": {
+   "id": 842859,
+   "title": "Il dono più prezioso",
+   "url": "https://www.themoviedb.org/movie/842859?language=it-IT",
+   "poster_path": "/nt8ENu1l8S5hV2fx3ijJaJHaasL.jpg",
+   "runtime": 81,
+   "director": "Michel Hazanavicius",
+   "year": 2024,
+   "overview": "Il Povero Taglialegna e la Povera Taglialegna avevano perso un figlio e non potevano più averne. Fino al giorno in cui la donna, pregando il Dio del treno che passava attraverso i campi, trovò nella neve una neonata avvolta in un telo intessuto anche con fili d'oro. Era la più preziosa delle merci di quel convoglio: gettata fuori dal padre affinché si salvasse.",
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Storia"
+   ],
+   "cast": [
+    "Dominique Blanc",
+    "Grégory Gadebois",
+    "Denis Podalydès",
+    "Jean-Louis Trintignant",
+    "Serge Hazanavicius",
+    "Antonin Maurel"
+   ],
+   "original_title": "La Plus Précieuse des marchandises",
+   "release_date": "2024-11-20"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Michel Hazanavicius",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "riccardo iii un uomo un re": {
+  "title": "RICCARDO III – UN UOMO, UN RE",
+  "url": "https://it.wikipedia.org/wiki/Riccardo_III_-_Un_uomo,_un_re",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/7/73/Riccardo_III_-_un_uomo_un_re.JPG/250px-Riccardo_III_-_un_uomo_un_re.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Al Pacino",
+  "tmdb": {
+   "id": 42314,
+   "title": "Riccardo III - Un uomo, un re",
+   "url": "https://www.themoviedb.org/movie/42314?language=it-IT",
+   "poster_path": "/spWK2ixQhqjdGXT19WATA7HLrrp.jpg",
+   "runtime": 112,
+   "director": "Al Pacino",
+   "year": 1996,
+   "overview": "Shakespeare funziona dappertutto e in ogni epoca, perché racconta storie e sentimenti che possono essere tranquillamente riportati ai nostri giorni. È questo quello che tenta di dimostrare la prolungata ricerca di Al Pacino, che, nel film, interpella e scambia opinioni con attori come John Gielgud, Vanessa Redgrave, Kevin Spacey, ma anche con i passanti, compreso un tassista di colore. Al Pacino (all american, con tanto di berrettino di baseball con la tesa all'indietro) scommette su Shakespeare. Scommette di tasca propria (il film è prodotto da lui), lavorando per tre anni e mezzo nel tempo libero e utilizzando una formula alquanto ostica per il pubblico, a metà tra fiction e documentario. ",
+   "genres": [
+    "Documentario"
+   ],
+   "cast": [
+    "Al Pacino",
+    "Winona Ryder",
+    "Kevin Spacey",
+    "Alec Baldwin",
+    "Aidan Quinn",
+    "Harris Yulin"
+   ],
+   "original_title": "Looking for Richard",
+   "release_date": "1996-10-11"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Al Pacino",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "il mohicano": {
+  "title": "IL MOHICANO",
+  "url": "https://it.wikipedia.org/wiki/Il_Mohicano",
+  "poster": null,
+  "director": "Frédéric Farrucci",
+  "tmdb": {
+   "id": 1012601,
+   "title": "Il Mohicano",
+   "url": "https://www.themoviedb.org/movie/1012601?language=it-IT",
+   "poster_path": "/kV0e2P1VozwZaEkbJcjtBhwcSPC.jpg",
+   "runtime": 88,
+   "director": "Frédéric Farrucci",
+   "year": 2025,
+   "overview": "Joseph, uno degli ultimi pastori della costa corsa, rifiuta di cedere i propri terreni a un'organizzazione criminale che vuole realizzare un progetto immobiliare. Dopo uno scontro violento è costretto alla fuga, mentre la sua resistenza diventa un simbolo per l'isola.",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Dramma"
+   ],
+   "cast": [
+    "Alexis Manenti",
+    "Mara Taquin",
+    "Théo Frimigacci",
+    "Paul Garatte",
+    "Marie-Pierre Nouveau",
+    "Michel Ferracci"
+   ],
+   "original_title": "Le Mohican",
+   "release_date": "2025-02-12"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Frédéric Farrucci",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "kokon": {
+  "title": "KOKON",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 656483,
+   "title": "Cocoon",
+   "url": "https://www.themoviedb.org/movie/656483?language=it-IT",
+   "poster_path": "/uxEOkY4ZpBd6mKrwVDMl2BT3nNV.jpg",
+   "runtime": 99,
+   "director": "Leonie Krippendorff",
+   "year": 2020,
+   "overview": null,
+   "genres": [
+    "Dramma",
+    "Romance"
+   ],
+   "cast": [
+    "Lena Urzendowsky",
+    "Lena Klenke",
+    "Jella Haase",
+    "Elina Vildanova",
+    "Anja Schneider",
+    "Ogulcan Sert"
+   ],
+   "original_title": "Kokon",
+   "release_date": "2020-08-13"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 10328 (1985): regista Ron Howard != 'Leonie Krippendorff'; TMDB scartato id 303903 (2014): titolo diverso (somiglianza 0.55: 'Pokémon - Diancie e il bozzolo della distruzione' / 'ポケモン・ザ・ムービーXY 破壊の繭とディアンシー'); TMDB scartato id 11285 (1988): titolo diverso (somiglianza 0.60: 'Cocoon 2 - Il ritorno' / 'Cocoon: The Return'); TMDB scartato id 335659 (2015): titolo diverso (somiglianza 0.22: 'The Labyrinth of Grisaia - Il bozzolo della volubilità' / 'グリザイアの迷宮')",
+  "ref": {
+   "regia": "Leonie Krippendorff",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "i cento passi": {
+  "title": "I CENTO PASSI",
+  "url": "https://it.wikipedia.org/wiki/I_cento_passi",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/0/02/I_cento_passi.png/250px-I_cento_passi.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": null,
+  "tmdb": {
+   "id": 29458,
+   "title": "I cento passi",
+   "url": "https://www.themoviedb.org/movie/29458?language=it-IT",
+   "poster_path": "/pScb9QrLFeqlLsDGL9pXMWGiMz2.jpg",
+   "runtime": 114,
+   "director": "Marco Tullio Giordana",
+   "year": 2000,
+   "overview": "Alla fine degli anni Sessanta a Cinisi, un piccolo paese siciliano, la mafia domina e controlla la vita quotidiana oltre agli appalti per l'aeroporto di Punta Raisi e il traffico della droga. Il giovane Peppino Impastato entra nel vortice della contestazione piegandola, con originalità, alle esigenze locali. Apre una piccola radio dalla quale fustiga con l'arma dell'ironia i potenti locali fra i quali Zio Tano (Badalamenti). Peppino verrà massacrato facendo passare la sua morte per un suicidio.",
+   "genres": [
+    "Dramma",
+    "Storia"
+   ],
+   "cast": [
+    "Luigi Lo Cascio",
+    "Luigi Maria Burruano",
+    "Lucia Sardo",
+    "Paolo Briguglia",
+    "Tony Sperandeo",
+    "Andrea Tidona"
+   ],
+   "original_title": "I cento passi",
+   "release_date": "2000-09-01"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Marco Tullio Giordana",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "la torta del presidente": {
+  "title": "LA TORTA DEL PRESIDENTE",
+  "url": "https://it.wikipedia.org/wiki/La_torta_del_presidente",
+  "poster": null,
+  "director": "Hasan Hadi, alla sua prima esperienza da regista",
+  "tmdb": {
+   "id": 1464883,
+   "title": "La torta del presidente",
+   "url": "https://www.themoviedb.org/movie/1464883?language=it-IT",
+   "poster_path": "/qvxykSWxdbjjpSweWaiIdGFXldx.jpg",
+   "runtime": 106,
+   "director": "Hasan Hadi",
+   "year": 2026,
+   "overview": "Mentre la popolazione dell'Iraq degli anni '90 lotta per sopravvivere alla guerra e alla carestia, in tutte le scuole del Paese è obbligatorio preparare una torta per festeggiare il compleanno del Presidente Saddam Hussein. Nonostante le sue preghiere di non essere scelta, la piccola Lamia di 9 anni viene sorteggiata per questo ‘prestigioso’ compito. Giunta in città con la nonna, sfuggirà al suo controllo per cercare gli ingredienti necessari per la torta. Insieme al suo amico Saeed e al suo gallo andrà incontro a una serie di peripezie a volte avventurose a volte pericolose, ma anche buffe riuscendo alla fine – forse - nel suo intento.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Banin Ahmad Nayef",
+    "Sajad Mohamad Qasem",
+    "Waheed Thabet Khreibat",
+    "Rahim AlHaj",
+    "Muthanna Malaghi",
+    "Ahmad Qasem Saywan"
+   ],
+   "original_title": "The President's Cake",
+   "release_date": "2026-01-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Hasan Hadi",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "baise en ville": {
+  "title": "BAISE-EN-VILLE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1235303,
+   "title": "Baise-en-ville",
+   "url": "https://www.themoviedb.org/movie/1235303?language=it-IT",
+   "poster_path": "/ucbCT3Nr5BOzPDS50JdaLSTHty5.jpg",
+   "runtime": 97,
+   "director": "Martin Jauvat",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Martin Jauvat",
+    "Emmanuelle Bercot",
+    "William Lebghil",
+    "Anaïde Rozam",
+    "Sébastien Chassagne",
+    "Annabelle Lengronne"
+   ],
+   "original_title": "Baise-en-ville",
+   "release_date": "2026-01-28"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Martin Jauvat",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "seven": {
+  "title": "SEVEN",
+  "url": "https://it.wikipedia.org/wiki/Seven",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/8/88/Seven_%28film%29.png/250px-Seven_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "David Fincher",
+  "tmdb": {
+   "id": 807,
+   "title": "Seven",
+   "url": "https://www.themoviedb.org/movie/807?language=it-IT",
+   "poster_path": "/1XHq0Z7BkjeQ9J5CLmWD0xX0DuB.jpg",
+   "runtime": 128,
+   "director": "David Fincher",
+   "year": 1995,
+   "overview": "Un killer astuto e spietato sta uccidendo a raffica, nei modi più raccapriccianti, personaggi scelti con cura. Sulle sue tracce ci sono il giovane e ambizioso Mills, alla prima missione, e l'esperto Somerset, ormai prossimo alla pensione; personalità opposte che mal si tollerano a vicenda. Imparano a \"convivere\" man mano che la caccia all'assassino si fa più serrata e il mistero comincia a districarsi.",
+   "genres": [
+    "Crime",
+    "Mistero",
+    "Thriller"
+   ],
+   "cast": [
+    "Morgan Freeman",
+    "Brad Pitt",
+    "Gwyneth Paltrow",
+    "John Cassini",
+    "Peter Crombie",
+    "Reg E. Cathey"
+   ],
+   "original_title": "Se7en",
+   "release_date": "1995-09-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 966 (1960): titolo diverso (somiglianza 0.46: 'I magnifici sette' / 'The Magnificent Seven'); TMDB scartato id 15515 (1958): titolo diverso (somiglianza 0.40: 'Il 7° viaggio di Sinbad' / 'The 7th Voyage of Sinbad'); TMDB scartato id 253935 (1993): titolo diverso (somiglianza 0.38: 'Emmanuelle 7' / 'Emmanuelle au 7ème ciel'); TMDB scartato id 273758 (1993): titolo diverso (somiglianza 0.38: 'Nurses on the Line: The Crash of Flight 7' / 'Nurses on the Line: The Crash of Flight 7')",
+  "ref": {
+   "regia": "David Fincher",
+   "anno": null
+  },
+  "checked": "2026-12-18"
+ },
+ "io e il secco": {
+  "title": "IO E IL SECCO",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1195027 (2024): regista Gianluca Santoni != 'Gianluca Fantoni'",
+  "ref": {
+   "regia": "Gianluca Fantoni",
+   "anno": null
+  },
+  "checked": "2026-12-18"
  }
 }
