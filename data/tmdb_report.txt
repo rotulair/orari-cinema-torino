@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-19: 67 film con dati TMDB, 13 senza.
+Report TMDB del 2026-12-20: 65 film con dati TMDB, 13 senza.
 
 - ALICE NEL PAESE DEI COLONI  [regia dichiarata: Yanis Mhamdi; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
@@ -21,7 +21,7 @@ Report TMDB del 2026-12-19: 67 film con dati TMDB, 13 senza.
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1707197 (None): nessun riscontro e uscita ? non recente
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1707197 (None): nessun riscontro e uscita ? non recente
 - Prima visione  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 137051 (1989): titolo diverso (somiglianza 0.69: 'Prima visione con la morte' / 'Midnight Matinee')
 - “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
