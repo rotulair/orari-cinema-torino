@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-18: 69 film con dati TMDB, 13 senza.
+Report TMDB del 2026-12-19: 67 film con dati TMDB, 13 senza.
 
 - ALICE NEL PAESE DEI COLONI  [regia dichiarata: Yanis Mhamdi; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
