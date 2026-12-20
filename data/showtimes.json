@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:41:52+01:00",
+ "generated_at": "2026-12-20T21:13:48+01:00",
  "today": "2026-12-20",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 105,
+    "n": 172,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:10+01:00"
+    "fetched_at": "2026-12-20T21:11:33+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 32300 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:12+01:00"
+    "fetched_at": "2026-12-20T21:11:35+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 18,
+    "n": 5,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:14+01:00"
+    "fetched_at": "2026-12-20T21:11:38+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:16+01:00"
+    "fetched_at": "2026-12-20T21:11:42+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:18+01:00"
+    "fetched_at": "2026-12-20T21:11:44+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 40,
+    "n": 33,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:20+01:00"
+    "fetched_at": "2026-12-20T21:11:47+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 40,
+    "n": 33,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:22+01:00"
+    "fetched_at": "2026-12-20T21:11:49+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 30,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:24+01:00"
+    "fetched_at": "2026-12-20T21:11:50+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 55,
+    "n": 46,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:25+01:00"
+    "fetched_at": "2026-12-20T21:11:52+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:28+01:00"
+    "fetched_at": "2026-12-20T21:11:55+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 47542 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 50145 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:32+01:00"
+    "fetched_at": "2026-12-20T21:11:59+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:33+01:00"
+    "fetched_at": "2026-12-20T21:12:01+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:37+01:00"
+    "fetched_at": "2026-12-20T21:12:06+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:40+01:00"
+    "fetched_at": "2026-12-20T21:12:10+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 24,
+    "n": 20,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:42+01:00"
+    "fetched_at": "2026-12-20T21:12:11+01:00"
    }
   },
   {
@@ -234,12 +234,12 @@
    "site": "https://www.cinemaesedra.com/",
    "info_url": null,
    "status": {
-    "ok": true,
-    "n": 10,
-    "source": "Sito ufficiale",
-    "error": null,
-    "stale": false,
-    "fetched_at": "2026-12-20T15:41:44+01:00"
+    "ok": false,
+    "n": 3,
+    "source": null,
+    "error": "esedra: download fallito: https://www.cinemaesedra.com/ (The read operation timed out)",
+    "stale": true,
+    "fetched_at": "2026-12-20T21:13:41+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": true,
-    "n": 43,
-    "source": "Sito ufficiale",
-    "error": null,
-    "stale": false,
-    "fetched_at": "2026-12-20T15:41:48+01:00"
+    "ok": false,
+    "n": 39,
+    "source": null,
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 11880 caratteri)",
+    "stale": true,
+    "fetched_at": "2026-12-20T21:13:43+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-20T15:41:51+01:00"
+    "fetched_at": "2026-12-20T21:13:47+01:00"
    }
   }
  ],
@@ -306,7 +306,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "15:30",
    "tag": "VO",
@@ -315,7 +315,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "20:45",
    "tag": "VO",
@@ -374,38 +374,10 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-20",
-   "time": "18:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-20",
-   "time": "15:45",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-20",
-   "time": "18:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -416,21 +388,7 @@
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "15:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "18:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:00",
    "tag": "Rosso"
@@ -439,43 +397,8 @@
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
-   "time": "18:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
    "time": "21:15",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "17:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -611,7 +534,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -620,7 +543,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:30",
    "tag": "",
@@ -629,7 +552,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "17:00",
    "tag": "",
@@ -638,7 +561,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -647,7 +570,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:30",
    "tag": "",
@@ -656,7 +579,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
@@ -665,7 +588,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -684,7 +607,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "15:30",
    "tag": "",
@@ -693,7 +616,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "18:30",
    "tag": "",
@@ -702,7 +625,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "21:30",
    "tag": "",
@@ -747,21 +670,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-20",
-   "time": "18:15",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "21:00",
    "tag": "Harpo"
@@ -770,43 +679,8 @@
    "cinema": "marx",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-20",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
-   "time": "18:40",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
    "time": "21:15",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "17:30",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "tag": "Chico"
   },
   {
    "cinema": "marx",
@@ -841,30 +715,6 @@
   },
   {
    "cinema": "nazionale",
-   "film": "FJORD",
-   "date": "2026-12-20",
-   "time": "18:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-20",
-   "time": "18:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-20",
    "time": "20:45",
@@ -873,59 +723,11 @@
   },
   {
    "cinema": "nazionale",
-   "film": "LA BALLATA DEL RE DELLE API",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
-   "time": "18:40",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-20",
    "time": "21:15",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -945,47 +747,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "20:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:30",
    "tag": "",
@@ -993,55 +755,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "HEXE - IL REGNO DELLE STREGHE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-   "date": "2026-12-20",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "IL CORSETTO",
-   "date": "2026-12-20",
-   "time": "17:35",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-20",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
-   "date": "2026-12-20",
-   "time": "19:25",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "LA NOTTE DELLE FRAGOLE",
+   "film": "La notte delle fragole",
    "date": "2026-12-20",
    "time": "21:45",
    "tag": "",
@@ -1051,52 +765,12 @@
    "cinema": "reposi",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-20",
-   "time": "15:20",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
-   "time": "17:50",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-20",
    "time": "21:15",
    "tag": "",
    "room": "5"
   },
   {
    "cinema": "romano",
-   "film": "E' ANDATA COSI'",
-   "date": "2026-12-20",
-   "time": "16:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
    "film": "IL CASO MARIE-CLAIRE",
    "date": "2026-12-20",
    "time": "21:15",
@@ -1107,33 +781,9 @@
    "cinema": "romano",
    "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
    "date": "2026-12-20",
-   "time": "18:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-   "date": "2026-12-20",
    "time": "20:45",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-20",
-   "time": "18:45",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1145,175 +795,175 @@
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "10:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "11:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "11:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "12:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "13:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "13:55",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "14:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "16:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "19:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "20:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "22:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "22:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "14:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "20:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "21:45",
    "tag": ""
@@ -1341,7 +991,7 @@
   },
   {
    "cinema": "thespace",
-   "film": "LA NOTTE DELLE FRAGOLE",
+   "film": "La notte delle fragole",
    "date": "2026-12-20",
    "time": "23:25",
    "tag": ""
@@ -1390,245 +1040,245 @@
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "09:10",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "09:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "10:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "11:40",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "12:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "13:00",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "13:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "14:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "15:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "16:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "16:50",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "18:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "19:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "20:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "20:40",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "21:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "22:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "22:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "22:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-20",
    "time": "23:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "10:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "11:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "13:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "15:10",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "16:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "17:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "19:00",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "20:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-20",
    "time": "21:00",
    "tag": ""
@@ -1656,7 +1306,7 @@
   },
   {
    "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "Hunger Games: L'alba sulla mietitura",
    "date": "2026-12-20",
    "time": "09:30",
    "tag": ""
@@ -1670,7 +1320,7 @@
   },
   {
    "cinema": "uci",
-   "film": "LA NOTTE DELLE FRAGOLE",
+   "film": "La notte delle fragole",
    "date": "2026-12-20",
    "time": "09:50",
    "tag": ""
@@ -1734,7 +1384,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "15:30",
    "tag": "VO",
@@ -1743,7 +1393,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "20:45",
    "tag": "VO",
@@ -1761,21 +1411,21 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "15:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "18:15",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "21:00",
    "tag": "Ombrerosse"
@@ -1803,21 +1453,21 @@
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "15:30",
    "tag": "Grande"
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "18:15",
    "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "21:00",
    "tag": "Rosso"
@@ -1977,7 +1627,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -1986,7 +1636,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "15:30",
    "tag": "",
@@ -1995,7 +1645,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "17:00",
    "tag": "",
@@ -2004,7 +1654,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -2013,7 +1663,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
@@ -2022,7 +1672,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -2031,7 +1681,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-21",
    "time": "21:30",
    "tag": "",
@@ -2050,7 +1700,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "18:30",
    "tag": "",
@@ -2059,7 +1709,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "21:30",
    "tag": "",
@@ -2104,21 +1754,21 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "15:30",
    "tag": "Harpo"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "18:15",
    "tag": "Harpo"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-21",
    "time": "21:00",
    "tag": "Harpo"
@@ -2397,7 +2047,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "17:50",
    "tag": "VO",
@@ -2406,7 +2056,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "20:45",
    "tag": "VO",
@@ -2424,21 +2074,21 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "15:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "18:15",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "21:00",
    "tag": "Ombrerosse"
@@ -2466,21 +2116,21 @@
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "15:45",
    "tag": "Grande"
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "18:15",
    "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "21:00",
    "tag": "Rosso"
@@ -2640,7 +2290,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "15:30",
    "tag": "",
@@ -2649,7 +2299,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "17:00",
    "tag": "",
@@ -2658,7 +2308,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -2667,7 +2317,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "18:30",
    "tag": "",
@@ -2676,7 +2326,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
@@ -2685,7 +2335,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-22",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -2704,7 +2354,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "15:30",
    "tag": "",
@@ -2713,7 +2363,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "18:30",
    "tag": "",
@@ -2722,7 +2372,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "21:30",
    "tag": "",
@@ -2767,21 +2417,21 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "15:30",
    "tag": "Groucho"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "18:15",
    "tag": "Groucho"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-22",
    "time": "21:00",
    "tag": "Groucho"
@@ -3084,7 +2734,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "15:30",
    "tag": "VO",
@@ -3093,7 +2743,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "20:45",
    "tag": "VO",
@@ -3111,21 +2761,21 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "15:30",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "18:15",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "21:00",
    "tag": "Ombrerosse"
@@ -3153,21 +2803,21 @@
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "15:45",
    "tag": "Grande"
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "18:15",
    "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "21:00",
    "tag": "Rosso"
@@ -3327,7 +2977,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -3336,7 +2986,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "15:30",
    "tag": "",
@@ -3345,7 +2995,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "17:00",
    "tag": "",
@@ -3354,7 +3004,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -3363,7 +3013,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
@@ -3372,7 +3022,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -3381,7 +3031,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-23",
    "time": "21:30",
    "tag": "",
@@ -3400,7 +3050,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "15:30",
    "tag": "",
@@ -3409,7 +3059,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "18:30",
    "tag": "",
@@ -3418,7 +3068,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "21:30",
    "tag": "",
@@ -3463,21 +3113,21 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "15:30",
    "tag": "Groucho"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "18:15",
    "tag": "Groucho"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-23",
    "time": "21:00",
    "tag": "Groucho"
@@ -3773,7 +3423,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "15:00",
    "tag": "INFINITY VISION",
@@ -3782,7 +3432,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "15:30",
    "tag": "",
@@ -3791,7 +3441,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "17:00",
    "tag": "",
@@ -3800,7 +3450,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "18:05",
    "tag": "INFINITY VISION",
@@ -3809,7 +3459,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "20:10",
    "tag": "FILM IN INGLESE",
@@ -3818,7 +3468,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "21:10",
    "tag": "INFINITY VISION",
@@ -3827,7 +3477,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-24",
    "time": "21:30",
    "tag": "",
@@ -3846,7 +3496,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-24",
    "time": "15:30",
    "tag": "",
@@ -3855,7 +3505,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-24",
    "time": "18:30",
    "tag": "",
@@ -3864,7 +3514,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-24",
    "time": "21:30",
    "tag": "",
@@ -3933,7 +3583,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-25",
    "time": "15:30",
    "tag": "INFINITY VISION",
@@ -3942,7 +3592,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-25",
    "time": "18:30",
    "tag": "INFINITY VISION",
@@ -3951,7 +3601,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-25",
    "time": "21:30",
    "tag": "INFINITY VISION",
@@ -3960,7 +3610,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-25",
    "time": "15:20",
    "tag": "",
@@ -3969,7 +3619,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-25",
    "time": "18:20",
    "tag": "",
@@ -3978,7 +3628,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-25",
    "time": "21:20",
    "tag": "",
@@ -4101,7 +3751,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-26",
    "time": "15:30",
    "tag": "INFINITY VISION",
@@ -4110,7 +3760,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-26",
    "time": "18:30",
    "tag": "INFINITY VISION",
@@ -4119,7 +3769,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-26",
    "time": "21:30",
    "tag": "INFINITY VISION",
@@ -4128,7 +3778,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-26",
    "time": "15:20",
    "tag": "",
@@ -4137,7 +3787,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-26",
    "time": "18:20",
    "tag": "",
@@ -4146,7 +3796,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-26",
    "time": "21:20",
    "tag": "",
@@ -4268,6 +3918,150 @@
    "room": "3"
   },
   {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-27",
+   "time": "18:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-27",
+   "time": "21:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-27",
+   "time": "15:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-27",
+   "time": "21:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-27",
+   "time": "15:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-27",
+   "time": "18:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-27",
+   "time": "21:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-27",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-27",
+   "time": "18:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-27",
+   "time": "21:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-27",
+   "time": "15:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-27",
+   "time": "17:20",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-27",
+   "time": "19:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-27",
+   "time": "21:40",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
    "cinema": "massimo",
    "film": "Prima visione",
    "date": "2026-12-27",
@@ -4300,6 +4094,294 @@
    "room": "3"
   },
   {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-28",
+   "time": "15:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-28",
+   "time": "18:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-28",
+   "time": "21:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-28",
+   "time": "15:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-28",
+   "time": "21:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-28",
+   "time": "15:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-28",
+   "time": "18:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-28",
+   "time": "21:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-28",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-28",
+   "time": "18:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-28",
+   "time": "21:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-28",
+   "time": "15:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-28",
+   "time": "17:20",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-28",
+   "time": "21:40",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "15:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "18:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "21:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-29",
+   "time": "15:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-29",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-29",
+   "time": "21:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-29",
+   "time": "15:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-29",
+   "time": "18:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-29",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-29",
+   "time": "18:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "15:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "17:20",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "21:40",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
    "cinema": "massimo",
    "film": "Prima visione",
    "date": "2026-12-29",
@@ -4316,6 +4398,150 @@
    "room": "3"
   },
   {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-30",
+   "time": "18:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-30",
+   "time": "21:30",
+   "tag": "INFINITY VISION",
+   "room": "1",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-30",
+   "time": "15:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-30",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-30",
+   "time": "21:20",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
+   "time": "15:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
+   "time": "18:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-30",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-30",
+   "time": "18:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "15:10",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "17:20",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "21:40",
+   "tag": "",
+   "room": "3",
+   "regia": "Riccardo Milani"
+  },
+  {
    "cinema": "massimo",
    "film": "Prima visione",
    "date": "2026-12-30",
@@ -4330,6 +4556,33 @@
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-31",
+   "time": "15:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-31",
+   "time": "18:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Jake Kasdan"
   },
   {
    "cinema": "massimo",
