@@ -8998,5 +8998,45 @@
    "anno": null
   },
   "checked": "2026-12-18"
+ },
+ "oceania": {
+  "title": "Oceania",
+  "url": "https://it.wikipedia.org/wiki/Oceania_(film_2026)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/2/28/OceaniaMovie2026.png/250px-OceaniaMovie2026.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Thomas Kail",
+  "tmdb": {
+   "id": 1108427,
+   "title": "Oceania",
+   "url": "https://www.themoviedb.org/movie/1108427?language=it-IT",
+   "poster_path": "/qGBsnlY3I4oCralPHjWfiZXXvWX.jpg",
+   "runtime": 115,
+   "director": "Thomas Kail",
+   "year": 2026,
+   "overview": "Vaiana (Catherine Lagaʻaia) risponde al richiamo dell'oceano e, per la prima volta, viaggia oltre la barriera corallina dell’isola di Motunui con il famigerato semidio Maui (Dwayne Johnson) in un viaggio indimenticabile per riportare la prosperità al suo popolo.",
+   "genres": [
+    "Famiglia",
+    "Fantasy",
+    "Commedia",
+    "Avventura"
+   ],
+   "cast": [
+    "Catherine Lagaʻaia",
+    "Dwayne Johnson",
+    "Rena Owen",
+    "John Tui",
+    "Frankie Adams",
+    "Jemaine Clement"
+   ],
+   "original_title": "Moana",
+   "release_date": "2026-07-08"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 1630488 (2025): titolo diverso (somiglianza 0.40: 'Océania, les gardiens de l'océan' / 'Océania, les gardiens de l'océan')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-20"
  }
 }
