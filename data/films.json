@@ -38,44 +38,6 @@
   },
   "checked": "2026-11-20"
  },
- "dio ride": {
-  "title": "DIO RIDE",
-  "url": "https://it.wikipedia.org/wiki/Dio_ride",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f8/Dio_ride_%28film%29.png/250px-Dio_ride_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Giovanni Veronesi",
-  "tmdb": {
-   "id": 1506710,
-   "title": "Dio ride",
-   "url": "https://www.themoviedb.org/movie/1506710?language=it-IT",
-   "poster_path": "/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
-   "runtime": 114,
-   "director": "Giovanni Veronesi",
-   "year": 2026,
-   "overview": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il d",
-   "genres": [
-    "Commedia",
-    "Dramma"
-   ],
-   "cast": [
-    "Pierfrancesco Favino",
-    "Silvio Orlando",
-    "Alma Noce",
-    "Maurizio Lombardi",
-    "Francesco Gheghi",
-    "Paolo Rossi"
-   ],
-   "original_title": "Dio ride",
-   "release_date": "2026-10-29"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": "Giovanni Veronesi",
-   "anno": null
-  },
-  "checked": "2026-11-20"
- },
  "l essere amato": {
   "title": "L'ESSERE AMATO (EL SER QUERIDO)",
   "url": "https://it.wikipedia.org/wiki/L%27essere_amato",
@@ -186,43 +148,6 @@
   "why": null,
   "ref": {
    "regia": "Francis Lawrence",
-   "anno": null
-  },
-  "checked": "2026-11-20"
- },
- "silent friend": {
-  "title": "SILENT FRIEND",
-  "url": "https://it.wikipedia.org/wiki/Silent_Friend",
-  "poster": null,
-  "director": "Ildikó Enyedi",
-  "tmdb": {
-   "id": 1168719,
-   "title": "Silent Friend",
-   "url": "https://www.themoviedb.org/movie/1168719?language=it-IT",
-   "poster_path": "/bUUd6D7E0DuzxwSo4qnu136LW5v.jpg",
-   "runtime": 147,
-   "director": "Enyedi Ildikó",
-   "year": 2026,
-   "overview": "Nel cuore di un giardino botanico in una città universitaria medievale in Germania si erge un maestoso ginkgo biloba. Questo testimone silenzioso ha osservato per oltre un secolo i tranquilli ritmi di trasformazione attraverso tre vite umane. 2020: un neuroscienziato di Hong Kong, esplorando la mente dei neonati, inizia un esperimento inaspettato con il vecchio albero. 1972: una giovane studentessa subisce un profondo cambiamento grazie al semplice atto di osservare e connettersi con un geranio. 1908: la prima donna ammessa all’università scopre, attraverso la lente della fotografia, i sacri schemi dell’universo nascosti nella più umile delle piante.  Seguiamo i loro goffi e impacciati tenta",
-   "genres": [
-    "Dramma"
-   ],
-   "cast": [
-    "Tony Leung Chiu-wai",
-    "Luna Wedler",
-    "Enzo Brumm",
-    "Sylvester Groth",
-    "Martin Wuttke",
-    "Johannes Hegemann"
-   ],
-   "original_title": "Silent Friend",
-   "release_date": "2026-01-15"
-  },
-  "t": true,
-  "v": 7,
-  "why": "TMDB scartato id 1688981 (2025): regista Greg Osborne != 'Ildikó Enyedi'",
-  "ref": {
-   "regia": null,
    "anno": null
   },
   "checked": "2026-11-20"
@@ -345,45 +270,6 @@
   "why": null,
   "ref": {
    "regia": "Anthony Russo, Joe Russo",
-   "anno": null
-  },
-  "checked": "2026-11-20"
- },
- "un topolino sotto l albero": {
-  "title": "UN TOPOLINO SOTTO L’ALBERO",
-  "url": "https://it.wikipedia.org/wiki/Un_topolino_sotto_l%27albero",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/4/4d/Un_topolino_sotto_l%27albero.png/250px-Un_topolino_sotto_l%27albero.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Henrik Martin Dahlsbakken",
-  "tmdb": {
-   "id": 1427833,
-   "title": "Un topolino sotto l’albero",
-   "url": "https://www.themoviedb.org/movie/1427833?language=it-IT",
-   "poster_path": "/bWgvTgcStRka2FO8kXI9isj2Imd.jpg",
-   "runtime": 80,
-   "director": "Henrik Martin Dahlsbakken",
-   "year": 2025,
-   "overview": "Una piccola famiglia di topi organizza un tranquillo Natale fuori città, ma i festeggiamenti vengono interrotti dall'arrivo inaspettato di alcuni umani. Mentre i topi cercano di nascondere i preparativi, gli umani reagiscono con determinazione ai rumori provenienti da dietro le mura.",
-   "genres": [
-    "Famiglia",
-    "Animazione",
-    "Commedia"
-   ],
-   "cast": [
-    "Pål Sverre Hagen",
-    "Sara Khorami",
-    "Flo Fagerli",
-    "Vegard Strand Eide",
-    "Jon Øigarden",
-    "Jakob Oftebro"
-   ],
-   "original_title": "Hvis ingen går i fella",
-   "release_date": "2025-11-06"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": "Henrik M. Dahlsbakken",
    "anno": null
   },
   "checked": "2026-11-20"
@@ -590,100 +476,6 @@
    "anno": null
   },
   "checked": "2026-11-20"
- },
- "clayface": {
-  "title": "Clayface",
-  "url": "https://it.wikipedia.org/wiki/Clayface_(film)",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/9d/Clayface_%28film%29.jpg/250px-Clayface_%28film%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "James Watkins",
-  "tmdb": {
-   "id": 1400940,
-   "title": "Clayface",
-   "url": "https://www.themoviedb.org/movie/1400940?language=it-IT",
-   "poster_path": "/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
-   "runtime": 109,
-   "director": "James Watkins",
-   "year": 2026,
-   "overview": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
-   "genres": [
-    "Horror",
-    "Thriller",
-    "Fantascienza"
-   ],
-   "cast": [
-    "Tom Rhys Harries",
-    "Naomi Ackie",
-    "Eddie Marsan",
-    "Max Minghella",
-    "David Dencik",
-    "Francesca Corney"
-   ],
-   "original_title": "Clayface",
-   "release_date": "2026-10-19"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-21"
- },
- "shaun vita da pecora operazione z u c c a": {
-  "title": "Shaun, Vita da pecora: Operazione Z.U.C.C.A.",
-  "url": "https://it.wikipedia.org/wiki/Shaun,_vita_da_pecora:_Operazione_Z.U.C.C.A.",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/e/e2/Shaun%2C_vita_da_pecora_-_Operazione_Z.U.C.C.A..jpg/250px-Shaun%2C_vita_da_pecora_-_Operazione_Z.U.C.C.A..jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": null,
-  "tmdb": {
-   "id": 1477104,
-   "title": "Shaun, vita da pecora - Operazione Z.U.C.C.A.",
-   "url": "https://www.themoviedb.org/movie/1477104?language=it-IT",
-   "poster_path": "/hIgvOtvwbNCUclH0uBvg2qn6Ye.jpg",
-   "runtime": 88,
-   "director": "Steve Cox, Matthew Walker",
-   "year": 2026,
-   "overview": "Halloween è alle porte. Shaun e tutti gli animali della fattoria si preparano per festeggiarlo al meglio coltivando un magnifico campo di zucche. Ma quando tutto sembrava ormai pronto, il contadino misteriosamente scompare e arriva dal bosco uno spaventoso mostro. Sarà compito di Shaun e i suoi amici salvare la fattoria dalla pelosa creatura e ritrovare l’amato contadino in tempo per la grande festa. Tra esperimenti impazziti e colpi di scena inaspettati, sarà un’avventura a tutta pecora per tutta la famiglia.",
-   "genres": [
-    "Animazione",
-    "Fantascienza",
-    "Commedia",
-    "Famiglia"
-   ],
-   "cast": [
-    "Justin Fletcher",
-    "John Sparkes",
-    "Nina Sosanya",
-    "Kate Harbour",
-    "Rich Webber",
-    "Emma Tate"
-   ],
-   "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
-   "release_date": "2026-09-17"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-21"
- },
- "jumbo la voce di don": {
-  "title": "JUMBO - La voce di Don",
-  "url": null,
-  "poster": null,
-  "director": null,
-  "tmdb": null,
-  "t": true,
-  "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1049082 (2025): nessun riscontro e uscita 2025 non recente",
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-21"
  },
  "delitto sulle nevi": {
   "title": "Delitto sulle nevi",
@@ -9038,5 +8830,43 @@
    "anno": null
   },
   "checked": "2026-12-20"
+ },
+ "la vita va cosi": {
+  "title": "La vita va così",
+  "url": "https://it.wikipedia.org/wiki/La_vita_va_cos%C3%AC",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/93/LaVitavaCosi.jpg/250px-LaVitavaCosi.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Riccardo Milani",
+  "tmdb": {
+   "id": 1397375,
+   "title": "La vita va così",
+   "url": "https://www.themoviedb.org/movie/1397375?language=it-IT",
+   "poster_path": "/qvaD0vZ78w3hFuEBGyhpEkmHUOS.jpg",
+   "runtime": 118,
+   "director": "Riccardo Milani",
+   "year": 2025,
+   "overview": "Un racconto ironico e appassionato lungo vent’anni, ambientato in un angolo meraviglioso della Sardegna, dove una comunità si troverà stretta tra il sogno del lavoro e la difesa del territorio e della sua identità.",
+   "genres": [
+    "Commedia",
+    "Dramma"
+   ],
+   "cast": [
+    "Giuseppe Ignazio Loi",
+    "Virginia Raffaele",
+    "Aldo Baglio",
+    "Diego Abatantuono",
+    "Geppi Cucciari",
+    "Jacopo Cullin"
+   ],
+   "original_title": "La vita va così",
+   "release_date": "2025-10-23"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-21"
  }
 }
