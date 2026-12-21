@@ -8906,5 +8906,42 @@
    "anno": null
   },
   "checked": "2026-12-21"
+ },
+ "bentornati al sud": {
+  "title": "BENTORNATI AL SUD",
+  "url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/35/Bentornati_al_Sud.jpeg/250px-Bentornati_al_Sud.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Luca Miniero",
+  "tmdb": {
+   "id": 1493004,
+   "title": "Bentornati al Sud",
+   "url": "https://www.themoviedb.org/movie/1493004?language=it-IT",
+   "poster_path": "/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
+   "runtime": 105,
+   "director": "Luca Miniero",
+   "year": 2026,
+   "overview": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Claudio Bisio",
+    "Alessandro Siani",
+    "Angela Finocchiaro",
+    "Nunzia Schiano",
+    "Nando Paone",
+    "Salvatore Misticone"
+   ],
+   "original_title": "Bentornati al Sud",
+   "release_date": "2026-12-25"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-21"
  }
 }
