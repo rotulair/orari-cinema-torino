@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:43:45+01:00",
+ "generated_at": "2026-12-21T06:56:31+01:00",
  "today": "2026-12-21",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:42:56+01:00"
+    "fetched_at": "2026-12-21T06:55:42+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 34668 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 35230 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-21T00:42:59+01:00"
+    "fetched_at": "2026-12-21T06:55:45+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:01+01:00"
+    "fetched_at": "2026-12-21T06:55:48+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:04+01:00"
+    "fetched_at": "2026-12-21T06:55:51+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:07+01:00"
+    "fetched_at": "2026-12-21T06:55:54+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:09+01:00"
+    "fetched_at": "2026-12-21T06:55:56+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:11+01:00"
+    "fetched_at": "2026-12-21T06:55:58+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:13+01:00"
+    "fetched_at": "2026-12-21T06:55:59+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:14+01:00"
+    "fetched_at": "2026-12-21T06:56:01+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:18+01:00"
+    "fetched_at": "2026-12-21T06:56:05+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 46953 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:22+01:00"
+    "fetched_at": "2026-12-21T06:56:09+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:24+01:00"
+    "fetched_at": "2026-12-21T06:56:11+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:29+01:00"
+    "fetched_at": "2026-12-21T06:56:15+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:33+01:00"
+    "fetched_at": "2026-12-21T06:56:19+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:35+01:00"
+    "fetched_at": "2026-12-21T06:56:21+01:00"
    }
   },
   {
@@ -235,11 +235,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 9,
+    "n": 11,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:37+01:00"
+    "fetched_at": "2026-12-21T06:56:23+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:41+01:00"
+    "fetched_at": "2026-12-21T06:56:27+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-21T00:43:44+01:00"
+    "fetched_at": "2026-12-21T06:56:30+01:00"
    }
   }
  ],
@@ -3063,6 +3063,20 @@
    "room": "3"
   },
   {
+   "cinema": "esedra",
+   "film": "Dio ride",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "tag": ""
+  },
+  {
+   "cinema": "esedra",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-25",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
    "cinema": "ideal",
    "film": "Avengers: Doomsday",
    "date": "2026-12-25",
@@ -3231,6 +3245,27 @@
    "room": "3"
   },
   {
+   "cinema": "esedra",
+   "film": "Dio ride",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "esedra",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-26",
+   "time": "18:30",
+   "tag": ""
+  },
+  {
+   "cinema": "esedra",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-26",
+   "time": "21:15",
+   "tag": ""
+  },
+  {
    "cinema": "ideal",
    "film": "Avengers: Doomsday",
    "date": "2026-12-26",
@@ -3397,6 +3432,27 @@
    "time": "20:30",
    "tag": "",
    "room": "3"
+  },
+  {
+   "cinema": "esedra",
+   "film": "Dio ride",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "esedra",
+   "film": "E' ANDATA COSI'",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "tag": ""
+  },
+  {
+   "cinema": "esedra",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-27",
+   "time": "21:15",
+   "tag": ""
   },
   {
    "cinema": "ideal",

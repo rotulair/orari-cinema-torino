@@ -8868,5 +8868,43 @@
    "anno": null
   },
   "checked": "2026-12-21"
+ },
+ "dio ride": {
+  "title": "Dio ride",
+  "url": "https://it.wikipedia.org/wiki/Dio_ride",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f8/Dio_ride_%28film%29.png/250px-Dio_ride_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Giovanni Veronesi",
+  "tmdb": {
+   "id": 1506710,
+   "title": "Dio ride",
+   "url": "https://www.themoviedb.org/movie/1506710?language=it-IT",
+   "poster_path": "/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
+   "runtime": 114,
+   "director": "Giovanni Veronesi",
+   "year": 2026,
+   "overview": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il d",
+   "genres": [
+    "Commedia",
+    "Dramma"
+   ],
+   "cast": [
+    "Pierfrancesco Favino",
+    "Silvio Orlando",
+    "Alma Noce",
+    "Maurizio Lombardi",
+    "Francesco Gheghi",
+    "Paolo Rossi"
+   ],
+   "original_title": "Dio ride",
+   "release_date": "2026-10-29"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-21"
  }
 }
