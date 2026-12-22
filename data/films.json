@@ -8826,5 +8826,137 @@
    "anno": null
   },
   "checked": "2026-12-21"
+ },
+ "agnelli": {
+  "title": "Agnelli",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 4515 (2007): titolo diverso (somiglianza 0.62: 'Leoni per agnelli' / 'Lions for Lambs'); TMDB scartato id 1254121 (2024): titolo diverso (somiglianza 0.37: 'Gli agnelli possono pascolare in pace' / 'Gli agnelli possono pascolare in pace'); TMDB scartato id 1657349 (1999): titolo diverso (somiglianza 0.17: 'Williams: Sinfonia n. 5 in Re Mag' / 'Williams: Sinfonia n. 5 in Re Mag'); TMDB scartato id 459954 (2017): nessun riscontro e uscita 2017 non recente; TMDB scartato id 417852 (1970): titolo diverso (somiglianza 0.62: 'I lupi e gli agnelli' / 'I lupi e gli agnelli')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-22"
+ },
+ "il fuoco che ti porti dentro": {
+  "title": "IL FUOCO CHE TI PORTI DENTRO",
+  "url": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/1/18/Il_fuoco_che_ti_porti_dentro.png/250px-Il_fuoco_che_ti_porti_dentro.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Edoardo De Angelis",
+  "tmdb": {
+   "id": 1632188,
+   "title": "Il fuoco che ti porti dentro",
+   "url": "https://www.themoviedb.org/movie/1632188?language=it-IT",
+   "poster_path": "/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
+   "runtime": 93,
+   "director": "Edoardo De Angelis",
+   "year": 2026,
+   "overview": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Vanessa Scalera",
+    "Lino Musella",
+    "Elena Radonicich",
+    "Ivana Lotito",
+    "Tommaso Ragno",
+    "Nicole Malaj"
+   ],
+   "original_title": "Il fuoco che ti porti dentro",
+   "release_date": "2026-11-19"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Edoardo De Angelis",
+   "anno": null
+  },
+  "checked": "2026-12-22"
+ },
+ "il gatto col cappello": {
+  "title": "IL GATTO COL CAPPELLO",
+  "url": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_(film)",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Cat_in_the_Hat_%282026%29_-_Logo.jpg/250px-The_Cat_in_the_Hat_%282026%29_-_Logo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Erica Rivinoja e Alessandro Carloni",
+  "tmdb": {
+   "id": 1117898,
+   "title": "Il gatto col cappello",
+   "url": "https://www.themoviedb.org/movie/1117898?language=it-IT",
+   "poster_path": "/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
+   "runtime": 91,
+   "director": "Erica Rivinoja, Alessandro Carloni",
+   "year": 2026,
+   "overview": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr. Seuss, Il Gatto col Cappello arriva per la prima volta sul grande schermo da protagonista di un film d’animazione: un’avventura epica, inedita e piena di brio, dove regnano magia, caos e tanta allegria. Facendo ciò che gli riesce meglio, il Gatto porta gioia ai bambini con il suo umorismo esilarante, unico e irriverente, trasportandoli in un viaggio fantastico verso un mondo mai visto prima.",
+   "genres": [
+    "Animazione",
+    "Fantasy",
+    "Avventura",
+    "Famiglia"
+   ],
+   "cast": [
+    "Bill Hader",
+    "Xochitl Gomez",
+    "Tiago Martinez",
+    "Matt Berry",
+    "Quinta Brunson",
+    "Bowen Yang"
+   ],
+   "original_title": "The Cat in the Hat",
+   "release_date": "2026-10-31"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Alessandro Carloni e Erica Rivinoja",
+   "anno": null
+  },
+  "checked": "2026-12-22"
+ },
+ "gli aristogatti": {
+  "title": "GLI ARISTOGATTI",
+  "url": "https://it.wikipedia.org/wiki/Gli_Aristogatti",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/99/Gli_Aristogatti.png/250px-Gli_Aristogatti.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Wolfgang Reitherman",
+  "tmdb": {
+   "id": 10112,
+   "title": "Gli Aristogatti",
+   "url": "https://www.themoviedb.org/movie/10112?language=it-IT",
+   "poster_path": "/c3p1m90kF2qE9aaxPnXIJe2xQUS.jpg",
+   "runtime": 78,
+   "director": "Wolfgang Reitherman",
+   "year": 1970,
+   "overview": "Parigi, 1910. Madame Adelaide, una ricca, eccentrica e anziana signora, ex stella del firmamento lirico, decide di fare testamento e nomina eredi dei suoi ingenti beni i suoi quattro Aristogatti: mamma Duchessa e i cuccioli Minou, Bizet e Matisse. Madame Adelaide è rimasta sola al mondo e i quattro gatti sono i suoi affetti più grandi. A margine di questa \"famiglia\" c'è il maggiordomo Edgar, che sarà erede alla morte degli Aristogatti. Ma l'uomo, ansioso di mettere subito le mani sulle ricchezze della signora, decide di sbarazzarsi dei concorrenti a quattro zampe. Una notte di temporale li rapisce, ma li perde per strada durante l'incontro poco piacevole con due cani randagi. Persi per le in",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Famiglia",
+    "Avventura"
+   ],
+   "cast": [
+    "Phil Harris",
+    "Eva Gabor",
+    "Sterling Holloway",
+    "Scatman Crothers",
+    "Paul Winchell",
+    "Lord Tim Hudson"
+   ],
+   "original_title": "The Aristocats",
+   "release_date": "1970-12-24"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Wolfgang Reitherman",
+   "anno": null
+  },
+  "checked": "2026-12-22"
  }
 }
