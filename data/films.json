@@ -8958,5 +8958,82 @@
    "anno": null
   },
   "checked": "2026-12-22"
+ },
+ "la mala ordina": {
+  "title": "LA MALA ORDINA",
+  "url": "https://it.wikipedia.org/wiki/La_mala_ordina",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/8/8f/La_mala_ordina.JPG/250px-La_mala_ordina.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Fernando Di Leo",
+  "tmdb": {
+   "id": 61462,
+   "title": "La mala ordina",
+   "url": "https://www.themoviedb.org/movie/61462?language=it-IT",
+   "poster_path": "/ohDRUV3yEPps4tIzjO5lJ7rDLWE.jpg",
+   "runtime": 95,
+   "director": "Fernando Di Leo",
+   "year": 1972,
+   "overview": "Luca Canali è un piccolo sfruttatore di prostitute, ingiustamente accusato dalla sua organizzazione d'avere rubato a Corso, grosso trafficante, i proventi d'una spedizione di droga, incassati invece dal boss Don Vito Tressoldi. Due mafiosi americani, David Catania e Frank Webster, giunti a Milano, si mettono sulle sue tracce...",
+   "genres": [
+    "Crime",
+    "Azione"
+   ],
+   "cast": [
+    "Mario Adorf",
+    "Henry Silva",
+    "Woody Strode",
+    "Adolfo Celi",
+    "Luciana Paluzzi",
+    "Franco Fabrizi"
+   ],
+   "original_title": "La mala ordina",
+   "release_date": "1972-09-02"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-22"
+ },
+ "les girls": {
+  "title": "LES GIRLS",
+  "url": "https://it.wikipedia.org/wiki/Les_Girls",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Les_Girls_%281957%29_still_1.JPG/250px-Les_Girls_%281957%29_still_1.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "George Cukor",
+  "tmdb": {
+   "id": 43232,
+   "title": "Les Girls",
+   "url": "https://www.themoviedb.org/movie/43232?language=it-IT",
+   "poster_path": "/78ot7b75r5yWKt0rW9XjXqH7GY1.jpg",
+   "runtime": 114,
+   "director": "George Cukor",
+   "year": 1957,
+   "overview": "Dopo aver pubblicato un libro di memorie sulla compagnia di ballo di Barry Nichols, Sybil Wren viene denunciata per diffamazione dall'ex collega Angele. Durante il processo, le due ballerine e lo stesso Barry raccontano versioni inconciliabili dei loro passati rapporti amorosi.",
+   "genres": [
+    "Commedia",
+    "Musica",
+    "Romance"
+   ],
+   "cast": [
+    "Gene Kelly",
+    "Mitzi Gaynor",
+    "Kay Kendall",
+    "Taina Elg",
+    "Jacques Bergerac",
+    "Leslie Phillips"
+   ],
+   "original_title": "Les Girls",
+   "release_date": "1957-10-03"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 155589 (1957): titolo diverso (somiglianza 0.61: 'Les Collégiennes' / 'Les Collégiennes'); TMDB scartato id 188899 (1957): titolo diverso (somiglianza 0.67: 'The Dalton Girls' / 'The Dalton Girls')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-22"
  }
 }
