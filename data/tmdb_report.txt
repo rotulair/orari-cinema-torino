@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-23: 65 film con dati TMDB, 14 senza.
+Report TMDB del 2026-12-23: 64 film con dati TMDB, 14 senza.
 
 - Agnelli  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 4515 (2007): titolo diverso (somiglianza 0.62: 'Leoni per agnelli' / 'Lions for Lambs'); TMDB scartato id 1254121 (2024): titolo diverso (somiglianza 0.37: 'Gli agnelli possono pascolare in pace' / 'Gli agnelli possono pascolare in pace'); TMDB scartato id 1657349 (1999): titolo diverso (somiglianza 0.17: 'Williams: Sinfonia n. 5 in Re Mag' / 'Williams: Sinfonia n. 5 in Re Mag'); TMDB scartato id 459954 (2017): nessun riscontro e uscita 2017 non recente; TMDB scartato id 417852 (1970): titolo diverso (somiglianza 0.62: 'I lupi e gli agnelli' / 'I lupi e gli agnelli')
