@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:35:33+01:00",
+ "generated_at": "2026-12-23T12:40:27+01:00",
  "today": "2026-12-23",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:40+01:00"
+    "fetched_at": "2026-12-23T12:39:35+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 34724 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:43+01:00"
+    "fetched_at": "2026-12-23T12:39:37+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:46+01:00"
+    "fetched_at": "2026-12-23T12:39:40+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 23,
+    "n": 33,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:49+01:00"
+    "fetched_at": "2026-12-23T12:39:43+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 38,
+    "n": 33,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:52+01:00"
+    "fetched_at": "2026-12-23T12:39:46+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:55+01:00"
+    "fetched_at": "2026-12-23T12:39:49+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:56+01:00"
+    "fetched_at": "2026-12-23T12:39:50+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:58+01:00"
+    "fetched_at": "2026-12-23T12:39:52+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:34:59+01:00"
+    "fetched_at": "2026-12-23T12:39:53+01:00"
    }
   },
   {
@@ -145,11 +145,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 79,
+    "n": 84,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:03+01:00"
+    "fetched_at": "2026-12-23T12:39:57+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 59754 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:08+01:00"
+    "fetched_at": "2026-12-23T12:40:02+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:10+01:00"
+    "fetched_at": "2026-12-23T12:40:04+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:16+01:00"
+    "fetched_at": "2026-12-23T12:40:09+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:20+01:00"
+    "fetched_at": "2026-12-23T12:40:13+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:21+01:00"
+    "fetched_at": "2026-12-23T12:40:14+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:25+01:00"
+    "fetched_at": "2026-12-23T12:40:18+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:28+01:00"
+    "fetched_at": "2026-12-23T12:40:22+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-23T01:35:32+01:00"
+    "fetched_at": "2026-12-23T12:40:26+01:00"
    }
   }
  ],
@@ -1094,7 +1094,42 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-23",
-   "time": "14:05",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "11:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "11:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "12:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "12:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "13:40",
    "tag": ""
   },
   {
@@ -1115,14 +1150,14 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-23",
-   "time": "16:20",
+   "time": "15:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-23",
-   "time": "17:00",
+   "time": "16:20",
    "tag": ""
   },
   {
@@ -1157,6 +1192,13 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-23",
+   "time": "19:20",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
    "time": "20:00",
    "tag": ""
   },
@@ -1171,7 +1213,7 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-23",
-   "time": "21:30",
+   "time": "21:40",
    "tag": ""
   },
   {
@@ -1186,6 +1228,20 @@
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-23",
    "time": "22:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "23:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-23",
+   "time": "23:45",
    "tag": ""
   },
   {
@@ -1206,28 +1262,42 @@
    "cinema": "thespace",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-23",
-   "time": "20:45",
+   "time": "20:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-23",
-   "time": "21:45",
+   "time": "22:45",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
+   "date": "2026-12-23",
+   "time": "11:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-23",
-   "time": "14:10",
+   "time": "11:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-23",
-   "time": "15:10",
+   "time": "14:50",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-23",
+   "time": "17:15",
    "tag": ""
   },
   {
@@ -1241,28 +1311,14 @@
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-23",
-   "time": "14:25",
+   "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-23",
-   "time": "23:25",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-23",
-   "time": "10:30",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-23",
-   "time": "10:50",
+   "time": "14:15",
    "tag": ""
   },
   {
@@ -1381,13 +1437,6 @@
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-23",
-   "time": "11:10",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-23",
    "time": "14:00",
    "tag": ""
   },
@@ -1472,13 +1521,6 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-23",
-   "time": "11:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-23",
    "time": "15:00",
    "tag": ""
   },
@@ -1501,13 +1543,6 @@
    "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-23",
    "time": "23:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-23",
-   "time": "14:00",
    "tag": ""
   },
   {
@@ -1781,27 +1816,75 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
    "date": "2026-12-24",
-   "time": "16:00",
+   "time": "15:30",
    "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-24",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-24",
+   "time": "15:15",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-24",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-24",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-24",
    "time": "18:00",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-24",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -2392,6 +2475,30 @@
   },
   {
    "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-25",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
    "film": "Il viaggio di Arlo",
    "date": "2026-12-25",
    "time": "16:00",
@@ -2400,19 +2507,43 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
    "date": "2026-12-25",
    "time": "18:00",
-   "tag": "",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2026-12-25",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-25",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -3112,19 +3243,67 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
    "date": "2026-12-26",
    "time": "18:00",
-   "tag": "",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-26",
+   "time": "18:15",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2026-12-26",
+   "time": "20:45",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-26",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -3856,19 +4035,67 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
    "date": "2026-12-27",
    "time": "18:00",
-   "tag": "",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-27",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2026-12-27",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-27",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "massimo",
@@ -4611,6 +4838,54 @@
    "tag": "Harpo"
   },
   {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-28",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-28",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-28",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-28",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-28",
@@ -5295,19 +5570,67 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
    "date": "2026-12-29",
-   "time": "18:30",
+   "time": "15:30",
    "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-29",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-29",
+   "time": "18:15",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-29",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -5991,6 +6314,54 @@
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "Harpo"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "massimo",

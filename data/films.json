@@ -8897,5 +8897,44 @@
    "anno": null
   },
   "checked": "2026-12-22"
+ },
+ "minotaur": {
+  "title": "Minotaur",
+  "url": "https://it.wikipedia.org/wiki/Minotaur_(film)",
+  "poster": null,
+  "director": "Jonathan English",
+  "tmdb": {
+   "id": 18870,
+   "title": "Minotauro",
+   "url": "https://www.themoviedb.org/movie/18870?language=it-IT",
+   "poster_path": "/nwSYtZNc42WaqOzkMpSuZ4NElJr.jpg",
+   "runtime": 93,
+   "director": "Jonathan English",
+   "year": 2006,
+   "overview": "Nella notte dei tempi, il leggendario Minotauro, nato dall’incrocio tra una regina e un toro (ognuno ha i suoi gusti), esige periodici sacrifici umani. Nel piccolo villaggio che deve sacrificare i suoi giovani al mostro, Theo (Tom Hardy), figlio del capo Cyrnan (Rutger Hauer), è turbato e non ci sta. Una vecchia gli dice che i sacrificati, compresa la sua fidanzata, non sono morti, ma vivono in realtà nel labirinto assieme al Minotauro. Theo decide quindi di compiere l’impresa di uccidere il Minotauro e salvare i prigionieri. Quando arrivano i guerrieri per prelevare le vittime sacrificali, Cyrnan si oppone, ma quelli scatenano un massacro e si prendono ugualmente i giovani. Theo si imbarca ",
+   "genres": [
+    "Horror",
+    "Avventura",
+    "Fantasy"
+   ],
+   "cast": [
+    "Tom Hardy",
+    "Michelle Van Der Water",
+    "Tony Todd",
+    "Lex Shrapnel",
+    "Jonathan Readwin",
+    "Rutger Hauer"
+   ],
+   "original_title": "Minotaur",
+   "release_date": "2006-03-11"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-23"
  }
 }
