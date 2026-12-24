@@ -113,45 +113,6 @@
   },
   "checked": "2026-11-20"
  },
- "hunger games l alba sulla mietitura": {
-  "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
-  "url": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3c/Hunger_Games_L%27Alba_sulla_Mietitura_Screenshot.jpg/250px-Hunger_Games_L%27Alba_sulla_Mietitura_Screenshot.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Francis Lawrence",
-  "tmdb": {
-   "id": 1300968,
-   "title": "Hunger Games - L'alba sulla mietitura",
-   "url": "https://www.themoviedb.org/movie/1300968?language=it-IT",
-   "poster_path": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-   "runtime": 159,
-   "director": "Francis Lawrence",
-   "year": 2026,
-   "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
-   "genres": [
-    "Fantascienza",
-    "Azione",
-    "Avventura"
-   ],
-   "cast": [
-    "Joseph Zada",
-    "Mckenna Grace",
-    "Ralph Fiennes",
-    "Jesse Plemons",
-    "Glenn Close",
-    "Whitney Peak"
-   ],
-   "original_title": "The Hunger Games: Sunrise on the Reaping",
-   "release_date": "2026-11-18"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": "Francis Lawrence",
-   "anno": null
-  },
-  "checked": "2026-11-20"
- },
  "dune parte tre": {
   "title": "DUNE – PARTE TRE",
   "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -711,45 +672,6 @@
    ],
    "original_title": "ゴジラの逆襲",
    "release_date": "1955-04-24"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-24"
- },
- "storie parallele": {
-  "title": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-  "url": "https://it.wikipedia.org/wiki/Storie_parallele",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/6/6c/Histoires_parall%C3%A8les_Farhadi.jpg/250px-Histoires_parall%C3%A8les_Farhadi.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Asghar Farhadi",
-  "tmdb": {
-   "id": 1157869,
-   "title": "Storie parallele",
-   "url": "https://www.themoviedb.org/movie/1157869?language=it-IT",
-   "poster_path": "/sKa694GSjSMACf4VkW5364qUQPv.jpg",
-   "runtime": 139,
-   "director": "اصغر فرهادی",
-   "year": 2026,
-   "overview": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
-   "genres": [
-    "Dramma",
-    "Thriller",
-    "Mistero"
-   ],
-   "cast": [
-    "Isabelle Huppert",
-    "Virginie Efira",
-    "Vincent Cassel",
-    "Pierre Niney",
-    "Adam Bessa",
-    "Catherine Deneuve"
-   ],
-   "original_title": "Histoires parallèles",
-   "release_date": "2026-05-14"
   },
   "t": true,
   "v": 7,
