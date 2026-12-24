@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:31:57+01:00",
+ "generated_at": "2026-12-24T12:44:36+01:00",
  "today": "2026-12-24",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:04+01:00"
+    "fetched_at": "2026-12-24T12:43:50+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 37398 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:07+01:00"
+    "fetched_at": "2026-12-24T12:43:52+01:00"
    }
   },
   {
@@ -44,7 +44,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:09+01:00"
+    "fetched_at": "2026-12-24T12:43:55+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:12+01:00"
+    "fetched_at": "2026-12-24T12:43:58+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 33,
+    "n": 29,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:14+01:00"
+    "fetched_at": "2026-12-24T12:44:00+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:17+01:00"
+    "fetched_at": "2026-12-24T12:44:03+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:19+01:00"
+    "fetched_at": "2026-12-24T12:44:05+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:20+01:00"
+    "fetched_at": "2026-12-24T12:44:06+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:22+01:00"
+    "fetched_at": "2026-12-24T12:44:08+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:26+01:00"
+    "fetched_at": "2026-12-24T12:44:11+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 57145 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:31+01:00"
+    "fetched_at": "2026-12-24T12:44:15+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:33+01:00"
+    "fetched_at": "2026-12-24T12:44:18+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:39+01:00"
+    "fetched_at": "2026-12-24T12:44:22+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:43+01:00"
+    "fetched_at": "2026-12-24T12:44:25+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:44+01:00"
+    "fetched_at": "2026-12-24T12:44:27+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:49+01:00"
+    "fetched_at": "2026-12-24T12:44:29+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:53+01:00"
+    "fetched_at": "2026-12-24T12:44:33+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-24T01:31:56+01:00"
+    "fetched_at": "2026-12-24T12:44:36+01:00"
    }
   }
  ],
@@ -964,13 +964,6 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-24",
-   "time": "12:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-24",
    "time": "12:40",
    "tag": ""
   },
@@ -992,14 +985,14 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-24",
-   "time": "15:20",
+   "time": "15:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-24",
-   "time": "15:50",
+   "time": "15:20",
    "tag": ""
   },
   {
@@ -1034,14 +1027,14 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-24",
-   "time": "19:00",
+   "time": "18:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-24",
-   "time": "19:20",
+   "time": "19:00",
    "tag": ""
   },
   {
@@ -1083,14 +1076,21 @@
    "cinema": "thespace",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-24",
-   "time": "23:40",
+   "time": "23:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-24",
-   "time": "23:45",
+   "time": "00:05",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-24",
+   "time": "11:25",
    "tag": ""
   },
   {
@@ -1118,7 +1118,7 @@
    "cinema": "thespace",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-24",
-   "time": "22:45",
+   "time": "22:00",
    "tag": ""
   },
   {
@@ -1132,7 +1132,7 @@
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-24",
-   "time": "11:10",
+   "time": "11:20",
    "tag": ""
   },
   {
@@ -1146,14 +1146,14 @@
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-24",
-   "time": "17:15",
+   "time": "17:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-24",
-   "time": "20:30",
+   "time": "20:40",
    "tag": ""
   },
   {
@@ -1167,7 +1167,7 @@
    "cinema": "thespace",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-24",
-   "time": "14:15",
+   "time": "14:40",
    "tag": ""
   },
   {
@@ -1277,16 +1277,16 @@
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "DUNE – PARTE TRE",
    "date": "2026-12-24",
-   "time": "23:10",
+   "time": "14:00",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-24",
-   "time": "14:00",
+   "time": "15:10",
    "tag": ""
   },
   {
@@ -1307,8 +1307,15 @@
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-24",
-   "time": "19:00",
+   "time": "18:10",
    "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "tag": ""
   },
   {
    "cinema": "uci",
@@ -1328,77 +1335,42 @@
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-24",
-   "time": "22:00",
+   "time": "22:10",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Exit 8",
-   "date": "2026-12-24",
-   "time": "23:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-12-24",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+   "film": "DUNE – PARTE TRE",
    "date": "2026-12-24",
    "time": "22:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Il Re dei Re. La più grande storia mai raccontata",
+   "film": "HEXE: IL REGNO DELLE STREGHE",
    "date": "2026-12-24",
-   "time": "14:05",
+   "time": "17:00",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "LA NOTTE DELLE FRAGOLE",
    "date": "2026-12-24",
-   "time": "15:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-24",
-   "time": "15:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-24",
-   "time": "18:10",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-24",
-   "time": "21:30",
+   "time": "14:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Scrooge e gli spiriti del Natale",
    "date": "2026-12-24",
-   "time": "23:30",
+   "time": "22:50",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-24",
-   "time": "18:50",
+   "time": "15:00",
    "tag": ""
   },
   {
