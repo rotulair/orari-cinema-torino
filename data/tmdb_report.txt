@@ -1,15 +1,13 @@
-Report TMDB del 2026-12-23: 64 film con dati TMDB, 14 senza.
+Report TMDB del 2026-12-24: 66 film con dati TMDB, 13 senza.
 
-- Agnelli  [regia dichiarata: -; anno: -; Wikipedia: no]
-    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 4515 (2007): titolo diverso (somiglianza 0.62: 'Leoni per agnelli' / 'Lions for Lambs'); TMDB scartato id 1254121 (2024): titolo diverso (somiglianza 0.37: 'Gli agnelli possono pascolare in pace' / 'Gli agnelli possono pascolare in pace'); TMDB scartato id 1657349 (1999): titolo diverso (somiglianza 0.17: 'Williams: Sinfonia n. 5 in Re Mag' / 'Williams: Sinfonia n. 5 in Re Mag'); TMDB scartato id 459954 (2017): nessun riscontro e uscita 2017 non recente; TMDB scartato id 417852 (1970): titolo diverso (somiglianza 0.62: 'I lupi e gli agnelli' / 'I lupi e gli agnelli')
 - ALICE NEL PAESE DEI COLONI  [regia dichiarata: Yanis Mhamdi; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
+- ANTEPRIMA -LA BOLA NEGRA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
 - Doraemon  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 52795 (2007): titolo diverso (somiglianza 0.57: 'Doraemon: Nobita no shin makai daibōken' / '映画ドラえもん のび太の新魔界大冒険 〜7人の魔法使い〜'); TMDB scartato id 1372489 (2025): titolo diverso (somiglianza 0.42: 'Doraemon: Il film - Nobita e il racconto  del mondo della pittura' / '映画ドラえもん のび太の絵世界物語'); TMDB scartato id 86184 (2010): titolo diverso (somiglianza 0.53: 'Doraemon: Nobita no ningyo taikaisen' / '映画ドラえもん のび太の人魚大海戦'); TMDB scartato id 265712 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 70841 (2006): titolo diverso (somiglianza 0.51: 'Doraemon: Il film - Il dinosauro di Nobita' / '映画ドラえもん のび太の恐竜2006')
-- DUNE  [regia dichiarata: -; anno: -; Wikipedia: si]
-    motivo: TMDB scartato id 841 (1984): anno 1984 != 2020; TMDB scartato id 320003 (2015): titolo diverso (somiglianza 0.32: 'Journal d'une femme de chambre' / 'Journal d'une femme de chambre'); TMDB scartato id 582887 (2019): titolo diverso (somiglianza 0.25: 'I migliori anni della nostra vita' / 'Les plus belles années d'une vie'); TMDB scartato id 744738 (2020): titolo diverso (somiglianza 0.51: 'Dune Drifter' / 'Dune Drifter'); TMDB scartato id 683405 (2020): titolo diverso (somiglianza 0.24: 'Chine : chronique d'une quarantaine' / 'Chine : chronique d'une quarantaine')
 - Durata:  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1420828 (1974): titolo diverso (somiglianza 0.69: 'Durata zilei' / 'Durata zilei'); TMDB scartato id 1591054 (2017): titolo diverso (somiglianza 0.30: 'Canto alla durata: Omaggio a Peter Handke' / 'Canto alla durata: Omaggio a Peter Handke'); TMDB scartato id 978495 (2017): titolo diverso (somiglianza 0.30: 'Fragmente de scurta durata cu surori' / 'Fragmente de scurta durata cu surori'); TMDB scartato id 1461425 (None): nessun riscontro e uscita ? non recente
 - EAT THE NIGHT  [regia dichiarata: Jonathan Vinel e Caroline Poggi; anno: -; Wikipedia: no]
