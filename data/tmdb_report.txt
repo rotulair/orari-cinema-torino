@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-25: 62 film con dati TMDB, 13 senza.
+Report TMDB del 2026-12-25: 60 film con dati TMDB, 14 senza.
 
 - ALICE NEL PAESE DEI COLONI  [regia dichiarata: Yanis Mhamdi; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
@@ -16,6 +16,8 @@ Report TMDB del 2026-12-25: 62 film con dati TMDB, 13 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1552194 (2017): titolo diverso (somiglianza 0.38: '夜王誕生 ～女を喰らう男たち～' / '夜王誕生 ～女を喰らう男たち～'); TMDB ambiguo: 2 film con lo stesso titolo, nessuna conferma -> nessun dato
 - Gojira  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 596411 (2017): titolo diverso (somiglianza 0.34: 'Gojira: Bloodstock Open Air 2016' / 'Gojira: Bloodstock Open Air 2016'); TMDB scartato id 1676006 (2007): titolo diverso (somiglianza 0.38: 'GOJIRA Radio Rebellion 2007' / 'GOJIRA Radio Rebellion 2007'); TMDB scartato id 782939 (2020): titolo diverso (somiglianza 0.38: 'Gojira: Live At Red Rocks 2017' / 'Gojira: Live At Red Rocks 2017'); TMDB scartato id 1757263 (2015): titolo diverso (somiglianza 0.46: 'Gojira - Rock in Rio 2015' / 'Gojira - Rock in Rio 2015'); TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive')
+- Il Re dei Re. La più grande storia mai raccontata  [regia dichiarata: -; anno: -; Wikipedia: si]
+    motivo: TMDB scartato id 1181107 (2025): anno 2025 != 1965
 - IO E IL SECCO  [regia dichiarata: Gianluca Fantoni; anno: -; Wikipedia: no]
     motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1195027 (2024): regista Gianluca Santoni != 'Gianluca Fantoni'
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]

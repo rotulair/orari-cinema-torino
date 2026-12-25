@@ -75,44 +75,6 @@
   },
   "checked": "2026-11-20"
  },
- "scrooge e gli spiriti del natale": {
-  "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-  "url": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/e/e5/Scrooge_e_gli_spiriti_del_Natale.png/250px-Scrooge_e_gli_spiriti_del_Natale.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Ti West",
-  "tmdb": {
-   "id": 1567605,
-   "title": "Scrooge e gli spiriti del Natale",
-   "url": "https://www.themoviedb.org/movie/1567605?language=it-IT",
-   "poster_path": "/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
-   "runtime": 115,
-   "director": "Ti West",
-   "year": 2026,
-   "overview": null,
-   "genres": [
-    "Fantasy",
-    "Commedia"
-   ],
-   "cast": [
-    "Johnny Depp",
-    "Rupert Grint",
-    "Daisy Ridley",
-    "Ian McKellen",
-    "Andrea Riseborough",
-    "Sam Claflin"
-   ],
-   "original_title": "Ebenezer",
-   "release_date": "2026-11-11"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": "Ti West",
-   "anno": null
-  },
-  "checked": "2026-11-20"
- },
  "dune parte tre": {
   "title": "DUNE – PARTE TRE",
   "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -319,43 +281,6 @@
   "t": true,
   "v": 7,
   "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-20"
- },
- "la notte delle fragole": {
-  "title": "LA NOTTE DELLE FRAGOLE",
-  "url": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-  "poster": null,
-  "director": "Alessandro Genovesi e co-sceneggiato dallo stesso insieme",
-  "tmdb": {
-   "id": 1708090,
-   "title": "La notte delle fragole",
-   "url": "https://www.themoviedb.org/movie/1708090?language=it-IT",
-   "poster_path": "/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
-   "runtime": null,
-   "director": "Alessandro Genovesi",
-   "year": 2026,
-   "overview": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra conv",
-   "genres": [
-    "Commedia"
-   ],
-   "cast": [
-    "Salvatore Ficarra",
-    "Valentino Picone",
-    "Vittoria Puccini",
-    "Anna Foglietta",
-    "Giulia Fiume",
-    "Enzo Casertano"
-   ],
-   "original_title": "La notte delle fragole",
-   "release_date": "2026-11-26"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
   "ref": {
    "regia": null,
    "anno": null
