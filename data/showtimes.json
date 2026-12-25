@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:40:34+01:00",
+ "generated_at": "2026-12-25T19:52:36+01:00",
  "today": "2026-12-25",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:39:48+01:00"
+    "fetched_at": "2026-12-25T19:51:54+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36403 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-25T12:39:51+01:00"
+    "fetched_at": "2026-12-25T19:51:57+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 103,
+    "n": 98,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:39:53+01:00"
+    "fetched_at": "2026-12-25T19:51:59+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:39:56+01:00"
+    "fetched_at": "2026-12-25T19:52:01+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:39:59+01:00"
+    "fetched_at": "2026-12-25T19:52:04+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 61,
+    "n": 55,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:01+01:00"
+    "fetched_at": "2026-12-25T19:52:06+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 60,
+    "n": 54,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:03+01:00"
+    "fetched_at": "2026-12-25T19:52:08+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 67,
+    "n": 61,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:04+01:00"
+    "fetched_at": "2026-12-25T19:52:09+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 85,
+    "n": 77,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:06+01:00"
+    "fetched_at": "2026-12-25T19:52:11+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:09+01:00"
+    "fetched_at": "2026-12-25T19:52:13+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 54542 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:13+01:00"
+    "fetched_at": "2026-12-25T19:52:17+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:15+01:00"
+    "fetched_at": "2026-12-25T19:52:18+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:20+01:00"
+    "fetched_at": "2026-12-25T19:52:23+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:23+01:00"
+    "fetched_at": "2026-12-25T19:52:26+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 42,
+    "n": 38,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:24+01:00"
+    "fetched_at": "2026-12-25T19:52:27+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:27+01:00"
+    "fetched_at": "2026-12-25T19:52:29+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:30+01:00"
+    "fetched_at": "2026-12-25T19:52:33+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-25T12:40:33+01:00"
+    "fetched_at": "2026-12-25T19:52:36+01:00"
    }
   }
  ],
@@ -317,36 +317,8 @@
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-25",
-   "time": "15:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-25",
-   "time": "18:10",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-25",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-25",
-   "time": "15:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -366,20 +338,6 @@
    "cinema": "eliseo",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-25",
-   "time": "15:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-25",
-   "time": "18:10",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-25",
    "time": "21:00",
    "tag": "Rosso"
   },
@@ -387,36 +345,8 @@
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-25",
-   "time": "15:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
-   "time": "18:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
    "time": "21:15",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-25",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -698,20 +628,6 @@
    "cinema": "marx",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-25",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-25",
-   "time": "18:10",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-25",
    "time": "21:00",
    "tag": "Chico"
   },
@@ -719,36 +635,8 @@
    "cinema": "marx",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-25",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
-   "time": "18:40",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
    "time": "21:15",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-25",
-   "time": "15:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -840,41 +728,9 @@
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-25",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-25",
-   "time": "18:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-25",
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
-   "time": "15:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
-   "time": "18:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -896,22 +752,6 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-25",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-25",
    "time": "19:30",
    "tag": "",
    "room": "1"
@@ -925,44 +765,12 @@
    "room": "1"
   },
   {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-25",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-25",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-25",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
    "cinema": "reposi",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-25",
    "time": "21:30",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-25",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -979,14 +787,6 @@
    "time": "22:00",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-12-25",
-   "time": "17:40",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -1008,25 +808,9 @@
    "cinema": "reposi",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-25",
-   "time": "18:15",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-25",
    "time": "21:15",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-25",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -1046,51 +830,11 @@
   },
   {
    "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-25",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-25",
-   "time": "18:35",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-25",
-   "time": "17:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
    "film": "IL CASO MARIE-CLAIRE",
    "date": "2026-12-25",
    "time": "21:35",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-25",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1107,14 +851,6 @@
    "time": "21:30",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-25",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "romano",
@@ -2339,14 +2075,6 @@
    "cinema": "reposi",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-26",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-26",
    "time": "18:30",
    "tag": "",
    "room": "3"
@@ -2366,6 +2094,14 @@
    "time": "15:30",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-26",
+   "time": "16:15",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -3349,9 +3085,9 @@
    "cinema": "reposi",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-27",
-   "time": "15:30",
+   "time": "15:31",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -3359,7 +3095,7 @@
    "date": "2026-12-27",
    "time": "18:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -3367,15 +3103,15 @@
    "date": "2026-12-27",
    "time": "21:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-27",
-   "time": "15:30",
+   "time": "15:31",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -3383,7 +3119,7 @@
    "date": "2026-12-27",
    "time": "17:40",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -3391,7 +3127,7 @@
    "date": "2026-12-27",
    "time": "19:50",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -3399,7 +3135,7 @@
    "date": "2026-12-27",
    "time": "22:00",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -4240,9 +3976,9 @@
    "cinema": "reposi",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-28",
-   "time": "15:30",
+   "time": "15:31",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -4250,7 +3986,7 @@
    "date": "2026-12-28",
    "time": "18:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -4258,7 +3994,7 @@
    "date": "2026-12-28",
    "time": "21:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -4266,7 +4002,7 @@
    "date": "2026-12-28",
    "time": "15:30",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -4274,7 +4010,7 @@
    "date": "2026-12-28",
    "time": "17:40",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -4282,7 +4018,7 @@
    "date": "2026-12-28",
    "time": "19:50",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -4290,7 +4026,7 @@
    "date": "2026-12-28",
    "time": "22:00",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -5141,7 +4877,7 @@
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -5149,7 +4885,7 @@
    "date": "2026-12-29",
    "time": "18:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -5157,7 +4893,7 @@
    "date": "2026-12-29",
    "time": "21:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -5165,7 +4901,7 @@
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -5173,7 +4909,7 @@
    "date": "2026-12-29",
    "time": "17:40",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -5181,7 +4917,7 @@
    "date": "2026-12-29",
    "time": "19:50",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -5189,7 +4925,7 @@
    "date": "2026-12-29",
    "time": "22:00",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -6032,7 +5768,7 @@
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -6040,7 +5776,7 @@
    "date": "2026-12-30",
    "time": "18:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -6048,7 +5784,7 @@
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -6056,7 +5792,7 @@
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -6064,7 +5800,7 @@
    "date": "2026-12-30",
    "time": "17:40",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -6072,7 +5808,7 @@
    "date": "2026-12-30",
    "time": "19:50",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -6080,7 +5816,7 @@
    "date": "2026-12-30",
    "time": "22:00",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "reposi",
