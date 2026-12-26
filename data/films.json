@@ -113,36 +113,6 @@
   },
   "checked": "2026-11-20"
  },
- "sospesi": {
-  "title": "SOSPESI",
-  "url": null,
-  "poster": null,
-  "director": null,
-  "tmdb": null,
-  "t": true,
-  "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 10779 (1996): titolo diverso (somiglianza 0.58: 'Sospesi nel tempo' / 'The Frighteners'); TMDB scartato id 248119 (1997): titolo diverso (somiglianza 0.70: 'Amori sospesi' / 'The Only Thrill'); TMDB scartato id 1318420 (2024): regista Fabio Guerra, Tonja Korosteliev != 'Luca Quaia e Francesco Sgrò'; TMDB scartato id 1061574 (2022): regista Martina Dall'Ara != 'Luca Quaia e Francesco Sgrò'",
-  "ref": {
-   "regia": "Luca Quaia e Francesco Sgrò",
-   "anno": null
-  },
-  "checked": "2026-11-27"
- },
- "born to die in berlin": {
-  "title": "BORN TO DIE IN BERLIN",
-  "url": null,
-  "poster": null,
-  "director": null,
-  "tmdb": null,
-  "t": true,
-  "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film",
-  "ref": {
-   "regia": "Maurizio Spagliardi",
-   "anno": null
-  },
-  "checked": "2026-11-27"
- },
  "ciau cine": {
   "title": "CIAU CINE",
   "url": null,
@@ -1977,7 +1947,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "eat the night": {
   "title": "EAT THE NIGHT",
@@ -1992,7 +1962,7 @@
    "regia": "Jonathan Vinel e Caroline Poggi",
    "anno": null
   },
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "maria": {
   "title": "MARIA",
@@ -2045,7 +2015,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "quel bravo ragazzo": {
   "title": "QUEL BRAVO RAGAZZO",
@@ -2172,7 +2142,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "la pampa": {
   "title": "LA PAMPA",
