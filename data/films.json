@@ -4398,5 +4398,115 @@
    "anno": 2026
   },
   "checked": "2026-12-24"
+ },
+ "la notte delle fragole": {
+  "title": "La notte delle fragole",
+  "url": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+  "poster": null,
+  "director": "Alessandro Genovesi e co-sceneggiato dallo stesso insieme",
+  "tmdb": {
+   "id": 1708090,
+   "title": "La notte delle fragole",
+   "url": "https://www.themoviedb.org/movie/1708090?language=it-IT",
+   "poster_path": "/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+   "runtime": 91,
+   "director": "Alessandro Genovesi",
+   "year": 2026,
+   "overview": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra conv",
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Salvatore Ficarra",
+    "Valentino Picone",
+    "Vittoria Puccini",
+    "Anna Foglietta",
+    "Giulia Fiume",
+    "Enzo Casertano"
+   ],
+   "original_title": "La notte delle fragole",
+   "release_date": "2026-11-26"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-26"
+ },
+ "scrooge e gli spiriti del natale": {
+  "title": "Scrooge e gli spiriti del Natale",
+  "url": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/e/e5/Scrooge_e_gli_spiriti_del_Natale.png/250px-Scrooge_e_gli_spiriti_del_Natale.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Ti West",
+  "tmdb": {
+   "id": 1567605,
+   "title": "Scrooge e gli spiriti del Natale",
+   "url": "https://www.themoviedb.org/movie/1567605?language=it-IT",
+   "poster_path": "/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
+   "runtime": 118,
+   "director": "Ti West",
+   "year": 2026,
+   "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+   "genres": [
+    "Fantasy",
+    "Commedia"
+   ],
+   "cast": [
+    "Johnny Depp",
+    "Rupert Grint",
+    "Daisy Ridley",
+    "Ian McKellen",
+    "Andrea Riseborough",
+    "Sam Claflin"
+   ],
+   "original_title": "Ebenezer",
+   "release_date": "2026-11-11"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-26"
+ },
+ "vietato ai minorati": {
+  "title": "VIETATO AI MINORATI",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1882441,
+   "title": "Vietato ai minorati",
+   "url": "https://www.themoviedb.org/movie/1882441?language=it-IT",
+   "poster_path": "/6AUPTAtrUXATdcfSaHc0NRsQJoO.jpg",
+   "runtime": 84,
+   "director": "Gennaro Nunziante",
+   "year": 2027,
+   "overview": "Il film segna il ritorno al cinema di Duro con uno stile provocatorio e fuori dagli schemi, affrontando con ironia dissacrante i temi legati alla paternità e al mondo della sindrome di Down.",
+   "genres": [
+    "Commedia"
+   ],
+   "cast": [
+    "Angelo Duro",
+    "Luca Sala",
+    "Michele Maccagno",
+    "Giovanna Scotti"
+   ],
+   "original_title": "Vietato ai minorati",
+   "release_date": "2027-01-06"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Gennaro Nunziante",
+   "anno": null
+  },
+  "checked": "2026-12-26"
  }
 }
