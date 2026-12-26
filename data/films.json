@@ -676,45 +676,6 @@
   },
   "checked": "2026-12-22"
  },
- "il viaggio di arlo": {
-  "title": "Il viaggio di Arlo",
-  "url": "https://it.wikipedia.org/wiki/Il_viaggio_di_Arlo",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/97/The_Good_Dinosaur_teaser_trailer_Arlo_Spot.jpg/250px-The_Good_Dinosaur_teaser_trailer_Arlo_Spot.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Peter Sohn",
-  "tmdb": {
-   "id": 105864,
-   "title": "Il viaggio di Arlo",
-   "url": "https://www.themoviedb.org/movie/105864?language=it-IT",
-   "poster_path": "/6USc719ISL81QzQevWwkZbPB66Y.jpg",
-   "runtime": 101,
-   "director": "Peter Sohn",
-   "year": 2015,
-   "overview": "Arlo è il figlio più piccolo in una famiglia di dinosauri evoluti. La sorella e il fratello maggiori di Arlo aiutano i genitori a coltivare i campi della fattoria e si sono guadagnati il diritto di apporre la loro impronta sul silo che custodisce le provviste per l'inverno, accanto a quelle di mamma e papà. Tuttavia, Arlo non riesce a fare altrettanto perché è dominato dalla paura di tutto ciò che lo circonda. Il padre di Arlo decide allora di affidargli un incarico di responsabilità che potrebbe meritargli l'onore dell'impronta: cacciare il misterioso ladruncolo che ruba le provviste dal silo. Quel ladruncolo si rivelerà un cucciolo d'uomo, e Arlo non troverà il coraggio di ucciderlo, ponen",
-   "genres": [
-    "Avventura",
-    "Animazione",
-    "Famiglia"
-   ],
-   "cast": [
-    "Raymond Ochoa",
-    "Frances McDormand",
-    "Jeffrey Wright",
-    "Steve Zahn",
-    "Sam Elliott",
-    "Anna Paquin"
-   ],
-   "original_title": "The Good Dinosaur",
-   "release_date": "2015-11-14"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-24"
- },
  "doraemon": {
   "title": "Doraemon",
   "url": null,
