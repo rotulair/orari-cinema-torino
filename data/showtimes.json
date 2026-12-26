@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:00:56+01:00",
+ "generated_at": "2026-12-26T21:13:37+01:00",
  "today": "2026-12-26",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:10+01:00"
+    "fetched_at": "2026-12-26T21:12:50+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36210 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 25307 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:13+01:00"
+    "fetched_at": "2026-12-26T21:12:52+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 86,
+    "n": 77,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:15+01:00"
+    "fetched_at": "2026-12-26T21:12:55+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:17+01:00"
+    "fetched_at": "2026-12-26T21:12:57+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:20+01:00"
+    "fetched_at": "2026-12-26T21:12:59+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 51,
+    "n": 44,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:22+01:00"
+    "fetched_at": "2026-12-26T21:13:02+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 50,
+    "n": 43,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:24+01:00"
+    "fetched_at": "2026-12-26T21:13:03+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 56,
+    "n": 48,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:25+01:00"
+    "fetched_at": "2026-12-26T21:13:05+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 72,
+    "n": 63,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:27+01:00"
+    "fetched_at": "2026-12-26T21:13:06+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:30+01:00"
+    "fetched_at": "2026-12-26T21:13:10+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 23216 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 51939 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:34+01:00"
+    "fetched_at": "2026-12-26T21:13:14+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:36+01:00"
+    "fetched_at": "2026-12-26T21:13:15+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:41+01:00"
+    "fetched_at": "2026-12-26T21:13:21+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:45+01:00"
+    "fetched_at": "2026-12-26T21:13:24+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 35,
+    "n": 30,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:47+01:00"
+    "fetched_at": "2026-12-26T21:13:26+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:50+01:00"
+    "fetched_at": "2026-12-26T21:13:29+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": false,
-    "n": 53,
-    "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 12107 caratteri)",
-    "stale": true,
-    "fetched_at": "2026-12-26T16:00:52+01:00"
+    "ok": true,
+    "n": 54,
+    "source": "Sito ufficiale",
+    "error": null,
+    "stale": false,
+    "fetched_at": "2026-12-26T21:13:32+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-26T16:00:56+01:00"
+    "fetched_at": "2026-12-26T21:13:37+01:00"
    }
   }
  ],
@@ -364,43 +364,8 @@
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-26",
-   "time": "15:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-26",
-   "time": "18:10",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-26",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
-   "time": "15:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
-   "time": "17:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -413,20 +378,6 @@
    "cinema": "eliseo",
    "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-26",
-   "time": "15:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-26",
-   "time": "18:10",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-26",
    "time": "21:00",
    "tag": "Rosso"
   },
@@ -434,43 +385,8 @@
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-26",
-   "time": "15:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
-   "time": "18:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
    "time": "21:15",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "17:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -752,20 +668,6 @@
    "cinema": "marx",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-26",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-26",
-   "time": "18:10",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-26",
    "time": "21:00",
    "tag": "Chico"
   },
@@ -773,43 +675,8 @@
    "cinema": "marx",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-26",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
-   "time": "18:40",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
    "time": "21:15",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "15:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "17:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -894,41 +761,9 @@
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-26",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-26",
-   "time": "18:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-26",
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
-   "time": "15:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
-   "time": "18:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -950,57 +785,9 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-26",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-26",
    "time": "21:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-26",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-26",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-26",
-   "time": "18:30",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -1014,49 +801,9 @@
    "cinema": "reposi",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-26",
-   "time": "16:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-26",
-   "time": "17:40",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-26",
-   "time": "19:50",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-26",
    "time": "22:00",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "HEXE: IL REGNO DELLE STREGHE",
-   "date": "2026-12-26",
-   "time": "17:40",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-26",
-   "time": "19:45",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -1065,14 +812,6 @@
    "time": "22:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-26",
-   "time": "18:15",
-   "tag": "",
-   "room": "5"
   },
   {
    "cinema": "reposi",
@@ -1086,49 +825,9 @@
    "cinema": "reposi",
    "film": "SALUTE!",
    "date": "2026-12-26",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
-   "time": "19:50",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
    "time": "22:00",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-26",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-26",
-   "time": "18:35",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-26",
-   "time": "17:20",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "romano",
@@ -1142,49 +841,9 @@
    "cinema": "romano",
    "film": "SALUTE!",
    "date": "2026-12-26",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-26",
    "time": "21:30",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-26",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "romano",
@@ -2101,6 +1760,15 @@
   },
   {
    "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-27",
+   "time": "21:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-27",
    "time": "15:10",
@@ -2113,15 +1781,6 @@
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-27",
    "time": "18:15",
-   "tag": "",
-   "room": "5",
-   "regia": "Ferzan Ozpetek"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-27",
-   "time": "21:00",
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
@@ -3031,6 +2690,15 @@
    "cinema": "ideal",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-28",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-28",
    "time": "15:40",
    "tag": "",
    "room": "4",
@@ -3056,27 +2724,18 @@
   },
   {
    "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
+   "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-28",
-   "time": "15:10",
+   "time": "21:10",
    "tag": "",
    "room": "5",
-   "regia": "Ferzan Ozpetek"
+   "regia": "Jake Kasdan"
   },
   {
    "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
    "time": "18:15",
-   "tag": "",
-   "room": "5",
-   "regia": "Ferzan Ozpetek"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "21:00",
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
@@ -3914,6 +3573,15 @@
    "cinema": "ideal",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-29",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-29",
    "time": "15:40",
    "tag": "",
    "room": "4",
@@ -3939,27 +3607,18 @@
   },
   {
    "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
+   "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-29",
-   "time": "15:10",
+   "time": "21:10",
    "tag": "",
    "room": "5",
-   "regia": "Ferzan Ozpetek"
+   "regia": "Jake Kasdan"
   },
   {
    "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
    "time": "18:15",
-   "tag": "",
-   "room": "5",
-   "regia": "Ferzan Ozpetek"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "21:00",
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
@@ -4805,6 +4464,15 @@
    "cinema": "ideal",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-30",
+   "time": "15:10",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
    "time": "15:40",
    "tag": "",
    "room": "4",
@@ -4830,27 +4498,18 @@
   },
   {
    "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
+   "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-30",
-   "time": "15:10",
+   "time": "21:10",
    "tag": "",
    "room": "5",
-   "regia": "Ferzan Ozpetek"
+   "regia": "Jake Kasdan"
   },
   {
    "cinema": "ideal",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
    "time": "18:15",
-   "tag": "",
-   "room": "5",
-   "regia": "Ferzan Ozpetek"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-30",
-   "time": "21:00",
    "tag": "",
    "room": "5",
    "regia": "Ferzan Ozpetek"
