@@ -364,46 +364,6 @@
   },
   "checked": "2026-12-08"
  },
- "toy story": {
-  "title": "Toy Story",
-  "url": "https://it.wikipedia.org/wiki/Toy_Story_5",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/8/8a/Toy_Story_5.jpg/250px-Toy_Story_5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Andrew Stanton",
-  "tmdb": {
-   "id": 1084244,
-   "title": "Toy Story 5",
-   "url": "https://www.themoviedb.org/movie/1084244?language=it-IT",
-   "poster_path": "/i7eQGriXCmNpScSVzepNHn9nMPM.jpg",
-   "runtime": 102,
-   "director": "Andrew Stanton",
-   "year": 2026,
-   "overview": "Quando Bonnie riceve in regalo un tablet Lilypad e ne diventa ossessionata, per Buzz, Woody, Jessie e il resto della banda, il lavoro si complica enormemente: dovranno affrontare una nuova, temibile minaccia al mondo del gioco.",
-   "genres": [
-    "Animazione",
-    "Famiglia",
-    "Commedia",
-    "Avventura"
-   ],
-   "cast": [
-    "Joan Cusack",
-    "Tom Hanks",
-    "Tim Allen",
-    "Conan O'Brien",
-    "Scarlett Spears",
-    "Greta Lee"
-   ],
-   "original_title": "Toy Story 5",
-   "release_date": "2026-06-17"
-  },
-  "t": true,
-  "v": 7,
-  "why": "TMDB scartato id 301528 (2019): anno 2019 != 2026; TMDB scartato id 1713524 (2026): titolo diverso (somiglianza 0.37: 'Toy Story: 30 Years and Beyond - A Special Edition of 20/20' / 'Toy Story: 30 Years and Beyond - A Special Edition of 20/20'); TMDB scartato id 1698874 (2026): titolo diverso (somiglianza 0.82: 'New Toy Story' / 'New Toy Story'); TMDB scartato id 1714130 (2026): titolo diverso (somiglianza 0.62: 'Toy Story 5: Zhuazhou' / '抓周')",
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-24"
- },
  "a spasso con i dinosauri": {
   "title": "A spasso con i dinosauri",
   "url": "https://it.wikipedia.org/wiki/A_spasso_con_i_dinosauri",
@@ -837,44 +797,6 @@
    "anno": null
   },
   "checked": "2026-11-27"
- },
- "je so pazzo": {
-  "title": "JE SO’ PAZZO",
-  "url": "https://it.wikipedia.org/wiki/Je_so%27_pazzo_(film_2026)",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f2/Jesopazzfilm.webp/250px-Jesopazzfilm.webp?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Nicola Prosatore",
-  "tmdb": {
-   "id": 1438966,
-   "title": "Je so’ pazzo",
-   "url": "https://www.themoviedb.org/movie/1438966?language=it-IT",
-   "poster_path": "/eDfWOV5oad5wbI8AdzsMhnq7Zbd.jpg",
-   "runtime": 120,
-   "director": "Nicola Prosatore",
-   "year": 2026,
-   "overview": "Je so’ pazzo è un ritratto intenso di Pino Daniele, un’anima ribelle nata nei vicoli di Napoli, che ha rivoluzionato la musica italiana fondendo blues, jazz e tradizione partenopea. Il film racconta la sua ascesa, dagli anni difficili dell’infanzia segnata dall’abbandono, fino al leggendario concerto del 1981 davanti a 200.000 persone. Tra conflitti familiari, fragilità personali e amori profondi, Pino trova nella musica un linguaggio per esprimere ciò che non riesce a dire. Ma il successo porta con sé nuove sfide: il rapporto irrisolto con il padre, il peso delle aspettative, e il rischio di ripetere gli stessi errori. Non è solo la storia di un musicista straordinario, ma quella di un uomo",
-   "genres": [
-    "Dramma",
-    "Musica"
-   ],
-   "cast": [
-    "Massimiliano Caiazzo",
-    "Mariasole Pollio",
-    "Giovanni Ludeno",
-    "Giuseppe Brunetti",
-    "Leonardo Bianconi",
-    "Giampiero De Concilio"
-   ],
-   "original_title": "Je so’ pazzo",
-   "release_date": "2026-10-15"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-28"
  },
  "ken il guerriero il film": {
   "title": "Ken il guerriero - Il film",
