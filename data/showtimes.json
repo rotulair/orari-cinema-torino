@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:00:59+01:00",
+ "generated_at": "2026-12-28T20:16:04+01:00",
  "today": "2026-12-28",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 53,
+    "n": 66,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:13+01:00"
+    "fetched_at": "2026-12-28T20:15:08+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 35031 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:16+01:00"
+    "fetched_at": "2026-12-28T20:15:13+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 54,
+    "n": 43,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:18+01:00"
+    "fetched_at": "2026-12-28T20:15:15+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 35,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:21+01:00"
+    "fetched_at": "2026-12-28T20:15:18+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 42,
+    "n": 30,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:23+01:00"
+    "fetched_at": "2026-12-28T20:15:21+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 31,
+    "n": 74,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:25+01:00"
+    "fetched_at": "2026-12-28T20:15:24+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 30,
+    "n": 70,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:27+01:00"
+    "fetched_at": "2026-12-28T20:15:25+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 34,
+    "n": 59,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:29+01:00"
+    "fetched_at": "2026-12-28T20:15:27+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 42,
+    "n": 125,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:30+01:00"
+    "fetched_at": "2026-12-28T20:15:28+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:33+01:00"
+    "fetched_at": "2026-12-28T20:15:32+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 45561 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:37+01:00"
+    "fetched_at": "2026-12-28T20:15:38+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:38+01:00"
+    "fetched_at": "2026-12-28T20:15:40+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:44+01:00"
+    "fetched_at": "2026-12-28T20:15:46+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:48+01:00"
+    "fetched_at": "2026-12-28T20:15:49+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 21,
+    "n": 57,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:49+01:00"
+    "fetched_at": "2026-12-28T20:15:51+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:52+01:00"
+    "fetched_at": "2026-12-28T20:15:56+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": false,
+    "ok": true,
     "n": 47,
-    "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 12066 caratteri)",
-    "stale": true,
-    "fetched_at": "2026-12-28T08:00:54+01:00"
+    "source": "Sito ufficiale",
+    "error": null,
+    "stale": false,
+    "fetched_at": "2026-12-28T20:16:00+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-28T08:00:58+01:00"
+    "fetched_at": "2026-12-28T20:16:03+01:00"
    }
   }
  ],
@@ -287,14 +287,6 @@
    "date": "2026-12-28",
    "time": "21:00",
    "tag": ""
-  },
-  {
-   "cinema": "baretti",
-   "film": "IL FUOCO CHE TI PORTI DENTRO",
-   "date": "2026-12-28",
-   "time": "10:30",
-   "tag": "",
-   "regia": "Edoardo De Angelis"
   },
   {
    "cinema": "centrale",
@@ -348,36 +340,8 @@
    "cinema": "duegiardini",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-28",
-   "time": "15:15",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
-   "time": "18:10",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
    "time": "21:00",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
-   "time": "17:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -397,20 +361,6 @@
    "cinema": "eliseo",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
-   "time": "15:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "18:10",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
    "time": "21:00",
    "tag": "Rosso"
   },
@@ -418,36 +368,8 @@
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "15:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "18:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
    "time": "21:15",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-28",
-   "time": "17:30",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -715,20 +637,6 @@
    "cinema": "marx",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-28",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
-   "time": "18:10",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
    "time": "21:00",
    "tag": "Chico"
   },
@@ -736,36 +644,8 @@
    "cinema": "marx",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "18:40",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
    "time": "21:15",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-28",
-   "time": "17:30",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -833,41 +713,9 @@
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-28",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-28",
-   "time": "18:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-28",
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "15:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "18:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -889,22 +737,6 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-28",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-28",
    "time": "19:30",
    "tag": "",
    "room": "1"
@@ -918,38 +750,6 @@
    "room": "1"
   },
   {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-28",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-28",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "15:31",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "18:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
    "cinema": "reposi",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
@@ -959,23 +759,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
-   "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Bentornati al Sud",
-   "date": "2026-12-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "19:50",
    "tag": "",
@@ -983,7 +767,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "22:00",
    "tag": "",
@@ -991,51 +775,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-28",
-   "time": "15:25",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-28",
-   "time": "19:45",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-28",
    "time": "22:00",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "18:15",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "reposi",
@@ -1049,22 +793,6 @@
    "cinema": "reposi",
    "film": "SALUTE!",
    "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
    "time": "19:50",
    "tag": "",
    "room": "2"
@@ -1079,30 +807,6 @@
   },
   {
    "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-28",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-28",
-   "time": "18:35",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-28",
-   "time": "17:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
    "film": "IL CASO MARIE-CLAIRE",
    "date": "2026-12-28",
    "time": "21:35",
@@ -1113,22 +817,6 @@
    "cinema": "romano",
    "film": "SALUTE!",
    "date": "2026-12-28",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
    "time": "19:30",
    "tag": "",
    "room": "2"
@@ -1140,14 +828,6 @@
    "time": "21:30",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-28",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "romano",
@@ -1169,14 +849,14 @@
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
-   "time": "10:20",
+   "time": "11:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
-   "time": "10:50",
+   "time": "12:00",
    "tag": ""
   },
   {
@@ -1211,6 +891,13 @@
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
+   "time": "18:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Avengers: Doomsday",
+   "date": "2026-12-28",
    "time": "21:00",
    "tag": ""
   },
@@ -1223,70 +910,63 @@
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "13:35",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "15:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "16:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "18:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
-   "date": "2026-12-28",
-   "time": "18:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "19:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "19:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "20:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "21:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "23:20",
    "tag": ""
@@ -1302,7 +982,7 @@
    "cinema": "thespace",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-28",
-   "time": "17:25",
+   "time": "17:35",
    "tag": ""
   },
   {
@@ -1316,21 +996,21 @@
    "cinema": "thespace",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-28",
-   "time": "10:40",
+   "time": "11:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "Il Re dei Re. La più grande storia mai raccontata",
    "date": "2026-12-28",
-   "time": "11:20",
+   "time": "11:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-28",
-   "time": "10:50",
+   "time": "11:00",
    "tag": ""
   },
   {
@@ -1372,28 +1052,21 @@
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "12:20",
+   "time": "11:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "14:15",
+   "time": "14:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "20:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Oceania",
-   "date": "2026-12-28",
-   "time": "10:30",
+   "time": "20:55",
    "tag": ""
   },
   {
@@ -1421,43 +1094,15 @@
    "cinema": "uci",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
-   "time": "09:40",
+   "time": "14:15",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
-   "time": "10:20",
+   "time": "15:10",
    "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "11:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "13:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "14:10",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "15:00",
-   "tag": ""
   },
   {
    "cinema": "uci",
@@ -1470,14 +1115,7 @@
    "cinema": "uci",
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
-   "time": "18:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-28",
-   "time": "19:30",
+   "time": "18:00",
    "tag": ""
   },
   {
@@ -1485,7 +1123,7 @@
    "film": "Avengers: Doomsday",
    "date": "2026-12-28",
    "time": "20:10",
-   "tag": "VO"
+   "tag": ""
   },
   {
    "cinema": "uci",
@@ -1503,49 +1141,49 @@
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
-   "time": "23:00",
+   "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Bentornati al Sud",
-   "date": "2026-12-28",
-   "time": "10:30",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Bentornati al Sud",
-   "date": "2026-12-28",
-   "time": "14:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "16:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-28",
+   "time": "17:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "20:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "22:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-28",
    "time": "23:30",
    "tag": ""
@@ -1554,64 +1192,43 @@
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-28",
-   "time": "10:10",
+   "time": "14:10",
    "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
-   "time": "14:40",
-   "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-28",
    "time": "15:20",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-28",
-   "time": "18:20",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-28",
-   "time": "21:50",
+   "time": "18:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-28",
+   "time": "22:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-28",
-   "time": "11:15",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-28",
-   "time": "13:10",
+   "time": "16:40",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-28",
-   "time": "10:50",
-   "tag": ""
+   "time": "13:30",
+   "tag": "VO"
   },
   {
    "cinema": "uci",
@@ -1619,13 +1236,6 @@
    "date": "2026-12-28",
    "time": "14:00",
    "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-28",
-   "time": "16:00",
-   "tag": "VO"
   },
   {
    "cinema": "uci",
@@ -1652,14 +1262,7 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "10:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-28",
-   "time": "14:30",
+   "time": "14:20",
    "tag": ""
   },
   {
@@ -1673,28 +1276,14 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-28",
-   "time": "20:50",
+   "time": "21:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SALUTE!",
    "date": "2026-12-28",
-   "time": "10:15",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
-   "time": "14:05",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SALUTE!",
-   "date": "2026-12-28",
-   "time": "16:50",
+   "time": "14:50",
    "tag": ""
   },
   {
@@ -1745,7 +1334,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "THE DEBUT. La grande occasione",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
    "date": "2026-12-29",
    "time": "18:30",
    "tag": "VO",
@@ -1775,23 +1364,30 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "15:15",
+   "time": "15:20",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "18:10",
+   "time": "17:20",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "21:00",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-29",
+   "time": "21:20",
    "tag": "Ombrerosse"
   },
   {
@@ -1824,37 +1420,16 @@
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-29",
-   "time": "15:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-29",
-   "time": "18:10",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-29",
-   "time": "21:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
-   "time": "15:45",
+   "time": "16:00",
    "tag": "Grande"
   },
   {
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
-   "time": "18:30",
+   "time": "18:45",
    "tag": "Grande"
   },
   {
@@ -1862,6 +1437,34 @@
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
    "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "21:30",
    "tag": "Grande"
   },
   {
@@ -1869,28 +1472,28 @@
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-29",
    "time": "15:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-29",
    "time": "17:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-29",
    "time": "19:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-29",
    "time": "21:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "greenwich",
@@ -2152,7 +1755,8 @@
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-29",
    "time": "18:10",
-   "tag": "Chico"
+   "tag": "VO",
+   "hall": "Chico"
   },
   {
    "cinema": "marx",
@@ -2404,7 +2008,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "",
@@ -2412,7 +2016,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
    "time": "17:40",
    "tag": "",
@@ -2420,7 +2024,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
    "time": "19:50",
    "tag": "",
@@ -2428,7 +2032,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
    "time": "22:00",
    "tag": "",
@@ -2540,19 +2144,11 @@
   },
   {
    "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
+   "film": "FJORD",
    "date": "2026-12-29",
-   "time": "17:20",
+   "time": "21:15",
    "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-29",
-   "time": "21:35",
-   "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "romano",
@@ -2608,7 +2204,7 @@
    "date": "2026-12-29",
    "time": "21:30",
    "tag": "",
-   "room": "1"
+   "room": "3"
   },
   {
    "cinema": "agnelli",
@@ -2674,23 +2270,30 @@
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "15:15",
+   "time": "15:20",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "18:10",
+   "time": "17:20",
    "tag": "Ombrerosse"
   },
   {
    "cinema": "duegiardini",
-   "film": "DUNE – PARTE TRE",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "21:00",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-30",
+   "time": "21:20",
    "tag": "Ombrerosse"
   },
   {
@@ -2723,37 +2326,16 @@
   },
   {
    "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-30",
-   "time": "15:15",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-30",
-   "time": "18:10",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-30",
-   "time": "21:00",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "15:45",
+   "time": "16:00",
    "tag": "Grande"
   },
   {
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "18:30",
+   "time": "18:45",
    "tag": "Grande"
   },
   {
@@ -2761,6 +2343,34 @@
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
    "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-30",
+   "time": "21:30",
    "tag": "Grande"
   },
   {
@@ -2768,28 +2378,28 @@
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-30",
    "time": "15:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-30",
    "time": "17:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-30",
    "time": "19:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-30",
    "time": "21:30",
-   "tag": "Blu"
+   "tag": "Rosso"
   },
   {
    "cinema": "greenwich",
@@ -3043,7 +2653,8 @@
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-30",
    "time": "18:10",
-   "tag": "Chico"
+   "tag": "VO",
+   "hall": "Chico"
   },
   {
    "cinema": "marx",
@@ -3295,7 +2906,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "",
@@ -3303,7 +2914,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
    "time": "17:40",
    "tag": "",
@@ -3311,7 +2922,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
    "time": "19:50",
    "tag": "",
@@ -3319,7 +2930,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Bentornati al Sud",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
    "time": "22:00",
    "tag": "",
@@ -3431,19 +3042,11 @@
   },
   {
    "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
+   "film": "FJORD",
    "date": "2026-12-30",
-   "time": "17:20",
+   "time": "21:15",
    "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "IL CASO MARIE-CLAIRE",
-   "date": "2026-12-30",
-   "time": "21:35",
-   "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "romano",
@@ -3499,7 +3102,264 @@
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "",
-   "room": "1"
+   "room": "3"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "15:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "17:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "18:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2026-12-31",
+   "time": "15:00",
+   "tag": "ANTEPRIMA",
+   "room": "2",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2026-12-31",
+   "time": "17:25",
+   "tag": "ANTEPRIMA",
+   "room": "5",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Avengers: Doomsday",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "Avengers: Doomsday",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-31",
+   "time": "15:40",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-31",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "17:10",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2026-12-31",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "15:10",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "19:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-31",
+   "time": "15:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "18:40",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "tag": "Harpo"
   },
   {
    "cinema": "massimo",
@@ -3522,7 +3382,7 @@
    "film": "Cambiare acqua ai fiori",
    "date": "2026-12-31",
    "time": "21:15",
-   "tag": "",
+   "tag": "VO",
    "room": "1"
   },
   {
@@ -3535,11 +3395,327 @@
   },
   {
    "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-31",
+   "time": "18:20",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
    "film": "LA BOLA NEGRA",
    "date": "2026-12-31",
    "time": "21:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "15:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "18:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "WILD HORSE NINE",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2026-12-31",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2026-12-31",
+   "time": "18:35",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "15:30",
    "tag": "",
    "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "15:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "17:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "21:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "18:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-01",
+   "time": "15:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-01",
+   "time": "18:10",
+   "tag": "VO",
+   "hall": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-01",
+   "time": "21:00",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "18:40",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "Harpo"
   },
   {
    "cinema": "massimo",
@@ -3566,6 +3742,166 @@
    "room": "3"
   },
   {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-01",
+   "time": "18:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-01",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "15:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "18:40",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-01",
+   "time": "16:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-01",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-01",
+   "time": "21:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-01",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-01",
+   "time": "18:35",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
    "cinema": "baretti",
    "film": "IL FUOCO CHE TI PORTI DENTRO",
    "date": "2027-01-02",
@@ -3588,6 +3924,210 @@
    "time": "15:30",
    "tag": "",
    "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "15:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "17:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "21:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "17:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "18:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "17:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-02",
+   "time": "15:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-02",
+   "time": "18:10",
+   "tag": "VO",
+   "hall": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-02",
+   "time": "21:00",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "18:40",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "17:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "Harpo"
   },
   {
    "cinema": "massimo",
@@ -3614,6 +4154,166 @@
    "room": "3"
   },
   {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-02",
+   "time": "18:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-02",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "15:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "18:40",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-02",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-02",
+   "time": "21:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-02",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-02",
+   "time": "18:35",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
    "cinema": "baretti",
    "film": "DIO RIDE",
    "date": "2027-01-03",
@@ -3636,6 +4336,210 @@
    "time": "18:00",
    "tag": "",
    "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "15:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "17:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "21:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "18:45",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-03",
+   "time": "15:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-03",
+   "time": "18:10",
+   "tag": "VO",
+   "hall": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-03",
+   "time": "21:00",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "18:40",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "Harpo"
   },
   {
    "cinema": "massimo",
@@ -3670,12 +4574,261 @@
    "room": "3"
   },
   {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-03",
+   "time": "10:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-03",
+   "time": "18:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-03",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "IL BOSS",
+   "date": "2027-01-03",
+   "time": "10:15",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "09:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "15:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "18:40",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "PRANZO ALLE OTTO (DINNER AT EIGHT)",
+   "date": "2027-01-03",
+   "time": "10:00",
+   "tag": "",
+   "room": "1",
+   "rer": true
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-03",
+   "time": "16:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-03",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-03",
+   "time": "21:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-03",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-03",
+   "time": "18:35",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
    "cinema": "baretti",
    "film": "DIO RIDE",
    "date": "2027-01-04",
    "time": "10:30",
    "tag": "",
    "regia": "Giovanni Veronesi"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "15:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "17:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "19:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "21:20",
+   "tag": "Ombrerosse"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "17:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "19:30",
+   "tag": "Nirvana"
+  },
+  {
+   "cinema": "duegiardini",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "Nirvana"
   },
   {
    "cinema": "eliseo",
@@ -3685,12 +4838,277 @@
    "tag": "Grande"
   },
   {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "Grande"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "21:15",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "17:25",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "19:20",
+   "tag": "Blu"
+  },
+  {
+   "cinema": "eliseo",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "Rosso"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-04",
+   "time": "15:15",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-04",
+   "time": "18:10",
+   "tag": "VO",
+   "hall": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "DUNE – PARTE TRE",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "tag": "Chico"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "18:40",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "21:15",
+   "tag": "Groucho"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "17:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "19:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "marx",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "Harpo"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-04",
+   "time": "18:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-04",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "15:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "18:40",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-04",
+   "time": "16:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-04",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
    "cinema": "romano",
    "film": "Cambiare acqua ai fiori",
    "date": "2027-01-04",
    "time": "21:15",
    "tag": "",
    "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-04",
+   "time": "15:45",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "FJORD",
+   "date": "2027-01-04",
+   "time": "18:35",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "19:20",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "baretti",
@@ -3723,6 +5141,110 @@
    "time": "20:30",
    "tag": "",
    "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-05",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-05",
+   "time": "18:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-05",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "15:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "18:40",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-05",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-05",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-05",
+   "time": "16:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-05",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-05",
+   "time": "21:00",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "baretti",
@@ -3792,6 +5314,118 @@
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-06",
+   "time": "16:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-06",
+   "time": "18:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-06",
+   "time": "20:45",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-06",
+   "time": "15:45",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-06",
+   "time": "18:40",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-06",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-06",
+   "time": "17:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-06",
+   "time": "19:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "SUCCEDERA' QUESTA NOTTE",
+   "date": "2027-01-06",
+   "time": "21:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-06",
+   "time": "16:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-06",
+   "time": "18:40",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "nazionale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-06",
+   "time": "21:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "romano",
+   "film": "SCHERZETTO",
+   "date": "2027-01-06",
+   "time": "11:00",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "baretti",

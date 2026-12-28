@@ -4400,5 +4400,197 @@
    "anno": null
   },
   "checked": "2026-12-26"
+ },
+ "angry birds 3 terremoto in famiglia": {
+  "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+  "url": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+  "poster": null,
+  "director": "John Rice",
+  "tmdb": {
+   "id": 1300926,
+   "title": "Angry Birds 3 - Terremoto in famiglia",
+   "url": "https://www.themoviedb.org/movie/1300926?language=it-IT",
+   "poster_path": "/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+   "runtime": 96,
+   "director": "John Rice",
+   "year": 2026,
+   "overview": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+   "genres": [
+    "Avventura",
+    "Animazione",
+    "Commedia",
+    "Famiglia"
+   ],
+   "cast": [
+    "Jason Sudeikis",
+    "Josh Gad",
+    "Rachel Bloom",
+    "Emma Myers",
+    "Walker Scobell",
+    "Danny McBride"
+   ],
+   "original_title": "The Angry Birds Movie 3",
+   "release_date": "2026-12-23"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "John Rice",
+   "anno": null
+  },
+  "checked": "2026-12-28"
+ },
+ "rocky sono io": {
+  "title": "ROCKY SONO IO",
+  "url": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a7/RockySonoIo.png/250px-RockySonoIo.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Peter Farrelly",
+  "tmdb": {
+   "id": 1286656,
+   "title": "Rocky sono io",
+   "url": "https://www.themoviedb.org/movie/1286656?language=it-IT",
+   "poster_path": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
+   "runtime": 128,
+   "director": "Peter Farrelly",
+   "year": 2026,
+   "overview": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+   "genres": [
+    "Dramma",
+    "Storia"
+   ],
+   "cast": [
+    "Anthony Ippolito",
+    "AnnaSophia Robb",
+    "P.J. Byrne",
+    "Toby Kebbell",
+    "Jay Duplass",
+    "Tracy Letts"
+   ],
+   "original_title": "I Play Rocky",
+   "release_date": "2026-11-06"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": "Peter Farrelly",
+   "anno": null
+  },
+  "checked": "2026-12-28"
+ },
+ "il boss": {
+  "title": "IL BOSS",
+  "url": "https://it.wikipedia.org/wiki/Il_boss",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3a/Il_boss_di_leo.png/250px-Il_boss_di_leo.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Fernando Di Leo",
+  "tmdb": {
+   "id": 58402,
+   "title": "Il boss",
+   "url": "https://www.themoviedb.org/movie/58402?language=it-IT",
+   "poster_path": "/cnAInBp2VaYypznqwJKsUGFfTyH.jpg",
+   "runtime": 103,
+   "director": "Fernando Di Leo",
+   "year": 1973,
+   "overview": "Palermo. Nick Lanzetta, uno spietato sicario agli ordini di Don Giuseppe Daniello, si introduce in un piccolo cinema durante la proiezione di un film porno e stermina il boss Antonino Attardi e il suo clan, “colpevole” di aver accolto tra le sue file Cocchi, un affiliato della 'ndrangheta che vende informazioni alla commissione antimafia e mira a diventare membro di Cosa nostra...",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Dramma"
+   ],
+   "cast": [
+    "Henry Silva",
+    "Richard Conte",
+    "Gianni Garko",
+    "Antonia Santilli",
+    "Corrado Gaipa",
+    "Marino Masé"
+   ],
+   "original_title": "Il boss",
+   "release_date": "1973-02-01"
+  },
+  "t": true,
+  "v": 7,
+  "why": "TMDB scartato id 12481 (1971): titolo diverso (somiglianza 0.71: 'Il furore della Cina colpisce ancora' / '唐山大兄'); TMDB scartato id 94741 (1973): titolo diverso (somiglianza 0.55: 'Il boss è morto' / 'The Don Is Dead'); TMDB scartato id 28409 (1973): titolo diverso (somiglianza 0.40: 'Il mostro dell'obitorio' / 'El jorobado de la Morgue')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-28"
+ },
+ "pranzo alle otto": {
+  "title": "PRANZO ALLE OTTO (DINNER AT EIGHT)",
+  "url": "https://it.wikipedia.org/wiki/Pranzo_alle_otto",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Jean-Harlow-1935.jpg/250px-Jean-Harlow-1935.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "George Cukor",
+  "tmdb": {
+   "id": 39130,
+   "title": "Pranzo alle otto",
+   "url": "https://www.themoviedb.org/movie/39130?language=it-IT",
+   "poster_path": "/3ZycwzkR117puI8Z4aYNObro9IQ.jpg",
+   "runtime": 111,
+   "director": "George Cukor",
+   "year": 1933,
+   "overview": "Un pranzo mondano fa da sfondo a una serie di comportamenti e di rapporti che si intrecciano durante la serata. La moglie di un armatore in crisi invita due nobili inglesi che disdegnano la serata e questo fatto crea malumore nella padrone di casa: al loro posto, interverranno come rimpiazzo, due parenti poveri. Gli altri invitati sono un'anziana attrice molto ricca e vecchia fiamma del marito, un attore sulla via del tramonto anche perché alcolizzato, un capitano d'industria con la moglie, il medico di famiglia e consorte.",
+   "genres": [
+    "Commedia",
+    "Dramma"
+   ],
+   "cast": [
+    "Marie Dressler",
+    "John Barrymore",
+    "Wallace Beery",
+    "Jean Harlow",
+    "Lionel Barrymore",
+    "Lee Tracy"
+   ],
+   "original_title": "Dinner at Eight",
+   "release_date": "1933-12-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-28"
+ },
+ "scherzetto": {
+  "title": "SCHERZETTO",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1606776,
+   "title": "Scherzetto",
+   "url": "https://www.themoviedb.org/movie/1606776?language=it-IT",
+   "poster_path": "/cfEh2dtTd8t8V0VQrtrvbm6aqrH.jpg",
+   "runtime": 116,
+   "director": "Mario Martone",
+   "year": 2027,
+   "overview": "Tra quattro mura e un balcone, nell’arco di pochi giorni, si consuma un vero e proprio duello: a fronteggiarsi ci sono un nonno e un nipote.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Toni Servillo",
+    "Lorenzo Perrotta",
+    "Serena Rossi",
+    "Leonardo Lidi",
+    "Gianluca Di Gennaro",
+    "Giovanni Ludeno"
+   ],
+   "original_title": "Scherzetto",
+   "release_date": "2027-01-28"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1166714 (2023): titolo diverso (somiglianza 0.40: 'Topolino e I suoi amici - Dolcetto o scherzetto' / 'Mickey and Friends: Trick or Treats'); TMDB scartato id 512584 (2018): titolo diverso (somiglianza 0.43: 'Dolcetto o Scherzetto - Felice Halloween' / 'Trico Tri Happy Halloween'); TMDB scartato id 296059 (2007): titolo diverso (somiglianza 0.41: 'La casa di Topolino - Lo scherzetto di Topolino' / 'Mickey Mouse Clubhouse: Mickey's Treat')",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2026-12-28"
  }
 }
