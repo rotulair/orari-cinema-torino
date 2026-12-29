@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:51:12+01:00",
+ "generated_at": "2026-12-29T23:17:44+01:00",
  "today": "2026-12-29",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 50,
+    "n": 140,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:22+01:00"
+    "fetched_at": "2026-12-29T23:16:53+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36967 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:25+01:00"
+    "fetched_at": "2026-12-29T23:16:56+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 139,
+    "n": 121,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:27+01:00"
+    "fetched_at": "2026-12-29T23:16:59+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:31+01:00"
+    "fetched_at": "2026-12-29T23:17:02+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:33+01:00"
+    "fetched_at": "2026-12-29T23:17:05+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 70,
+    "n": 59,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:36+01:00"
+    "fetched_at": "2026-12-29T23:17:08+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 66,
+    "n": 56,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:38+01:00"
+    "fetched_at": "2026-12-29T23:17:09+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 54,
+    "n": 63,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:39+01:00"
+    "fetched_at": "2026-12-29T23:17:11+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 120,
+    "n": 107,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:41+01:00"
+    "fetched_at": "2026-12-29T23:17:12+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:44+01:00"
+    "fetched_at": "2026-12-29T23:17:16+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 42961 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 68075 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:48+01:00"
+    "fetched_at": "2026-12-29T23:17:21+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:50+01:00"
+    "fetched_at": "2026-12-29T23:17:23+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:55+01:00"
+    "fetched_at": "2026-12-29T23:17:28+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:50:59+01:00"
+    "fetched_at": "2026-12-29T23:17:32+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 54,
+    "n": 46,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:51:00+01:00"
+    "fetched_at": "2026-12-29T23:17:33+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:51:03+01:00"
+    "fetched_at": "2026-12-29T23:17:36+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:51:07+01:00"
+    "fetched_at": "2026-12-29T23:17:40+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T13:51:11+01:00"
+    "fetched_at": "2026-12-29T23:17:43+01:00"
    }
   }
  ],
@@ -290,7 +290,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "VO",
@@ -299,7 +299,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "20:45",
    "tag": "VO",
@@ -335,139 +335,6 @@
    "date": "2026-12-29",
    "time": "20:45",
    "tag": ""
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "15:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "17:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "19:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "21:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "16:00",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "18:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "21:15",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "17:25",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "19:20",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "Rosso"
   },
   {
    "cinema": "greenwich",
@@ -575,7 +442,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "INFINITY VISION",
@@ -584,7 +451,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "18:20",
    "tag": "",
@@ -593,7 +460,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:30",
    "tag": "INFINITY VISION",
@@ -602,7 +469,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "15:20",
    "tag": "",
@@ -611,7 +478,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "18:30",
    "tag": "INFINITY VISION DOLBY ATMOS",
@@ -620,7 +487,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "21:20",
    "tag": "",
@@ -718,77 +585,6 @@
    "regia": "Riccardo Milani"
   },
   {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-29",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-29",
-   "time": "18:10",
-   "tag": "VO",
-   "hall": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-29",
-   "time": "21:00",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "18:40",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "21:15",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "Harpo"
-  },
-  {
    "cinema": "massimo",
    "film": "I Swear",
    "date": "2026-12-29",
@@ -851,387 +647,59 @@
    "time": "20:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-29",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-29",
-   "time": "18:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-29",
-   "time": "21:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "15:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "18:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "20:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "21:15",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-29",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-29",
-   "time": "18:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-29",
-   "time": "18:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "17:40",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "19:50",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-29",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-29",
-   "time": "15:25",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-29",
-   "time": "19:45",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "18:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-29",
-   "time": "21:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "19:50",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "22:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-29",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-29",
-   "time": "18:35",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-29",
-   "time": "21:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-29",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "11:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "13:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "15:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "18:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "22:10",
    "tag": ""
@@ -1287,21 +755,21 @@
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "15:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "17:35",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "22:00",
    "tag": ""
@@ -1399,84 +867,84 @@
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "09:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "10:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "11:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "13:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "15:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "16:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "18:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "20:10",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "22:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-29",
    "time": "22:50",
    "tag": ""
@@ -1553,35 +1021,35 @@
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "10:10",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "14:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "15:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "18:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-29",
    "time": "21:50",
    "tag": ""
@@ -1728,7 +1196,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "VO",
@@ -1737,7 +1205,7 @@
   },
   {
    "cinema": "centrale",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "20:45",
    "tag": "VO",
@@ -2005,7 +1473,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "INFINITY VISION",
@@ -2014,7 +1482,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-30",
    "time": "18:20",
    "tag": "",
@@ -2023,7 +1491,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "INFINITY VISION",
@@ -2032,7 +1500,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "15:20",
    "tag": "",
@@ -2041,7 +1509,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "18:30",
    "tag": "INFINITY VISION DOLBY ATMOS",
@@ -2050,7 +1518,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "21:20",
    "tag": "",
@@ -2149,14 +1617,14 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "15:15",
    "tag": "Chico"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "18:10",
    "tag": "VO",
@@ -2164,7 +1632,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
    "time": "21:00",
    "tag": "Chico"
@@ -2388,7 +1856,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "",
@@ -2396,7 +1864,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-30",
    "time": "18:30",
    "tag": "",
@@ -2404,7 +1872,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "",
@@ -2710,7 +2178,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2026-12-31",
    "time": "15:00",
    "tag": "ANTEPRIMA",
@@ -2719,7 +2187,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2026-12-31",
    "time": "17:25",
    "tag": "ANTEPRIMA",
@@ -2728,7 +2196,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "15:30",
    "tag": "",
@@ -2737,7 +2205,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": "",
@@ -2746,7 +2214,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": "INFINITY VISION DOLBY ATMOS",
@@ -2827,7 +2295,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
    "time": "15:15",
    "tag": "Chico"
@@ -3013,7 +2481,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "15:30",
    "tag": "",
@@ -3021,7 +2489,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": "",
@@ -3154,6 +2622,30 @@
    "time": "19:30",
    "tag": "",
    "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2026-12-31",
+   "time": "15:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2026-12-31",
+   "time": "17:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "agnelli",
@@ -3310,15 +2802,177 @@
    "tag": "Rosso"
   },
   {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-01",
+   "time": "15:00",
+   "tag": "",
+   "room": "2",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-01",
+   "time": "17:25",
+   "tag": "",
+   "room": "5",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-01",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-01",
+   "time": "18:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-01",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-01",
+   "time": "15:40",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "14:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "17:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-01",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "19:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "21:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-01",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Robert Eggers"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Robert Eggers"
+  },
+  {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-01",
    "time": "15:15",
    "tag": "Chico"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-01",
    "time": "18:10",
    "tag": "VO",
@@ -3326,7 +2980,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-01",
    "time": "21:00",
    "tag": "Chico"
@@ -3534,7 +3188,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2027-01-01",
    "time": "17:40",
    "tag": "",
@@ -3542,7 +3196,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "15:30",
    "tag": "",
@@ -3550,7 +3204,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "18:30",
    "tag": "",
@@ -3558,7 +3212,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "21:30",
    "tag": "",
@@ -3733,6 +3387,38 @@
    "room": "2"
   },
   {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-01",
+   "time": "15:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-01",
+   "time": "17:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2027-01-02",
@@ -3904,15 +3590,177 @@
    "tag": "Rosso"
   },
   {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "tag": "",
+   "room": "2",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-02",
+   "time": "17:25",
+   "tag": "",
+   "room": "5",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-02",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-02",
+   "time": "18:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-02",
+   "time": "15:40",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "14:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "17:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "19:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "21:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-02",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Robert Eggers"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Robert Eggers"
+  },
+  {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
    "time": "15:15",
    "tag": "Chico"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
    "time": "18:10",
    "tag": "VO",
@@ -3920,7 +3768,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
    "time": "21:00",
    "tag": "Chico"
@@ -4128,7 +3976,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2027-01-02",
    "time": "17:40",
    "tag": "",
@@ -4136,7 +3984,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "15:30",
    "tag": "",
@@ -4144,7 +3992,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "18:30",
    "tag": "",
@@ -4152,7 +4000,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "21:30",
    "tag": "",
@@ -4325,6 +4173,38 @@
    "time": "21:30",
    "tag": "",
    "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-02",
+   "time": "15:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-02",
+   "time": "17:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "agnelli",
@@ -4505,15 +4385,177 @@
    "tag": "Rosso"
   },
   {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-03",
+   "time": "15:00",
+   "tag": "",
+   "room": "2",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-03",
+   "time": "17:25",
+   "tag": "",
+   "room": "5",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-03",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-03",
+   "time": "18:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-03",
+   "time": "15:40",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "14:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "17:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-03",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "17:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "19:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "21:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-03",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Robert Eggers"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Robert Eggers"
+  },
+  {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-03",
    "time": "15:15",
    "tag": "Chico"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-03",
    "time": "18:10",
    "tag": "VO",
@@ -4521,7 +4563,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-03",
    "time": "21:00",
    "tag": "Chico"
@@ -4729,12 +4771,11 @@
   },
   {
    "cinema": "nazionale",
-   "film": "PRANZO ALLE OTTO (DINNER AT EIGHT)",
+   "film": "PRANZO ALLE OTTO",
    "date": "2027-01-03",
    "time": "10:00",
    "tag": "",
-   "room": "1",
-   "rer": true
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -4794,7 +4835,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2027-01-03",
    "time": "17:40",
    "tag": "",
@@ -4802,7 +4843,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "15:30",
    "tag": "",
@@ -4810,7 +4851,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "18:30",
    "tag": "",
@@ -4818,7 +4859,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "21:30",
    "tag": "",
@@ -4991,6 +5032,38 @@
    "time": "21:30",
    "tag": "",
    "room": "2"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-03",
+   "time": "15:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-03",
+   "time": "17:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
   },
   {
    "cinema": "agnelli",
@@ -5120,15 +5193,177 @@
    "tag": "Rosso"
   },
   {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-04",
+   "time": "15:00",
+   "tag": "",
+   "room": "2",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-04",
+   "time": "17:25",
+   "tag": "",
+   "room": "5",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-04",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-04",
+   "time": "18:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-04",
+   "time": "21:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-04",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-04",
+   "time": "15:40",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "14:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "17:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-04",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "17:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "19:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "21:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-04",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Robert Eggers"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Robert Eggers"
+  },
+  {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-04",
    "time": "15:15",
    "tag": "Chico"
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-04",
    "time": "18:10",
    "tag": "VO",
@@ -5136,7 +5371,7 @@
   },
   {
    "cinema": "marx",
-   "film": "DUNE – PARTE TRE",
+   "film": "DUNE PARTE TRE",
    "date": "2027-01-04",
    "time": "21:00",
    "tag": "Chico"
@@ -5344,7 +5579,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2027-01-04",
    "time": "17:40",
    "tag": "",
@@ -5352,7 +5587,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "15:30",
    "tag": "",
@@ -5360,7 +5595,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "18:30",
    "tag": "",
@@ -5368,7 +5603,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "21:30",
    "tag": "",
@@ -5543,6 +5778,38 @@
    "room": "1"
   },
   {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-04",
+   "time": "15:15",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
+   "date": "2027-01-04",
+   "time": "19:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-04",
+   "time": "17:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "romano",
+   "film": "WILD HORSE NINE",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2027-01-05",
@@ -5571,6 +5838,168 @@
    "time": "18:00",
    "tag": "",
    "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-05",
+   "time": "15:00",
+   "tag": "",
+   "room": "2",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "date": "2027-01-05",
+   "time": "17:25",
+   "tag": "",
+   "room": "5",
+   "regia": "John Rice"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-05",
+   "time": "15:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-05",
+   "time": "18:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2027-01-05",
+   "time": "21:15",
+   "tag": "",
+   "room": "3",
+   "regia": "Anthony Russo, Joe Russo"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-05",
+   "time": "18:30",
+   "tag": "INFINITY VISION DOLBY ATMOS",
+   "room": "1",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "2",
+   "regia": "Denis Villeneuve"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-05",
+   "time": "15:40",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "5",
+   "regia": "Jake Kasdan"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "14:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "17:20",
+   "tag": "",
+   "room": "4",
+   "regia": "Ferzan Ozpetek"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-05",
+   "time": "15:00",
+   "tag": "",
+   "room": "5",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Peter Farrelly"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-05",
+   "time": "17:00",
+   "tag": "",
+   "room": "2",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-05",
+   "time": "19:50",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "SALUTE!",
+   "date": "2027-01-05",
+   "time": "21:40",
+   "tag": "",
+   "room": "4",
+   "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-05",
+   "time": "19:15",
+   "tag": "",
+   "room": "5",
+   "regia": "Robert Eggers"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-05",
+   "time": "21:30",
+   "tag": "INFINITY VISION ATMOS",
+   "room": "1",
+   "regia": "Robert Eggers"
   },
   {
    "cinema": "massimo",
@@ -5742,7 +6171,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
    "date": "2027-01-05",
    "time": "17:40",
    "tag": "",
@@ -5750,7 +6179,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "15:30",
    "tag": "",
@@ -5758,7 +6187,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "18:30",
    "tag": "",
@@ -5766,7 +6195,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS: DOOMSDAY",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "21:30",
    "tag": "",
@@ -6188,11 +6617,11 @@
   },
   {
    "cinema": "baretti",
-   "film": "NINA ROZA",
+   "film": "LA STANZA DEGLI ALTRI",
    "date": "2027-01-19",
    "time": "21:00",
-   "tag": "VO",
-   "regia": "Genviève Dulude de Celles"
+   "tag": "",
+   "regia": "Enrico Maisto"
   },
   {
    "cinema": "baretti",
@@ -6211,11 +6640,11 @@
   },
   {
    "cinema": "baretti",
-   "film": "NINA ROZA",
+   "film": "LA STANZA DEGLI ALTRI",
    "date": "2027-01-23",
    "time": "18:00",
-   "tag": "VO",
-   "regia": "Genviève Dulude de Celles"
+   "tag": "",
+   "regia": "Enrico Maisto"
   },
   {
    "cinema": "baretti",
@@ -6283,19 +6712,19 @@
   },
   {
    "cinema": "baretti",
-   "film": "LA TORTA DEL PRESIDENTE",
+   "film": "NINA ROZA",
    "date": "2027-02-16",
    "time": "21:00",
-   "tag": "",
-   "regia": "Hasan Hadi"
+   "tag": "VO",
+   "regia": "Genviève Dulude de Celles"
   },
   {
    "cinema": "baretti",
-   "film": "LA TORTA DEL PRESIDENTE",
+   "film": "NINA ROZA",
    "date": "2027-02-20",
    "time": "18:00",
-   "tag": "",
-   "regia": "Hasan Hadi"
+   "tag": "VO",
+   "regia": "Genviève Dulude de Celles"
   },
   {
    "cinema": "baretti",

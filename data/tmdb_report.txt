@@ -1,4 +1,4 @@
-Report TMDB del 2026-12-29: 58 film con dati TMDB, 11 senza.
+Report TMDB del 2026-12-29: 58 film con dati TMDB, 12 senza.
 
 - ALICE NEL PAESE DEI COLONI  [regia dichiarata: Yanis Mhamdi; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
@@ -20,5 +20,7 @@ Report TMDB del 2026-12-29: 58 film con dati TMDB, 11 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1663504 (2026): titolo diverso (somiglianza 0.72: 'チェイサーゲームW 水魚の交わり' / 'チェイサーゲームW 水魚の交わり'); TMDB scartato id 258317 (1997): nessun riscontro e uscita 1997 non recente; TMDB scartato id 331337 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 918039 (2014): nessun riscontro e uscita 2014 non recente; TMDB scartato id 1707197 (None): nessun riscontro e uscita ? non recente
+- WERWULF - V.M. 14  [regia dichiarata: Robert Eggers; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Robert Eggers; TMDB scartato id 310131 (2016): titolo diverso (somiglianza 0.28: 'The Witch' / 'The Witch'); TMDB scartato id 503919 (2019): titolo diverso (somiglianza 0.35: 'The Lighthouse' / 'The Lighthouse'); TMDB scartato id 639933 (2022): titolo diverso (somiglianza 0.25: 'The Northman' / 'The Northman')
 - “SE MI ACCOSTANO A TOTÒ E A EDUARDO A ME STA BENISSIMO: SONO LORO CHE SI OFFENDONO” Massimo Troisi  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film

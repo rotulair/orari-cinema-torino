@@ -4592,5 +4592,50 @@
    "anno": null
   },
   "checked": "2026-12-28"
+ },
+ "werwulf v m 14": {
+  "title": "WERWULF - V.M. 14",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Robert Eggers; TMDB scartato id 310131 (2016): titolo diverso (somiglianza 0.28: 'The Witch' / 'The Witch'); TMDB scartato id 503919 (2019): titolo diverso (somiglianza 0.35: 'The Lighthouse' / 'The Lighthouse'); TMDB scartato id 639933 (2022): titolo diverso (somiglianza 0.25: 'The Northman' / 'The Northman')",
+  "ref": {
+   "regia": "Robert Eggers",
+   "anno": null
+  },
+  "checked": "2026-12-29"
+ },
+ "la stanza degli altri": {
+  "title": "LA STANZA DEGLI ALTRI",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1788418,
+   "title": "La stanza degli altri",
+   "url": "https://www.themoviedb.org/movie/1788418?language=it-IT",
+   "poster_path": "/ituVNYJosbPFcFma9l0vllCROBQ.jpg",
+   "runtime": 79,
+   "director": "Enrico Maisto",
+   "year": 2027,
+   "overview": null,
+   "genres": [
+    "Documentario"
+   ],
+   "cast": [],
+   "original_title": "La stanza degli altri",
+   "release_date": "2027-01-19"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Enrico Maisto",
+   "anno": null
+  },
+  "checked": "2026-12-29"
  }
 }
