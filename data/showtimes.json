@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:05:03+01:00",
+ "generated_at": "2026-12-29T13:51:12+01:00",
  "today": "2026-12-29",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:17+01:00"
+    "fetched_at": "2026-12-29T13:50:22+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 22506 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36967 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:20+01:00"
+    "fetched_at": "2026-12-29T13:50:25+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 139,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:22+01:00"
+    "fetched_at": "2026-12-29T13:50:27+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 35,
+    "n": 31,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:24+01:00"
+    "fetched_at": "2026-12-29T13:50:31+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 30,
+    "n": 44,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:26+01:00"
+    "fetched_at": "2026-12-29T13:50:33+01:00"
    }
   },
   {
@@ -89,7 +89,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:29+01:00"
+    "fetched_at": "2026-12-29T13:50:36+01:00"
    }
   },
   {
@@ -104,7 +104,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:30+01:00"
+    "fetched_at": "2026-12-29T13:50:38+01:00"
    }
   },
   {
@@ -119,7 +119,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:32+01:00"
+    "fetched_at": "2026-12-29T13:50:39+01:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:34+01:00"
+    "fetched_at": "2026-12-29T13:50:41+01:00"
    }
   },
   {
@@ -145,11 +145,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 84,
+    "n": 97,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:36+01:00"
+    "fetched_at": "2026-12-29T13:50:44+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 42961 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:40+01:00"
+    "fetched_at": "2026-12-29T13:50:48+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:42+01:00"
+    "fetched_at": "2026-12-29T13:50:50+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:47+01:00"
+    "fetched_at": "2026-12-29T13:50:55+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:51+01:00"
+    "fetched_at": "2026-12-29T13:50:59+01:00"
    }
   },
   {
@@ -224,7 +224,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:52+01:00"
+    "fetched_at": "2026-12-29T13:51:00+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:04:56+01:00"
+    "fetched_at": "2026-12-29T13:51:03+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": false,
-    "n": 46,
-    "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 12061 caratteri)",
-    "stale": true,
-    "fetched_at": "2026-12-29T04:04:58+01:00"
+    "ok": true,
+    "n": 47,
+    "source": "Sito ufficiale",
+    "error": null,
+    "stale": false,
+    "fetched_at": "2026-12-29T13:51:07+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-29T04:05:02+01:00"
+    "fetched_at": "2026-12-29T13:51:11+01:00"
    }
   }
  ],
@@ -575,7 +575,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "INFINITY VISION",
@@ -584,7 +584,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "18:20",
    "tag": "",
@@ -593,7 +593,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:30",
    "tag": "INFINITY VISION",
@@ -958,7 +958,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "15:30",
    "tag": "",
@@ -966,7 +966,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "18:30",
    "tag": "",
@@ -974,7 +974,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:30",
    "tag": "",
@@ -1182,79 +1182,65 @@
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "11:00",
+   "time": "11:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-29",
-   "time": "12:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "13:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "15:00",
+   "time": "15:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-29",
-   "time": "16:15",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "18:25",
+   "time": "18:40",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "22:20",
+   "time": "21:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "22:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "13:35",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "15:20",
+   "time": "13:00",
    "tag": ""
   },
   {
@@ -1282,14 +1268,7 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "19:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-29",
-   "time": "20:40",
+   "time": "20:30",
    "tag": ""
   },
   {
@@ -1303,14 +1282,14 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "23:20",
+   "time": "23:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-29",
-   "time": "11:55",
+   "time": "15:05",
    "tag": ""
   },
   {
@@ -1338,28 +1317,14 @@
    "cinema": "thespace",
    "film": "Il Re dei Re. La più grande storia mai raccontata",
    "date": "2026-12-29",
-   "time": "11:10",
+   "time": "11:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-29",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-29",
-   "time": "14:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-29",
-   "time": "15:30",
+   "time": "11:20",
    "tag": ""
   },
   {
@@ -1380,14 +1345,21 @@
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-29",
-   "time": "21:30",
+   "time": "19:10",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-29",
+   "time": "22:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
-   "time": "11:45",
+   "time": "11:35",
    "tag": ""
   },
   {
@@ -1399,16 +1371,16 @@
   },
   {
    "cinema": "thespace",
-   "film": "NELLA GIOIA E NEL DOLORE",
+   "film": "SALUTE!",
    "date": "2026-12-29",
-   "time": "20:55",
+   "time": "13:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SALUTE!",
    "date": "2026-12-29",
-   "time": "13:50",
+   "time": "14:30",
    "tag": ""
   },
   {
@@ -1427,58 +1399,107 @@
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "14:15",
+   "time": "09:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "15:10",
+   "time": "10:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "11:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "13:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "15:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "16:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
-   "time": "18:00",
+   "time": "18:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "20:10",
-   "tag": ""
+   "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "21:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-29",
    "time": "22:20",
    "tag": ""
   },
   {
    "cinema": "uci",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-29",
+   "time": "22:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "14:30",
+   "time": "10:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-29",
+   "time": "13:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-29",
+   "time": "15:30",
    "tag": ""
   },
   {
@@ -1492,14 +1513,14 @@
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "17:30",
+   "time": "17:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
-   "time": "19:30",
+   "time": "18:50",
    "tag": ""
   },
   {
@@ -1507,6 +1528,13 @@
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-29",
    "time": "20:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-29",
+   "time": "21:30",
    "tag": ""
   },
   {
@@ -1527,43 +1555,57 @@
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-29",
-   "time": "14:10",
+   "time": "10:10",
    "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-29",
+   "time": "14:40",
+   "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-29",
    "time": "15:20",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE – PARTE TRE",
+   "date": "2026-12-29",
+   "time": "18:20",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE – PARTE TRE",
    "date": "2026-12-29",
-   "time": "18:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE – PARTE TRE",
-   "date": "2026-12-29",
-   "time": "22:30",
+   "time": "21:50",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-29",
-   "time": "16:40",
+   "time": "11:15",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-12-29",
+   "time": "13:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-29",
-   "time": "13:30",
-   "tag": "VO"
+   "time": "10:50",
+   "tag": ""
   },
   {
    "cinema": "uci",
@@ -1577,6 +1619,13 @@
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-29",
    "time": "17:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-29",
+   "time": "18:00",
    "tag": ""
   },
   {
@@ -1597,7 +1646,14 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
-   "time": "14:20",
+   "time": "10:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-29",
+   "time": "14:30",
    "tag": ""
   },
   {
@@ -1611,14 +1667,28 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-29",
-   "time": "21:30",
+   "time": "20:50",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SALUTE!",
    "date": "2026-12-29",
-   "time": "14:50",
+   "time": "10:15",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "14:05",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SALUTE!",
+   "date": "2026-12-29",
+   "time": "16:50",
    "tag": ""
   },
   {
@@ -1935,7 +2005,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "INFINITY VISION",
@@ -1944,7 +2014,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-30",
    "time": "18:20",
    "tag": "",
@@ -1953,7 +2023,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "INFINITY VISION",
@@ -2174,6 +2244,22 @@
   },
   {
    "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-30",
+   "time": "15:15",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
    "time": "15:30",
@@ -2195,22 +2281,6 @@
    "time": "20:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Prima visione",
-   "date": "2026-12-30",
-   "time": "18:30",
-   "tag": "VO",
-   "room": "3"
-  },
-  {
-   "cinema": "massimo",
-   "film": "Prima visione",
-   "date": "2026-12-30",
-   "time": "20:30",
-   "tag": "VO",
-   "room": "3"
   },
   {
    "cinema": "nazionale",
@@ -2318,7 +2388,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-30",
    "time": "15:30",
    "tag": "",
@@ -2326,7 +2396,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-30",
    "time": "18:30",
    "tag": "",
@@ -2334,7 +2404,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "",
@@ -2640,7 +2710,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
    "date": "2026-12-31",
    "time": "15:00",
    "tag": "ANTEPRIMA",
@@ -2649,7 +2719,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
    "date": "2026-12-31",
    "time": "17:25",
    "tag": "ANTEPRIMA",
@@ -2658,7 +2728,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-31",
    "time": "15:30",
    "tag": "",
@@ -2667,7 +2737,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS: DOOMSDAY",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": "",
@@ -2807,11 +2877,43 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
    "time": "18:00",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -2908,6 +3010,110 @@
    "time": "21:00",
    "tag": "",
    "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "17:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "19:50",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2026-12-31",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-31",
+   "time": "15:25",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2026-12-31",
+   "time": "19:50",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "19:50",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "romano",
@@ -3184,19 +3390,43 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
    "date": "2027-01-01",
    "time": "18:00",
-   "tag": "",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2027-01-01",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2027-01-01",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -3301,6 +3531,150 @@
    "time": "21:00",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "date": "2027-01-01",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-01",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "17:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "19:50",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-01",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-01",
+   "time": "15:25",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-01",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-01",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-01",
+   "time": "19:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-01",
+   "time": "21:50",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "15:35",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-01",
+   "time": "19:45",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "romano",
@@ -3610,19 +3984,43 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
    "date": "2027-01-02",
    "time": "18:00",
-   "tag": "",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2027-01-02",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2027-01-02",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -3727,6 +4125,150 @@
    "time": "21:00",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "date": "2027-01-02",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "17:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "19:50",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-02",
+   "time": "15:25",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-02",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-02",
+   "time": "19:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-02",
+   "time": "21:50",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "15:35",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "19:45",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "romano",
@@ -4051,19 +4593,67 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
    "date": "2027-01-03",
    "time": "18:00",
-   "tag": "",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-03",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2027-01-03",
+   "time": "18:00",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2027-01-03",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2027-01-03",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -4201,6 +4791,150 @@
    "time": "21:00",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "date": "2027-01-03",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "17:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "19:50",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-03",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-03",
+   "time": "15:25",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-03",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-03",
+   "time": "19:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-03",
+   "time": "21:50",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "15:35",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-03",
+   "time": "19:45",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "romano",
@@ -4457,6 +5191,54 @@
    "tag": "Harpo"
   },
   {
+   "cinema": "massimo",
+   "film": "Cambiare acqua ai fiori",
+   "date": "2027-01-04",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-04",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2027-01-04",
@@ -4559,6 +5341,150 @@
    "time": "21:00",
    "tag": "",
    "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "date": "2027-01-04",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-04",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "17:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "19:50",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-04",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-04",
+   "time": "15:25",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-04",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-04",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-04",
+   "time": "19:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-04",
+   "time": "21:50",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "15:35",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-04",
+   "time": "19:45",
+   "tag": "",
+   "room": "2"
   },
   {
    "cinema": "romano",
@@ -4648,19 +5574,67 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
    "date": "2027-01-05",
-   "time": "18:30",
+   "time": "15:30",
    "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-05",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-05",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2027-01-05",
+   "time": "18:00",
+   "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
+   "date": "2027-01-05",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2027-01-05",
    "time": "20:30",
    "tag": "",
-   "room": "3"
+   "room": "1"
   },
   {
    "cinema": "nazionale",
@@ -4767,6 +5741,150 @@
    "room": "1"
   },
   {
+   "cinema": "reposi",
+   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+   "date": "2027-01-05",
+   "time": "17:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-05",
+   "time": "18:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "AVENGERS: DOOMSDAY",
+   "date": "2027-01-05",
+   "time": "21:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-05",
+   "time": "17:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-05",
+   "time": "19:50",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-05",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-05",
+   "time": "15:25",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-05",
+   "time": "22:00",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "18:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-05",
+   "time": "21:15",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "tag": "",
+   "room": "4"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-05",
+   "time": "19:40",
+   "tag": "",
+   "room": "5"
+  },
+  {
+   "cinema": "reposi",
+   "film": "ROCKY SONO IO",
+   "date": "2027-01-05",
+   "time": "21:50",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-05",
+   "time": "15:35",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-05",
+   "time": "17:40",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "SALUTE!",
+   "date": "2027-01-05",
+   "time": "19:45",
+   "tag": "",
+   "room": "2"
+  },
+  {
    "cinema": "agnelli",
    "film": "Durata:",
    "date": "2027-01-06",
@@ -4842,19 +5960,67 @@
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "I Swear",
    "date": "2027-01-06",
-   "time": "18:30",
+   "time": "15:30",
+   "tag": "",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-06",
+   "time": "18:00",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "I Swear",
+   "date": "2027-01-06",
+   "time": "20:30",
+   "tag": "VO",
+   "room": "2"
+  },
+  {
+   "cinema": "massimo",
+   "film": "Minotaur",
+   "date": "2027-01-06",
+   "time": "18:00",
    "tag": "VO",
    "room": "3"
   },
   {
    "cinema": "massimo",
-   "film": "Prima visione",
+   "film": "Minotaur",
    "date": "2027-01-06",
    "time": "20:30",
    "tag": "VO",
    "room": "3"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-06",
+   "time": "15:30",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-06",
+   "time": "18:00",
+   "tag": "",
+   "room": "1"
+  },
+  {
+   "cinema": "massimo",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2027-01-06",
+   "time": "20:30",
+   "tag": "",
+   "room": "1"
   },
   {
    "cinema": "nazionale",
