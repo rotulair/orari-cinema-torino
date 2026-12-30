@@ -4332,5 +4332,134 @@
    "anno": null
   },
   "checked": "2026-12-30"
+ },
+ "il canto segreto": {
+  "title": "IL CANTO SEGRETO",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 989246,
+   "title": "Il canto segreto",
+   "url": "https://www.themoviedb.org/movie/989246?language=it-IT",
+   "poster_path": "/cHfWWEJH53YV8IvCQZR6kdochTL.jpg",
+   "runtime": 76,
+   "director": "Antoine Lanciaux",
+   "year": 2025,
+   "overview": "Quando la piccola Lucie arriva in campagna per le vacanze, non ha idea delle avventure che l’aspettano. Sua madre, Caroline, sta conducendo uno scavo archeologico nella regione con il suo collega Pierrot. Bectoile è anche la città in cui Caroline è cresciuta e il luogo di un segreto di famiglia… che Lucie sta per svelare! Con l’aiuto del suo nuovo amico Yann e di una coppia molto speciale di uccelli canterini, Lucie è determinata a scavare nella storia della sua famiglia.",
+   "genres": [
+    "Famiglia",
+    "Animazione",
+    "Avventura"
+   ],
+   "cast": [
+    "Lucie Léontiadis",
+    "Anton Souverbie-Giorgis",
+    "Marina Le Guennec",
+    "Yannick Jaulin",
+    "François Marthouret",
+    "Hélène Friren"
+   ],
+   "original_title": "Le Secret des mésanges",
+   "release_date": "2025-10-22"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Antoine Lanciaux",
+   "anno": 2026
+  },
+  "checked": "2026-12-30"
+ },
+ "foret rouge": {
+  "title": "FORÊT ROUGE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1434992,
+   "title": "Forêt rouge",
+   "url": "https://www.themoviedb.org/movie/1434992?language=it-IT",
+   "poster_path": "/9U2xErrPzIdF7LMhTYdatgVMksd.jpg",
+   "runtime": 104,
+   "director": "Laurie Lassalle",
+   "year": 2026,
+   "overview": null,
+   "genres": [
+    "Documentario"
+   ],
+   "cast": [],
+   "original_title": "Forêt rouge",
+   "release_date": "2026-01-14"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1538354 (2025): titolo diverso (somiglianza 0.36: 'Orang-Utans - Borneos Waldmenschen' / 'Orang-Utans - Borneos Waldmenschen'); TMDB scartato id 715801 (1992): titolo diverso (somiglianza 0.48: 'Un Troupeau Se Perd Dans La Forêt Rouge' / 'Un Troupeau Se Perd Dans La Forêt Rouge')",
+  "ref": {
+   "regia": "Laurie Lassalle",
+   "anno": null
+  },
+  "checked": "2026-12-30"
+ },
+ "partizani": {
+  "title": "PARTIZANI",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 799474,
+   "title": "Partizani",
+   "url": "https://www.themoviedb.org/movie/799474?language=it-IT",
+   "poster_path": "/zFkj57MoxC0csKHCjM7YP2s56z2.jpg",
+   "runtime": 65,
+   "director": "Eric Gobetti",
+   "year": 2015,
+   "overview": "Nikšić, Montenegro, 9 settembre 1943. Poco dopo l’alba l’artigliere Sante Pelosin, detto Tarcisio, fa partire il primo colpo di cannone contro una colonna tedesca che avanza verso le posizioni italiane. Nelle settimane successive circa ventimila soldati italiani decidono di non arrendersi e di aderire alla Resistenza jugoslava.\r I partigiani della divisione Garibaldi raccontati in questo documentario sono eroi semplici, che hanno combattuto il freddo, la fame e una devastante epidemia di tifo, pagando con tremende sofferenze una scelta di campo consapevole e coraggiosa.",
+   "genres": [
+    "Documentario"
+   ],
+   "cast": [],
+   "original_title": "Partizani",
+   "release_date": "2015-12-02"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 84361 (1974): regista Stole Janković != 'Eric Gobetti che sarà presente in sala'; TMDB scartato id 1553483 (2007): titolo diverso (somiglianza 0.70: 'Muzyczna partyzantka' / 'Muzyczna partyzantka'); TMDB scartato id 1440729 (1935): titolo diverso (somiglianza 0.78: 'Дочь партизана' / 'Дочь партизана'); TMDB scartato id 586372 (2016): titolo diverso (somiglianza 0.44: 'De Partizanen: Welkom in Partizanië' / 'De Partizanen: Welkom in Partizanië')",
+  "ref": {
+   "regia": "Eric Gobetti che sarà presente in sala",
+   "anno": null
+  },
+  "checked": "2026-12-30"
+ },
+ "roma illegale": {
+  "title": "ROMA ILLEGALE",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": {
+   "id": 1171710,
+   "title": "Roma Illegale",
+   "url": "https://www.themoviedb.org/movie/1171710?language=it-IT",
+   "poster_path": "/zc2qcYMY4hOkXMaFWbkXtVpTj0N.jpg",
+   "runtime": 80,
+   "director": "Andrea Scarcella",
+   "year": 2021,
+   "overview": null,
+   "genres": [
+    "Documentario"
+   ],
+   "cast": [],
+   "original_title": "Roma Illegale",
+   "release_date": "2021-11-11"
+  },
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo",
+  "ref": {
+   "regia": "Andrea Scarcella",
+   "anno": null
+  },
+  "checked": "2026-12-30"
  }
 }

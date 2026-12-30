@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:53:36+01:00",
+ "generated_at": "2026-12-30T18:12:19+01:00",
  "today": "2026-12-30",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:52:50+01:00"
+    "fetched_at": "2026-12-30T18:11:31+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36730 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-30T07:52:52+01:00"
+    "fetched_at": "2026-12-30T18:11:33+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 121,
+    "n": 138,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:52:55+01:00"
+    "fetched_at": "2026-12-30T18:11:36+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 31,
+    "n": 36,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:52:57+01:00"
+    "fetched_at": "2026-12-30T18:11:38+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 44,
+    "n": 46,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:52:59+01:00"
+    "fetched_at": "2026-12-30T18:11:41+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 59,
+    "n": 56,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:02+01:00"
+    "fetched_at": "2026-12-30T18:11:43+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 56,
+    "n": 53,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:04+01:00"
+    "fetched_at": "2026-12-30T18:11:45+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 63,
+    "n": 60,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:05+01:00"
+    "fetched_at": "2026-12-30T18:11:47+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 107,
+    "n": 103,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:07+01:00"
+    "fetched_at": "2026-12-30T18:11:48+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:10+01:00"
+    "fetched_at": "2026-12-30T18:11:51+01:00"
    }
   },
   {
@@ -162,9 +162,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 65472 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 65780 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:14+01:00"
+    "fetched_at": "2026-12-30T18:11:55+01:00"
    }
   },
   {
@@ -175,11 +175,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 17,
+    "n": 29,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:16+01:00"
+    "fetched_at": "2026-12-30T18:11:58+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:20+01:00"
+    "fetched_at": "2026-12-30T18:12:03+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:24+01:00"
+    "fetched_at": "2026-12-30T18:12:07+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 43,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:26+01:00"
+    "fetched_at": "2026-12-30T18:12:08+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:28+01:00"
+    "fetched_at": "2026-12-30T18:12:11+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": false,
-    "n": 46,
-    "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 11939 caratteri)",
-    "stale": true,
-    "fetched_at": "2026-12-30T07:53:31+01:00"
+    "ok": true,
+    "n": 51,
+    "source": "Sito ufficiale",
+    "error": null,
+    "stale": false,
+    "fetched_at": "2026-12-30T18:12:14+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-30T07:53:35+01:00"
+    "fetched_at": "2026-12-30T18:12:18+01:00"
    }
   }
  ],
@@ -347,20 +347,6 @@
    "cinema": "duegiardini",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "15:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-30",
-   "time": "17:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-30",
    "time": "19:20",
    "tag": "Ombrerosse"
   },
@@ -370,13 +356,6 @@
    "date": "2026-12-30",
    "time": "21:20",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -403,13 +382,6 @@
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "16:00",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-30",
    "time": "18:45",
    "tag": "Grande"
   },
@@ -418,13 +390,6 @@
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
    "time": "21:15",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2026-12-30",
-   "time": "15:30",
    "tag": "Blu"
   },
   {
@@ -447,13 +412,6 @@
    "date": "2026-12-30",
    "time": "21:30",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -720,13 +678,6 @@
    "cinema": "marx",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE PARTE TRE",
-   "date": "2026-12-30",
    "time": "18:10",
    "tag": "VO",
    "hall": "Chico"
@@ -742,13 +693,6 @@
    "cinema": "marx",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-30",
    "time": "18:40",
    "tag": "Groucho"
   },
@@ -758,13 +702,6 @@
    "date": "2026-12-30",
    "time": "21:15",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -855,14 +792,6 @@
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-30",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-30",
    "time": "18:20",
    "tag": "",
    "room": "3"
@@ -874,14 +803,6 @@
    "time": "21:00",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-30",
-   "time": "15:45",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "nazionale",
@@ -911,14 +832,6 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-30",
    "time": "17:30",
    "tag": "",
    "room": "1"
@@ -943,25 +856,9 @@
    "cinema": "nazionale",
    "film": "WILD HORSE NINE",
    "date": "2026-12-30",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-30",
    "time": "18:30",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
   },
   {
    "cinema": "reposi",
@@ -983,22 +880,6 @@
    "cinema": "reposi",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-30",
    "time": "19:50",
    "tag": "",
    "room": "3"
@@ -1010,22 +891,6 @@
    "time": "22:00",
    "tag": "",
    "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-30",
-   "time": "15:25",
-   "tag": "",
-   "room": "5"
   },
   {
    "cinema": "reposi",
@@ -1047,14 +912,6 @@
    "cinema": "reposi",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-30",
    "time": "18:15",
    "tag": "",
    "room": "4"
@@ -1066,22 +923,6 @@
    "time": "21:15",
    "tag": "",
    "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-30",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -1103,14 +944,6 @@
    "cinema": "romano",
    "film": "FJORD",
    "date": "2026-12-30",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-30",
    "time": "18:35",
    "tag": "",
    "room": "1"
@@ -1122,14 +955,6 @@
    "time": "21:15",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-30",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -1159,14 +984,6 @@
    "cinema": "romano",
    "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
    "date": "2026-12-30",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-30",
    "time": "19:30",
    "tag": "",
    "room": "3"
@@ -1183,7 +1000,14 @@
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-30",
-   "time": "11:05",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Avengers: Doomsday",
+   "date": "2026-12-30",
+   "time": "12:00",
    "tag": ""
   },
   {
@@ -1197,7 +1021,14 @@
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-30",
-   "time": "15:45",
+   "time": "15:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Avengers: Doomsday",
+   "date": "2026-12-30",
+   "time": "16:15",
    "tag": ""
   },
   {
@@ -1211,7 +1042,7 @@
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-30",
-   "time": "18:40",
+   "time": "18:25",
    "tag": ""
   },
   {
@@ -1225,21 +1056,28 @@
    "cinema": "thespace",
    "film": "Avengers: Doomsday",
    "date": "2026-12-30",
-   "time": "21:30",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-30",
-   "time": "22:10",
+   "time": "22:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "13:00",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-30",
+   "time": "13:35",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-30",
+   "time": "15:15",
    "tag": ""
   },
   {
@@ -1253,7 +1091,7 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "18:00",
+   "time": "17:50",
    "tag": ""
   },
   {
@@ -1267,7 +1105,14 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "20:30",
+   "time": "19:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-30",
+   "time": "20:35",
    "tag": ""
   },
   {
@@ -1288,7 +1133,7 @@
    "cinema": "thespace",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-30",
-   "time": "15:05",
+   "time": "11:50",
    "tag": ""
   },
   {
@@ -1316,14 +1161,28 @@
    "cinema": "thespace",
    "film": "Il Re dei Re. La più grande storia mai raccontata",
    "date": "2026-12-30",
-   "time": "11:05",
+   "time": "11:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-30",
-   "time": "11:20",
+   "time": "11:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
+   "time": "15:30",
    "tag": ""
   },
   {
@@ -1344,21 +1203,14 @@
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-30",
-   "time": "19:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-30",
-   "time": "22:05",
+   "time": "21:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "11:35",
+   "time": "11:45",
    "tag": ""
   },
   {
@@ -1370,16 +1222,16 @@
   },
   {
    "cinema": "thespace",
-   "film": "SALUTE!",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-30",
-   "time": "13:45",
+   "time": "20:55",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SALUTE!",
    "date": "2026-12-30",
-   "time": "14:30",
+   "time": "13:50",
    "tag": ""
   },
   {
@@ -1423,6 +1275,13 @@
    "date": "2026-12-30",
    "time": "13:30",
    "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Avengers: Doomsday",
+   "date": "2026-12-30",
+   "time": "14:10",
+   "tag": "VO"
   },
   {
    "cinema": "uci",
@@ -1475,13 +1334,6 @@
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-30",
-   "time": "22:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
    "time": "10:30",
@@ -1498,7 +1350,7 @@
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-30",
-   "time": "15:30",
+   "time": "14:20",
    "tag": ""
   },
   {
@@ -1556,6 +1408,13 @@
    "date": "2026-12-30",
    "time": "10:10",
    "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-30",
+   "time": "11:00",
+   "tag": ""
   },
   {
    "cinema": "uci",
@@ -1638,6 +1497,13 @@
    "cinema": "uci",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-30",
+   "time": "21:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2026-12-30",
    "time": "22:10",
    "tag": ""
   },
@@ -1703,6 +1569,33 @@
    "date": "2026-12-30",
    "time": "22:00",
    "tag": ""
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2026-12-31",
+   "time": "17:45",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2026-12-31",
+   "time": "15:45",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
   },
   {
    "cinema": "duegiardini",
@@ -2293,6 +2186,33 @@
    "date": "2027-01-01",
    "time": "21:00",
    "tag": ""
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-01",
+   "time": "18:45",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-01",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
   },
   {
    "cinema": "duegiardini",
@@ -3081,6 +3001,33 @@
    "time": "15:30",
    "tag": "",
    "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-02",
+   "time": "20:30",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
   },
   {
    "cinema": "duegiardini",
@@ -3897,6 +3844,51 @@
    "time": "18:00",
    "tag": "",
    "regia": "Gianni Zanasi"
+  },
+  {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-03",
+   "time": "17:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-03",
+   "time": "13:15",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "LA GABBIANELLA E IL GATTO",
+   "date": "2027-01-03",
+   "time": "11:30",
+   "tag": "",
+   "regia": "Enzo D’Alò",
+   "anno": 1998
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-03",
+   "time": "15:45",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-03",
+   "time": "20:30",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
   },
   {
    "cinema": "duegiardini",
@@ -4756,6 +4748,33 @@
    "regia": "Giovanni Veronesi"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-04",
+   "time": "20:30",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-04",
+   "time": "18:30",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
    "cinema": "duegiardini",
    "film": "BENTORNATI AL SUD",
    "date": "2027-01-04",
@@ -5508,6 +5527,33 @@
    "regia": "Gianni Zanasi"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-05",
+   "time": "18:00",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-05",
+   "time": "16:00",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-05",
+   "time": "21:00",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
    "cinema": "esedra",
    "film": "Il fuoco che ti porti dentro",
    "date": "2027-01-05",
@@ -6018,6 +6064,60 @@
    "regia": "Wolfgang Reitherman"
   },
   {
+   "cinema": "centrale",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-06",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Denis Villeneuve",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "I SWEAR – È PIÚ FORTE DI ME",
+   "date": "2027-01-06",
+   "time": "16:30",
+   "tag": "VO",
+   "regia": "Kirk Jones",
+   "anno": 2025
+  },
+  {
+   "cinema": "centrale",
+   "film": "IL CANTO SEGRETO",
+   "date": "2027-01-06",
+   "time": "11:30",
+   "tag": "ITA",
+   "regia": "Antoine Lanciaux",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "IL CANTO SEGRETO",
+   "date": "2027-01-06",
+   "time": "13:00",
+   "tag": "ITA",
+   "regia": "Antoine Lanciaux",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-06",
+   "time": "14:30",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
+   "cinema": "centrale",
+   "film": "THE DEBUT - LA GRANDE OCCASIONE",
+   "date": "2027-01-06",
+   "time": "20:45",
+   "tag": "VO",
+   "regia": "Jesse Eisenberg",
+   "anno": 2026
+  },
+  {
    "cinema": "esedra",
    "film": "Il fuoco che ti porti dentro",
    "date": "2027-01-06",
@@ -6245,12 +6345,220 @@
    "room": "1"
   },
   {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-06",
+   "time": "15:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-06",
+   "time": "17:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-06",
+   "time": "18:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-06",
+   "time": "20:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-06",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
    "cinema": "romano",
    "film": "SCHERZETTO",
    "date": "2027-01-06",
    "time": "11:00",
    "tag": "",
    "room": "2"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-07",
+   "time": "15:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-07",
+   "time": "17:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-07",
+   "time": "18:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-07",
+   "time": "20:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-07",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-08",
+   "time": "15:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-08",
+   "time": "17:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-08",
+   "time": "18:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-08",
+   "time": "20:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-08",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-09",
+   "time": "15:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-09",
+   "time": "17:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-09",
+   "time": "18:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-09",
+   "time": "20:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-09",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-10",
+   "time": "15:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-10",
+   "time": "18:40",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-10",
+   "time": "20:20",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "reposi",
+   "film": "VIETATO AI MINORATI",
+   "date": "2027-01-10",
+   "time": "22:00",
+   "tag": "",
+   "room": "3"
+  },
+  {
+   "cinema": "baretti",
+   "film": "FORÊT ROUGE",
+   "date": "2027-01-11",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Laurie Lassalle"
   },
   {
    "cinema": "baretti",
@@ -6310,7 +6618,7 @@
    "date": "2027-01-19",
    "time": "21:00",
    "tag": "",
-   "regia": "Enrico Maisto"
+   "regia": "Enrico Maisto che sarà presente in sala"
   },
   {
    "cinema": "baretti",
@@ -6334,6 +6642,14 @@
    "time": "18:00",
    "tag": "",
    "regia": "Enrico Maisto"
+  },
+  {
+   "cinema": "baretti",
+   "film": "FORÊT ROUGE",
+   "date": "2027-01-25",
+   "time": "21:15",
+   "tag": "VO",
+   "regia": "Laurie Lassalle"
   },
   {
    "cinema": "baretti",
@@ -6366,6 +6682,14 @@
    "time": "18:00",
    "tag": "VO",
    "regia": "Frédéric Farrucci"
+  },
+  {
+   "cinema": "baretti",
+   "film": "PARTIZANI",
+   "date": "2027-02-08",
+   "time": "21:15",
+   "tag": "",
+   "regia": "Eric Gobetti che sarà presente in sala"
   },
   {
    "cinema": "baretti",
@@ -6421,6 +6745,14 @@
    "date": "2027-02-21",
    "time": "11:00",
    "tag": ""
+  },
+  {
+   "cinema": "baretti",
+   "film": "ROMA ILLEGALE",
+   "date": "2027-02-22",
+   "time": "21:15",
+   "tag": "",
+   "regia": "Andrea Scarcella"
   },
   {
    "cinema": "baretti",
