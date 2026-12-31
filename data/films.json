@@ -766,21 +766,6 @@
   },
   "checked": "2026-12-29"
  },
- "il re dei re la piu grande storia mai raccontata": {
-  "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
-  "url": "https://it.wikipedia.org/wiki/La_pi%C3%B9_grande_storia_mai_raccontata",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/8/8f/GrandeStoriaRaccontata.PNG/250px-GrandeStoriaRaccontata.PNG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "George Stevens",
-  "tmdb": null,
-  "t": true,
-  "v": 7,
-  "why": "TMDB scartato id 1181107 (2025): anno 2025 != 1965",
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-12-01"
- },
  "ritorno a buenos aires": {
   "title": "Ritorno a Buenos Aires",
   "url": "https://it.wikipedia.org/wiki/Ritorno_a_Buenos_Aires",

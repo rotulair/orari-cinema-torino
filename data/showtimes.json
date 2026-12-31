@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:55:00+01:00",
+ "generated_at": "2026-12-31T17:33:35+01:00",
  "today": "2026-12-31",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:09+01:00"
+    "fetched_at": "2026-12-31T17:32:44+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 36464 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:13+01:00"
+    "fetched_at": "2026-12-31T17:32:46+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 128,
+    "n": 123,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:15+01:00"
+    "fetched_at": "2026-12-31T17:32:49+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 36,
+    "n": 28,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:18+01:00"
+    "fetched_at": "2026-12-31T17:32:52+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 38,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:20+01:00"
+    "fetched_at": "2026-12-31T17:32:54+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 48,
+    "n": 45,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:23+01:00"
+    "fetched_at": "2026-12-31T17:32:57+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 46,
+    "n": 44,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:24+01:00"
+    "fetched_at": "2026-12-31T17:32:59+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 53,
+    "n": 50,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:26+01:00"
+    "fetched_at": "2026-12-31T17:33:00+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 94,
+    "n": 90,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:27+01:00"
+    "fetched_at": "2026-12-31T17:33:02+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:31+01:00"
+    "fetched_at": "2026-12-31T17:33:05+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 63171 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:36+01:00"
+    "fetched_at": "2026-12-31T17:33:10+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:38+01:00"
+    "fetched_at": "2026-12-31T17:33:11+01:00"
    }
   },
   {
@@ -189,12 +189,12 @@
    "site": "https://www.circuitograntorino.com/",
    "info_url": null,
    "status": {
-    "ok": true,
-    "n": 18,
-    "source": "Sito ufficiale (PDF)",
-    "error": null,
+    "ok": false,
+    "n": 0,
+    "source": null,
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Cinema Classico Torino - Movieplayer.it', 219086 caratteri)",
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:43+01:00"
+    "fetched_at": "2026-12-31T17:33:19+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:47+01:00"
+    "fetched_at": "2026-12-31T17:33:22+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 38,
+    "n": 36,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:48+01:00"
+    "fetched_at": "2026-12-31T17:33:24+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:51+01:00"
+    "fetched_at": "2026-12-31T17:33:27+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:55+01:00"
+    "fetched_at": "2026-12-31T17:33:31+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2026-12-31T07:54:59+01:00"
+    "fetched_at": "2026-12-31T17:33:35+01:00"
    }
   }
  ],
@@ -305,13 +305,6 @@
    "cinema": "duegiardini",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "15:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
    "time": "17:20",
    "tag": "Ombrerosse"
   },
@@ -321,13 +314,6 @@
    "date": "2026-12-31",
    "time": "19:20",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -347,22 +333,8 @@
    "cinema": "eliseo",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "16:00",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-31",
    "time": "18:45",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "Blu"
   },
   {
    "cinema": "eliseo",
@@ -377,13 +349,6 @@
    "date": "2026-12-31",
    "time": "19:20",
    "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -419,7 +384,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "15:30",
    "tag": "",
@@ -428,7 +393,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": "",
@@ -520,15 +485,9 @@
    "cinema": "marx",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "tag": "Groucho"
+   "time": "18:10",
+   "tag": "VO",
+   "hall": "Chico"
   },
   {
    "cinema": "marx",
@@ -536,13 +495,6 @@
    "date": "2026-12-31",
    "time": "18:40",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -626,14 +578,6 @@
    "cinema": "nazionale",
    "film": "I SWEAR – È PIÚ FORTE DI ME",
    "date": "2026-12-31",
-   "time": "16:00",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2026-12-31",
    "time": "18:20",
    "tag": "",
    "room": "2"
@@ -650,14 +594,6 @@
    "cinema": "nazionale",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "15:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-31",
    "time": "18:40",
    "tag": "",
    "room": "3"
@@ -666,25 +602,9 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2026-12-31",
    "time": "17:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "WILD HORSE NINE",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "tag": "",
-   "room": "4"
   },
   {
    "cinema": "nazionale",
@@ -704,27 +624,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -747,14 +651,6 @@
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-31",
    "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-31",
-   "time": "15:25",
    "tag": "",
    "room": "5"
   },
@@ -770,25 +666,9 @@
    "cinema": "reposi",
    "film": "ROCKY SONO IO",
    "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "ROCKY SONO IO",
-   "date": "2026-12-31",
    "time": "19:50",
    "tag": "",
    "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "reposi",
@@ -810,25 +690,9 @@
    "cinema": "romano",
    "film": "FJORD",
    "date": "2026-12-31",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2026-12-31",
    "time": "18:35",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
   },
   {
    "cinema": "romano",
@@ -850,14 +714,6 @@
    "cinema": "romano",
    "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
    "date": "2026-12-31",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2026-12-31",
    "time": "17:20",
    "tag": "",
    "room": "3"
@@ -872,121 +728,93 @@
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "11:00",
+   "time": "11:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "12:00",
+   "time": "13:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "13:50",
+   "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "15:00",
+   "time": "16:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "11:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
+   "time": "13:40",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
    "time": "16:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
    "time": "17:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "Avengers: Doomsday",
+   "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "18:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-31",
-   "time": "22:20",
+   "time": "18:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "13:35",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "15:15",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "16:20",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "17:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "19:40",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2026-12-31",
-   "time": "20:35",
+   "time": "19:50",
    "tag": ""
   },
   {
@@ -1000,208 +828,159 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "23:10",
+   "time": "23:25",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
-   "time": "11:50",
+   "time": "12:45",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
-   "time": "17:35",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "DUNE PARTE TRE",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Hexe: Il regno delle streghe",
-   "date": "2026-12-31",
-   "time": "11:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "Il Re dei Re. La più grande storia mai raccontata",
-   "date": "2026-12-31",
-   "time": "11:10",
+   "time": "22:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "11:00",
+   "time": "11:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "14:00",
+   "time": "14:55",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "15:30",
+   "time": "16:10",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "17:00",
+   "time": "18:20",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "18:30",
+   "time": "19:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "21:30",
+   "time": "21:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-31",
-   "time": "11:45",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-31",
-   "time": "14:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2026-12-31",
-   "time": "20:55",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "13:50",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "SALUTE!",
+   "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
    "time": "22:30",
    "tag": ""
   },
   {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "cinema": "thespace",
+   "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "09:40",
+   "time": "12:35",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "NELLA GIOIA E NEL DOLORE",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "12:25",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "SALUTE!",
+   "date": "2026-12-31",
+   "time": "15:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "10:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "11:30",
+   "time": "10:40",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "13:30",
+   "time": "14:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "14:10",
+   "time": "15:00",
    "tag": "VO"
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "15:00",
+   "time": "17:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-31",
-   "time": "17:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "18:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
-   "time": "20:10",
-   "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "Avengers: Doomsday",
-   "date": "2026-12-31",
-   "time": "21:20",
+   "time": "20:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2026-12-31",
    "time": "22:20",
    "tag": ""
@@ -1217,6 +996,13 @@
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
+   "time": "11:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2026-12-31",
    "time": "13:20",
    "tag": ""
   },
@@ -1224,42 +1010,42 @@
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "14:20",
+   "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "16:30",
+   "time": "16:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "17:10",
+   "time": "17:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "18:50",
+   "time": "19:00",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "20:00",
+   "time": "20:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "21:30",
+   "time": "21:45",
    "tag": ""
   },
   {
@@ -1273,63 +1059,49 @@
    "cinema": "uci",
    "film": "BENTORNATI AL SUD",
    "date": "2026-12-31",
-   "time": "23:30",
+   "time": "23:15",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
-   "time": "10:10",
+   "time": "11:10",
    "tag": "VO"
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE PARTE TRE",
-   "date": "2026-12-31",
-   "time": "11:00",
-   "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
    "time": "14:40",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "DUNE PARTE TRE",
-   "date": "2026-12-31",
-   "time": "15:20",
    "tag": "VO"
   },
   {
    "cinema": "uci",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
-   "time": "18:20",
+   "time": "17:40",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "DUNE PARTE TRE",
    "date": "2026-12-31",
-   "time": "21:50",
+   "time": "22:15",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-31",
-   "time": "11:15",
+   "time": "10:10",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "Hexe: Il regno delle streghe",
    "date": "2026-12-31",
-   "time": "13:10",
+   "time": "13:00",
    "tag": ""
   },
   {
@@ -1350,14 +1122,14 @@
    "cinema": "uci",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "17:00",
+   "time": "16:00",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "18:00",
+   "time": "17:00",
    "tag": ""
   },
   {
@@ -1371,13 +1143,6 @@
    "cinema": "uci",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2026-12-31",
-   "time": "21:00",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2026-12-31",
    "time": "22:10",
    "tag": ""
   },
@@ -1385,63 +1150,42 @@
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "10:40",
+   "time": "09:50",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "14:30",
+   "time": "14:15",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "17:45",
+   "time": "19:30",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2026-12-31",
-   "time": "20:50",
+   "time": "20:40",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SALUTE!",
    "date": "2026-12-31",
-   "time": "10:15",
+   "time": "09:40",
    "tag": ""
   },
   {
    "cinema": "uci",
    "film": "SALUTE!",
    "date": "2026-12-31",
-   "time": "14:05",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "16:50",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "19:20",
-   "tag": ""
-  },
-  {
-   "cinema": "uci",
-   "film": "SALUTE!",
-   "date": "2026-12-31",
-   "time": "22:00",
+   "time": "16:30",
    "tag": ""
   },
   {
@@ -1645,7 +1389,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "15:15",
    "tag": "",
@@ -1654,7 +1398,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "18:15",
    "tag": "",
@@ -1663,7 +1407,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "21:15",
    "tag": "",
@@ -2020,7 +1764,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "15:30",
    "tag": "",
@@ -2028,7 +1772,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "18:30",
    "tag": "",
@@ -2036,7 +1780,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-01",
    "time": "21:30",
    "tag": "",
@@ -2481,7 +2225,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "15:15",
    "tag": "",
@@ -2490,7 +2234,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "18:15",
    "tag": "",
@@ -2499,7 +2243,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "21:15",
    "tag": "",
@@ -2856,7 +2600,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "15:30",
    "tag": "",
@@ -2864,7 +2608,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "18:30",
    "tag": "",
@@ -2872,7 +2616,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-02",
    "time": "21:30",
    "tag": "",
@@ -3342,7 +3086,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "15:15",
    "tag": "",
@@ -3351,7 +3095,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "18:15",
    "tag": "",
@@ -3360,7 +3104,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "21:15",
    "tag": "",
@@ -3402,15 +3146,6 @@
    "tag": "",
    "room": "5",
    "regia": "Jake Kasdan"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-03",
-   "time": "14:50",
-   "tag": "",
-   "room": "4",
-   "regia": "Ferzan Ozpetek"
   },
   {
    "cinema": "ideal",
@@ -3465,6 +3200,15 @@
    "tag": "",
    "room": "4",
    "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-03",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Robert Eggers"
   },
   {
    "cinema": "ideal",
@@ -3781,7 +3525,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "15:30",
    "tag": "",
@@ -3789,7 +3533,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "18:30",
    "tag": "",
@@ -3797,7 +3541,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-03",
    "time": "21:30",
    "tag": "",
@@ -4177,7 +3921,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "15:15",
    "tag": "",
@@ -4186,7 +3930,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "18:15",
    "tag": "",
@@ -4195,7 +3939,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "21:15",
    "tag": "",
@@ -4237,15 +3981,6 @@
    "tag": "",
    "room": "5",
    "regia": "Jake Kasdan"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-04",
-   "time": "14:50",
-   "tag": "",
-   "room": "4",
-   "regia": "Ferzan Ozpetek"
   },
   {
    "cinema": "ideal",
@@ -4300,6 +4035,15 @@
    "tag": "",
    "room": "4",
    "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-04",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Robert Eggers"
   },
   {
    "cinema": "ideal",
@@ -4552,7 +4296,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "15:30",
    "tag": "",
@@ -4560,7 +4304,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "18:30",
    "tag": "",
@@ -4568,7 +4312,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-04",
    "time": "21:30",
    "tag": "",
@@ -4858,7 +4602,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "15:15",
    "tag": "",
@@ -4867,7 +4611,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "18:15",
    "tag": "",
@@ -4876,7 +4620,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "21:15",
    "tag": "",
@@ -4918,15 +4662,6 @@
    "tag": "",
    "room": "5",
    "regia": "Jake Kasdan"
-  },
-  {
-   "cinema": "ideal",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-05",
-   "time": "14:50",
-   "tag": "",
-   "room": "4",
-   "regia": "Ferzan Ozpetek"
   },
   {
    "cinema": "ideal",
@@ -4981,6 +4716,15 @@
    "tag": "",
    "room": "4",
    "regia": "Riccardo Milani"
+  },
+  {
+   "cinema": "ideal",
+   "film": "WERWULF - V.M. 14",
+   "date": "2027-01-05",
+   "time": "15:00",
+   "tag": "",
+   "room": "4",
+   "regia": "Robert Eggers"
   },
   {
    "cinema": "ideal",
@@ -5178,7 +4922,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "15:30",
    "tag": "",
@@ -5186,7 +4930,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "18:30",
    "tag": "",
@@ -5194,7 +4938,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "Avengers: Doomsday",
+   "film": "AVENGERS - DOOMSDAY",
    "date": "2027-01-05",
    "time": "21:30",
    "tag": "",
