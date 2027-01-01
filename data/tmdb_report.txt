@@ -1,9 +1,11 @@
-Report TMDB del 2026-12-31: 59 film con dati TMDB, 10 senza.
+Report TMDB del 2027-01-01: 60 film con dati TMDB, 12 senza.
 
 - ALICE NEL PAESE DEI COLONI  [regia dichiarata: Yanis Mhamdi; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - CATTIVI MAESTRI  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1359890 (2024): nessun riscontro e uscita 2024 non recente
+- DUNE  [regia dichiarata: -; anno: -; Wikipedia: si]
+    motivo: TMDB scartato id 841 (1984): anno 1984 != 2020; TMDB scartato id 320003 (2015): titolo diverso (somiglianza 0.32: 'Journal d'une femme de chambre' / 'Journal d'une femme de chambre'); TMDB scartato id 582887 (2019): titolo diverso (somiglianza 0.25: 'I migliori anni della nostra vita' / 'Les plus belles années d'une vie'); TMDB scartato id 744738 (2020): titolo diverso (somiglianza 0.51: 'Dune Drifter' / 'Dune Drifter'); TMDB scartato id 683405 (2020): titolo diverso (somiglianza 0.24: 'Chine : chronique d'une quarantaine' / 'Chine : chronique d'une quarantaine')
 - Durata:  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 1420828 (1974): titolo diverso (somiglianza 0.69: 'Durata zilei' / 'Durata zilei'); TMDB scartato id 1591054 (2017): titolo diverso (somiglianza 0.30: 'Canto alla durata: Omaggio a Peter Handke' / 'Canto alla durata: Omaggio a Peter Handke'); TMDB scartato id 978495 (2017): titolo diverso (somiglianza 0.30: 'Fragmente de scurta durata cu surori' / 'Fragmente de scurta durata cu surori'); TMDB scartato id 1461425 (None): nessun riscontro e uscita ? non recente
 - EAT THE NIGHT  [regia dichiarata: Jonathan Vinel e Caroline Poggi; anno: -; Wikipedia: no]
@@ -12,6 +14,8 @@ Report TMDB del 2026-12-31: 59 film con dati TMDB, 10 senza.
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 131669 (2012): titolo diverso (somiglianza 0.46: 'Gojira: The Flesh Alive' / 'Gojira: The Flesh Alive'); TMDB scartato id 558271 (2016): titolo diverso (somiglianza 0.69: 'Gojira - Magma' / 'Gojira - Magma'); TMDB scartato id 765933 (2020): titolo diverso (somiglianza 0.48: 'Gojira - Hellfest 2019' / 'Gojira - Hellfest 2019'); TMDB scartato id 706969 (2020): titolo diverso (somiglianza 0.44: 'Gojira - Live at Red Rocks' / 'Gojira - Live at Red Rocks'); TMDB scartato id 1669088 (None): titolo diverso (somiglianza 0.53: 'Gojira: sur la route' / 'Gojira: sur la route')
 - IO E IL SECCO  [regia dichiarata: Gianluca Fantoni; anno: -; Wikipedia: no]
     motivo: wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1195027 (2024): regista Gianluca Santoni != 'Gianluca Fantoni'
+- Ita)  [regia dichiarata: -; anno: -; Wikipedia: no]
+    motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 435692 (2017): titolo diverso (somiglianza 0.58: 'Lolz-ita' / 'Lolz-ita'); TMDB scartato id 1585337 (2025): titolo diverso (somiglianza 0.44: 'Rangsot Ita' / 'Rangsot Ita'); TMDB scartato id 1151368 (2021): titolo diverso (somiglianza 0.27: 'ITA I Tipici Anormali' / 'ITA I Tipici Anormali'); TMDB scartato id 565802 (2016): titolo diverso (somiglianza 0.35: 'Fábula de Vó Ita' / 'Fábula de Vó Ita'); TMDB scartato id 1755878 (2024): nessun riscontro e uscita 2024 non recente
 - JOU, SCIALPINISMO NEI PICOS DE EUROPA  [regia dichiarata: -; anno: -; Wikipedia: no]
     motivo: Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB: la ricerca non ha restituito nessun film
 - MATCH MADE IN HEAVEN  [regia dichiarata: -; anno: -; Wikipedia: no]

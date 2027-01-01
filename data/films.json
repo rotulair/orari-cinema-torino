@@ -143,7 +143,7 @@
    "regia": null,
    "anno": null
   },
-  "checked": "2026-12-25"
+  "checked": "2027-01-01"
  },
  "fjord": {
   "title": "FJORD",
@@ -311,45 +311,6 @@
    "anno": null
   },
   "checked": "2026-12-08"
- },
- "a spasso con i dinosauri": {
-  "title": "A spasso con i dinosauri",
-  "url": "https://it.wikipedia.org/wiki/A_spasso_con_i_dinosauri",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/fc/Patchi_contro_Gorgon.jpg/250px-Patchi_contro_Gorgon.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Neil Nightingale e Barry Cook",
-  "tmdb": {
-   "id": 77951,
-   "title": "A spasso con i dinosauri",
-   "url": "https://www.themoviedb.org/movie/77951?language=it-IT",
-   "poster_path": "/feUDRYP1JIij233occQz402VEgy.jpg",
-   "runtime": 87,
-   "director": "Neil Nightingale, Barry Cook",
-   "year": 2013,
-   "overview": "Patchi è un cucciolo di dinosauro erbivoro, gracile e pacifico, suo padre è il capo del branco e il suo fratello maggiore e spaccone è predestinato a seguirne le orme. I due si ritroveranno però ben presto orfani in una foresta incendiata attraversata durante la migrazione. Patchi non dovrà solo crescere in fretta ma anche prendere coscienza del fatto che per essere la guida del branco non è necessario solo battere fisicamente gli avversari ma anche essere in grado di assumersi le responsabilità delle decisioni più difficili.",
-   "genres": [
-    "Animazione",
-    "Famiglia",
-    "Avventura"
-   ],
-   "cast": [
-    "Karl Urban",
-    "Charlie Rowe",
-    "Angourie Rice",
-    "Justin Long",
-    "John Leguizamo",
-    "Tiya Sircar"
-   ],
-   "original_title": "Walking with Dinosaurs",
-   "release_date": "2013-12-18"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-11-24"
  },
  "dinosauri": {
   "title": "Dinosauri",
@@ -569,21 +530,6 @@
   },
   "checked": "2026-12-22"
  },
- "sugar": {
-  "title": "SUGAR",
-  "url": null,
-  "poster": null,
-  "director": null,
-  "tmdb": null,
-  "t": true,
-  "v": 7,
-  "why": "wikipedia scartata: regista diverso da quello del cinema; TMDB scartato id 1710886 (2026): titolo diverso (somiglianza 0.65: 'Sugar Mommy' / 'Sugar Mommy'); TMDB scartato id 1815447 (2026): titolo diverso (somiglianza 0.48: 'My Son’s Sugar Mama' / 'My Son’s Sugar Mama'); TMDB scartato id 1101401 (2024): titolo diverso (somiglianza 0.69: 'Sugar Baby' / 'Sugar Baby'); TMDB scartato id 1627985 (2026): titolo diverso (somiglianza 0.27: 'Sugar & Vice: A Hannah Swensen Mystery' / 'Sugar & Vice: A Hannah Swensen Mystery'); TMDB scartato id 1484708 (2026): titolo diverso (somiglianza 0.65: 'Sugar Beach' / 'Sugar Beach')",
-  "ref": {
-   "regia": "Amira Duynhouwer",
-   "anno": 2026
-  },
-  "checked": "2026-12-02"
- },
  "la furia": {
   "title": "LA FURIA",
   "url": null,
@@ -612,7 +558,7 @@
    "regia": "Yanis Mhamdi",
    "anno": null
   },
-  "checked": "2026-12-25"
+  "checked": "2027-01-01"
  },
  "radio praga le onde della liberta": {
   "title": "RADIO PRAGA – LE ONDE DELLA LIBERTA’",
@@ -766,43 +712,6 @@
   },
   "checked": "2026-12-29"
  },
- "ritorno a buenos aires": {
-  "title": "Ritorno a Buenos Aires",
-  "url": "https://it.wikipedia.org/wiki/Ritorno_a_Buenos_Aires",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/6/6e/Ritorno_a_Buenos_Aires.png/250px-Ritorno_a_Buenos_Aires.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Marco Bechis",
-  "tmdb": {
-   "id": 1597199,
-   "title": "Ritorno a Buenos Aires",
-   "url": "https://www.themoviedb.org/movie/1597199?language=it-IT",
-   "poster_path": "/42yQnX3vuZkxSo44KmL051xCTKN.jpg",
-   "runtime": 104,
-   "director": "Marco Bechis",
-   "year": 2026,
-   "overview": "Il film segue Mariano Guerra, chiamato a tornare in Argentina per testimoniare nel processo contro i militari che lo sequestrarono e torturarono durante la dittatura militare, la stessa che nel 1978 organizzò i Mondiali di calcio mentre il paese era attraversato dalla repressione clandestina.  Il film non racconta il ritorno di un eroe in cerca di rivalsa, ma il percorso di un uomo che porta dentro di sé la propria zona d’ombra: piegato dalla tortura, parlò denunciando i suoi compagni.",
-   "genres": [
-    "Dramma"
-   ],
-   "cast": [
-    "Adriano Giannini",
-    "Paula Cohen",
-    "Ana Celentano",
-    "Vero Geréz",
-    "Olivia Nuss",
-    "Adrián Fondari"
-   ],
-   "original_title": "Ritorno a Buenos Aires",
-   "release_date": "2026-09-11"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-12-02"
- },
  "spezie e bugie": {
   "title": "Spezie e bugie",
   "url": null,
@@ -817,120 +726,6 @@
    "anno": null
   },
   "checked": "2026-12-09"
- },
- "l ultima missione project hail mary": {
-  "title": "L'ULTIMA MISSIONE: PROJECT HAIL MARY",
-  "url": "https://it.wikipedia.org/wiki/L%27ultima_missione:_Project_Hail_Mary",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/f/f0/Project_Hail_Mary.jpg/250px-Project_Hail_Mary.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Phil Lord e Christopher Miller",
-  "tmdb": {
-   "id": 687163,
-   "title": "L'ultima missione: Project Hail Mary",
-   "url": "https://www.themoviedb.org/movie/687163?language=it-IT",
-   "poster_path": "/gPC1X3mwqwX50Ye3qwwPt7iW3Ma.jpg",
-   "runtime": 156,
-   "director": "Phil Lord, Christopher Miller",
-   "year": 2026,
-   "overview": "L’insegnante di scienze Ryland Grace si sveglia su un’astronave lontano anni luce da casa senza alcun ricordo di chi sia o di come sia arrivato lì. Con il riaffiorare della sua memoria, torna alla luce lo scopo della sua missione: risolvere l’enigma della misteriosa sostanza che sta causando il collasso del Sole. Dovrà fare affidamento sulle sue conoscenze scientifiche e sulle sue capacità di pensare fuori dagli schemi per salvare dall’estinzione la vita sulla Terra, mentre un'inaspettata amicizia gli farà capire che non è solo in questa impresa.",
-   "genres": [
-    "Fantascienza",
-    "Avventura"
-   ],
-   "cast": [
-    "Ryan Gosling",
-    "Sandra Hüller",
-    "James Ortiz",
-    "Lionel Boyce",
-    "Milana Vayntrub",
-    "Ken Leung"
-   ],
-   "original_title": "Project Hail Mary",
-   "release_date": "2026-03-15"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-12-02"
- },
- "buddy v m 14": {
-  "title": "BUDDY - V.M. 14",
-  "url": null,
-  "poster": null,
-  "director": null,
-  "tmdb": {
-   "id": 1514026,
-   "title": "Buddy",
-   "url": "https://www.themoviedb.org/movie/1514026?language=it-IT",
-   "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-   "runtime": 96,
-   "director": "Casper Kelly",
-   "year": 2026,
-   "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
-   "genres": [
-    "Horror",
-    "Commedia",
-    "Fantasy"
-   ],
-   "cast": [
-    "Keegan-Michael Key",
-    "Delaney Quinn",
-    "Tristan Borders",
-    "Madison Skyy Polan",
-    "Caleb Williams",
-    "Cristin Milioti"
-   ],
-   "original_title": "Buddy",
-   "release_date": "2026-08-27"
-  },
-  "t": true,
-  "v": 7,
-  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; ricerca anche tra i film di Casper Kelly; TMDB scartato id 1373445 (2025): titolo diverso (somiglianza 0.35: 'V/H/S/Halloween' / 'V/H/S/Halloween'); TMDB scartato id 301566 (2014): titolo diverso (somiglianza 0.15: 'Too Many Cooks' / 'Too Many Cooks')",
-  "ref": {
-   "regia": "Casper Kelly",
-   "anno": 2026
-  },
-  "checked": "2026-12-02"
- },
- "butterfly jam": {
-  "title": "BUTTERFLY JAM",
-  "url": "https://it.wikipedia.org/wiki/Butterfly_Jam",
-  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/93/Butterfly_Jam_%28film%29.png/250px-Butterfly_Jam_%28film%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "director": "Kantemir Balagov, al suo esordio in un film in lingua inglese",
-  "tmdb": {
-   "id": 920647,
-   "title": "Butterfly Jam",
-   "url": "https://www.themoviedb.org/movie/920647?language=it-IT",
-   "poster_path": "/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
-   "runtime": 102,
-   "director": "Кантемир Балагов",
-   "year": 2026,
-   "overview": null,
-   "genres": [
-    "Dramma"
-   ],
-   "cast": [
-    "Talha Akdogan",
-    "Barry Keoghan",
-    "Riley Keough",
-    "Harry Melling",
-    "Jaliyah Richards",
-    "Monica Bellucci"
-   ],
-   "original_title": "Butterfly Jam",
-   "release_date": "2026-10-07"
-  },
-  "t": true,
-  "v": 7,
-  "why": null,
-  "ref": {
-   "regia": null,
-   "anno": null
-  },
-  "checked": "2026-12-02"
  },
  "la gabbianella e il gatto": {
   "title": "LA GABBIANELLA E IL GATTO",
@@ -2889,7 +2684,7 @@
    "regia": "Gianluca Fantoni",
    "anno": null
   },
-  "checked": "2026-12-25"
+  "checked": "2027-01-01"
  },
  "jumanji open world": {
   "title": "JUMANJI: OPEN WORLD",
@@ -4124,5 +3919,95 @@
    "anno": null
   },
   "checked": "2026-12-30"
+ },
+ "club kid": {
+  "title": "CLUB KID",
+  "url": "https://it.wikipedia.org/wiki/Club_Kid",
+  "poster": null,
+  "director": "Jordan Firstman, al suo debutto alla regia di un lungometraggio",
+  "tmdb": {
+   "id": 1585239,
+   "title": "Club Kid",
+   "url": "https://www.themoviedb.org/movie/1585239?language=it-IT",
+   "poster_path": "/vsO8WCvIbuurrhGJyNQ7VApArOz.jpg",
+   "runtime": 122,
+   "director": "Jordan Firstman",
+   "year": 2026,
+   "overview": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e",
+   "genres": [
+    "Dramma",
+    "Commedia"
+   ],
+   "cast": [
+    "Jordan Firstman",
+    "Reggie Absolom",
+    "Cara Delevingne",
+    "Diego Calva",
+    "Kirby Howell-Baptiste",
+    "Colleen Camp"
+   ],
+   "original_title": "Club Kid",
+   "release_date": "2026-11-04"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2027-01-01"
+ },
+ "l essere amato": {
+  "title": "L'ESSERE AMATO (EL SER QUERIDO)",
+  "url": "https://it.wikipedia.org/wiki/L%27essere_amato",
+  "poster": "https://thumb.wikimedia.org/wikipedia/it/thumb/0/0b/El_ser_querido.jpg/250px-El_ser_querido.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "director": "Rodrigo Sorogoyen",
+  "tmdb": {
+   "id": 1074074,
+   "title": "L'essere amato",
+   "url": "https://www.themoviedb.org/movie/1074074?language=it-IT",
+   "poster_path": "/aV3dZ2xlUoGHT0N6a47ZZOACZmv.jpg",
+   "runtime": 136,
+   "director": "Rodrigo Sorogoyen",
+   "year": 2026,
+   "overview": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi. Per il suo nuovo e ambizioso progetto, decide di offrire a sua figlia Emilia un ruolo, con il pretesto di rilanciare la sua carriera di attrice ormai in stallo.",
+   "genres": [
+    "Dramma"
+   ],
+   "cast": [
+    "Javier Bardem",
+    "Victoria Luengo",
+    "Melina Matthews",
+    "Malena Villa",
+    "Mourad Ouani",
+    "Pepa Gracia"
+   ],
+   "original_title": "El ser querido",
+   "release_date": "2026-05-16"
+  },
+  "t": true,
+  "v": 7,
+  "why": null,
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2027-01-01"
+ },
+ "ita": {
+  "title": "Ita)",
+  "url": null,
+  "poster": null,
+  "director": null,
+  "tmdb": null,
+  "t": true,
+  "v": 7,
+  "why": "Wikipedia: nessuna pagina che sia un film con questo titolo; TMDB scartato id 435692 (2017): titolo diverso (somiglianza 0.58: 'Lolz-ita' / 'Lolz-ita'); TMDB scartato id 1585337 (2025): titolo diverso (somiglianza 0.44: 'Rangsot Ita' / 'Rangsot Ita'); TMDB scartato id 1151368 (2021): titolo diverso (somiglianza 0.27: 'ITA I Tipici Anormali' / 'ITA I Tipici Anormali'); TMDB scartato id 565802 (2016): titolo diverso (somiglianza 0.35: 'Fábula de Vó Ita' / 'Fábula de Vó Ita'); TMDB scartato id 1755878 (2024): nessun riscontro e uscita 2024 non recente",
+  "ref": {
+   "regia": null,
+   "anno": null
+  },
+  "checked": "2027-01-01"
  }
 }
