@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:59:12+01:00",
+ "generated_at": "2027-01-01T23:22:15+01:00",
  "today": "2027-01-01",
  "cinemas": [
   {
@@ -14,7 +14,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:24+01:00"
+    "fetched_at": "2027-01-01T23:21:31+01:00"
    }
   },
   {
@@ -29,7 +29,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 34854 caratteri)",
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:26+01:00"
+    "fetched_at": "2027-01-01T23:21:34+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 115,
+    "n": 97,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:29+01:00"
+    "fetched_at": "2027-01-01T23:21:36+01:00"
    }
   },
   {
@@ -59,7 +59,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:31+01:00"
+    "fetched_at": "2027-01-01T23:21:38+01:00"
    }
   },
   {
@@ -74,7 +74,7 @@
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:34+01:00"
+    "fetched_at": "2027-01-01T23:21:41+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 40,
+    "n": 29,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:36+01:00"
+    "fetched_at": "2027-01-01T23:21:43+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 40,
+    "n": 30,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:38+01:00"
+    "fetched_at": "2027-01-01T23:21:44+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 45,
+    "n": 34,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:39+01:00"
+    "fetched_at": "2027-01-01T23:21:46+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 82,
+    "n": 69,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:41+01:00"
+    "fetched_at": "2027-01-01T23:21:47+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:44+01:00"
+    "fetched_at": "2027-01-01T23:21:50+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 59547 caratteri)",
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:48+01:00"
+    "fetched_at": "2027-01-01T23:21:53+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:50+01:00"
+    "fetched_at": "2027-01-01T23:21:55+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Cinema Classico Torino - Movieplayer.it', 218284 caratteri)",
     "stale": false,
-    "fetched_at": "2027-01-01T13:58:56+01:00"
+    "fetched_at": "2027-01-01T23:22:01+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:59:00+01:00"
+    "fetched_at": "2027-01-01T23:22:04+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 32,
+    "n": 24,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:59:01+01:00"
+    "fetched_at": "2027-01-01T23:22:05+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:59:04+01:00"
+    "fetched_at": "2027-01-01T23:22:08+01:00"
    }
   },
   {
@@ -254,7 +254,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:59:07+01:00"
+    "fetched_at": "2027-01-01T23:22:11+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-01T13:59:11+01:00"
+    "fetched_at": "2027-01-01T23:22:15+01:00"
    }
   }
  ],
@@ -321,139 +321,6 @@
    "tag": "VO",
    "regia": "Jesse Eisenberg",
    "anno": 2026
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "15:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "17:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "19:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "21:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "17:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "Nirvana"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "16:00",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "18:45",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "21:15",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "17:25",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "19:20",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "17:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "tag": "Rosso"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "Rosso"
   },
   {
    "cinema": "greenwich",
@@ -722,77 +589,6 @@
    "regia": "Robert Eggers"
   },
   {
-   "cinema": "marx",
-   "film": "DUNE PARTE TRE",
-   "date": "2027-01-01",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE PARTE TRE",
-   "date": "2027-01-01",
-   "time": "18:10",
-   "tag": "VO",
-   "hall": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE PARTE TRE",
-   "date": "2027-01-01",
-   "time": "21:00",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "16:00",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "18:40",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "21:15",
-   "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "17:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "tag": "Harpo"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "Harpo"
-  },
-  {
    "cinema": "massimo",
    "film": "Dinosauri",
    "date": "2027-01-01",
@@ -839,342 +635,6 @@
    "time": "20:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2027-01-01",
-   "time": "16:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2027-01-01",
-   "time": "18:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "I SWEAR – È PIÚ FORTE DI ME",
-   "date": "2027-01-01",
-   "time": "20:45",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "15:45",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "18:40",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "21:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "THE DEBUT - LA GRANDE OCCASIONE",
-   "date": "2027-01-01",
-   "time": "16:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "THE DEBUT - LA GRANDE OCCASIONE",
-   "date": "2027-01-01",
-   "time": "18:40",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "THE DEBUT - LA GRANDE OCCASIONE",
-   "date": "2027-01-01",
-   "time": "21:00",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
-   "date": "2027-01-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2027-01-01",
-   "time": "18:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "19:50",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-01",
-   "time": "22:00",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2027-01-01",
-   "time": "15:25",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2027-01-01",
-   "time": "22:00",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "18:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "NELLA GIOIA E NEL DOLORE",
-   "date": "2027-01-01",
-   "time": "21:15",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "ROCKY SONO IO",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "ROCKY SONO IO",
-   "date": "2027-01-01",
-   "time": "19:40",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "ROCKY SONO IO",
-   "date": "2027-01-01",
-   "time": "21:50",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "15:35",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "17:40",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "19:45",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2027-01-01",
-   "time": "15:45",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2027-01-01",
-   "time": "18:35",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "FJORD",
-   "date": "2027-01-01",
-   "time": "21:15",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "17:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2027-01-01",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "WILD HORSE NINE",
-   "date": "2027-01-01",
-   "time": "17:20",
-   "tag": "",
-   "room": "3"
-  },
-  {
-   "cinema": "romano",
-   "film": "WILD HORSE NINE",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "thespace",
@@ -1933,9 +1393,9 @@
    "cinema": "ideal",
    "film": "ROCKY SONO IO",
    "date": "2027-01-02",
-   "time": "19:00",
+   "time": "19:16",
    "tag": "",
-   "room": "2",
+   "room": "5",
    "regia": "Peter Farrelly"
   },
   {
@@ -1971,7 +1431,7 @@
    "date": "2027-01-02",
    "time": "19:15",
    "tag": "",
-   "room": "5",
+   "room": "2",
    "regia": "Robert Eggers"
   },
   {
@@ -2862,7 +2322,7 @@
    "cinema": "ideal",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-03",
-   "time": "21:30",
+   "time": "21:40",
    "tag": "",
    "room": "5",
    "regia": "Jake Kasdan"
@@ -2889,9 +2349,9 @@
    "cinema": "ideal",
    "film": "ROCKY SONO IO",
    "date": "2027-01-03",
-   "time": "19:00",
+   "time": "19:15",
    "tag": "",
-   "room": "2",
+   "room": "5",
    "regia": "Peter Farrelly"
   },
   {
@@ -2936,7 +2396,7 @@
    "date": "2027-01-03",
    "time": "19:15",
    "tag": "",
-   "room": "5",
+   "room": "2",
    "regia": "Robert Eggers"
   },
   {
@@ -3801,7 +3261,7 @@
    "cinema": "ideal",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-04",
-   "time": "21:30",
+   "time": "21:40",
    "tag": "",
    "room": "5",
    "regia": "Jake Kasdan"
@@ -3828,9 +3288,9 @@
    "cinema": "ideal",
    "film": "ROCKY SONO IO",
    "date": "2027-01-04",
-   "time": "19:00",
+   "time": "19:16",
    "tag": "",
-   "room": "2",
+   "room": "5",
    "regia": "Peter Farrelly"
   },
   {
@@ -3875,7 +3335,7 @@
    "date": "2027-01-04",
    "time": "19:15",
    "tag": "",
-   "room": "5",
+   "room": "2",
    "regia": "Robert Eggers"
   },
   {
@@ -4586,7 +4046,7 @@
    "cinema": "ideal",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-05",
-   "time": "21:30",
+   "time": "21:40",
    "tag": "",
    "room": "5",
    "regia": "Jake Kasdan"
@@ -4613,9 +4073,9 @@
    "cinema": "ideal",
    "film": "ROCKY SONO IO",
    "date": "2027-01-05",
-   "time": "19:00",
+   "time": "19:15",
    "tag": "",
-   "room": "2",
+   "room": "5",
    "regia": "Peter Farrelly"
   },
   {
@@ -4660,7 +4120,7 @@
    "date": "2027-01-05",
    "time": "19:15",
    "tag": "",
-   "room": "5",
+   "room": "2",
    "regia": "Robert Eggers"
   },
   {
