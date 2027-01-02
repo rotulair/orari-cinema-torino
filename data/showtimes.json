@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:49:57+01:00",
+ "generated_at": "2027-01-02T16:32:14+01:00",
  "today": "2027-01-02",
  "cinemas": [
   {
@@ -10,11 +10,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 77,
+    "n": 74,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:14+01:00"
+    "fetched_at": "2027-01-02T16:31:20+01:00"
    }
   },
   {
@@ -27,9 +27,9 @@
     "ok": false,
     "n": 0,
     "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 34551 caratteri)",
+    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Massaua Cityplex', 34629 caratteri)",
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:16+01:00"
+    "fetched_at": "2027-01-02T16:31:23+01:00"
    }
   },
   {
@@ -40,11 +40,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 97,
+    "n": 92,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:19+01:00"
+    "fetched_at": "2027-01-02T16:31:26+01:00"
    }
   },
   {
@@ -55,11 +55,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 24,
+    "n": 23,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:21+01:00"
+    "fetched_at": "2027-01-02T16:31:29+01:00"
    }
   },
   {
@@ -70,11 +70,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 22,
+    "n": 34,
     "source": "Movieplayer",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:23+01:00"
+    "fetched_at": "2027-01-02T16:31:31+01:00"
    }
   },
   {
@@ -85,11 +85,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 29,
+    "n": 27,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:26+01:00"
+    "fetched_at": "2027-01-02T16:31:34+01:00"
    }
   },
   {
@@ -100,11 +100,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 30,
+    "n": 28,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:28+01:00"
+    "fetched_at": "2027-01-02T16:31:35+01:00"
    }
   },
   {
@@ -115,11 +115,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 34,
+    "n": 32,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:29+01:00"
+    "fetched_at": "2027-01-02T16:31:37+01:00"
    }
   },
   {
@@ -130,11 +130,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 69,
+    "n": 68,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:31+01:00"
+    "fetched_at": "2027-01-02T16:31:38+01:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:33+01:00"
+    "fetched_at": "2027-01-02T16:31:42+01:00"
    }
   },
   {
@@ -164,7 +164,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Movie Planet Cinemas', 55923 caratteri)",
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:37+01:00"
+    "fetched_at": "2027-01-02T16:31:47+01:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:38+01:00"
+    "fetched_at": "2027-01-02T16:31:49+01:00"
    }
   },
   {
@@ -194,7 +194,7 @@
     "source": null,
     "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Cinema Classico Torino - Movieplayer.it', 218284 caratteri)",
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:44+01:00"
+    "fetched_at": "2027-01-02T16:31:57+01:00"
    }
   },
   {
@@ -209,7 +209,7 @@
     "source": "Sito ufficiale (PDF)",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:47+01:00"
+    "fetched_at": "2027-01-02T16:32:01+01:00"
    }
   },
   {
@@ -220,11 +220,11 @@
    "info_url": null,
    "status": {
     "ok": true,
-    "n": 24,
+    "n": 22,
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:49+01:00"
+    "fetched_at": "2027-01-02T16:32:02+01:00"
    }
   },
   {
@@ -239,7 +239,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:51+01:00"
+    "fetched_at": "2027-01-02T16:32:05+01:00"
    }
   },
   {
@@ -249,12 +249,12 @@
    "site": "https://cineteatrobaretti.it/cinema/",
    "info_url": null,
    "status": {
-    "ok": false,
-    "n": 50,
-    "source": null,
-    "error": "nessuna proiezione trovata nella pagina (titolo pagina: 'Un momento, per favore…', 12081 caratteri)",
-    "stale": true,
-    "fetched_at": "2027-01-02T07:49:53+01:00"
+    "ok": true,
+    "n": 51,
+    "source": "Sito ufficiale",
+    "error": null,
+    "stale": false,
+    "fetched_at": "2027-01-02T16:32:09+01:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "source": "Sito ufficiale",
     "error": null,
     "stale": false,
-    "fetched_at": "2027-01-02T07:49:56+01:00"
+    "fetched_at": "2027-01-02T16:32:13+01:00"
    }
   }
  ],
@@ -343,13 +343,6 @@
    "cinema": "duegiardini",
    "film": "BENTORNATI AL SUD",
    "date": "2027-01-02",
-   "time": "15:20",
-   "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-02",
    "time": "17:20",
    "tag": "Ombrerosse"
   },
@@ -366,13 +359,6 @@
    "date": "2027-01-02",
    "time": "21:20",
    "tag": "Ombrerosse"
-  },
-  {
-   "cinema": "duegiardini",
-   "film": "SALUTE!",
-   "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "Nirvana"
   },
   {
    "cinema": "duegiardini",
@@ -420,13 +406,6 @@
    "cinema": "eliseo",
    "film": "SALUTE!",
    "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "Blu"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SALUTE!",
-   "date": "2027-01-02",
    "time": "17:25",
    "tag": "Blu"
   },
@@ -443,13 +422,6 @@
    "date": "2027-01-02",
    "time": "21:30",
    "tag": "Grande"
-  },
-  {
-   "cinema": "eliseo",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "Rosso"
   },
   {
    "cinema": "eliseo",
@@ -617,7 +589,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "15:15",
    "tag": "",
@@ -626,7 +598,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "18:15",
    "tag": "",
@@ -635,7 +607,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "21:15",
    "tag": "",
@@ -763,13 +735,6 @@
    "cinema": "marx",
    "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
-   "time": "15:15",
-   "tag": "Chico"
-  },
-  {
-   "cinema": "marx",
-   "film": "DUNE PARTE TRE",
-   "date": "2027-01-02",
    "time": "18:10",
    "tag": "VO",
    "hall": "Chico"
@@ -801,13 +766,6 @@
    "date": "2027-01-02",
    "time": "21:15",
    "tag": "Groucho"
-  },
-  {
-   "cinema": "marx",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "Harpo"
   },
   {
    "cinema": "marx",
@@ -930,14 +888,6 @@
    "cinema": "nazionale",
    "film": "SUCCEDERA' QUESTA NOTTE",
    "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "nazionale",
-   "film": "SUCCEDERA' QUESTA NOTTE",
-   "date": "2027-01-02",
    "time": "17:30",
    "tag": "",
    "room": "2"
@@ -992,15 +942,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
-   "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "18:30",
    "tag": "",
@@ -1008,19 +950,11 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "21:30",
    "tag": "",
    "room": "1"
-  },
-  {
-   "cinema": "reposi",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "reposi",
@@ -1050,14 +984,6 @@
    "cinema": "reposi",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-02",
-   "time": "15:25",
-   "tag": "",
-   "room": "5"
-  },
-  {
-   "cinema": "reposi",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2027-01-02",
    "time": "22:00",
    "tag": "",
    "room": "5"
@@ -1082,14 +1008,6 @@
    "cinema": "reposi",
    "film": "ROCKY SONO IO",
    "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "4"
-  },
-  {
-   "cinema": "reposi",
-   "film": "ROCKY SONO IO",
-   "date": "2027-01-02",
    "time": "19:40",
    "tag": "",
    "room": "5"
@@ -1099,14 +1017,6 @@
    "film": "ROCKY SONO IO",
    "date": "2027-01-02",
    "time": "21:50",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "reposi",
-   "film": "SALUTE!",
-   "date": "2027-01-02",
-   "time": "15:35",
    "tag": "",
    "room": "2"
   },
@@ -1154,14 +1064,6 @@
    "cinema": "romano",
    "film": "SALUTE!",
    "date": "2027-01-02",
-   "time": "15:30",
-   "tag": "",
-   "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "SALUTE!",
-   "date": "2027-01-02",
    "time": "17:30",
    "tag": "",
    "room": "2"
@@ -1181,14 +1083,6 @@
    "time": "21:30",
    "tag": "",
    "room": "2"
-  },
-  {
-   "cinema": "romano",
-   "film": "UN TALENTO PER IL CRIMINE (A TALENT FOR MURDER)",
-   "date": "2027-01-02",
-   "time": "15:15",
-   "tag": "",
-   "room": "3"
   },
   {
    "cinema": "romano",
@@ -1216,28 +1110,35 @@
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "11:05",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
+   "date": "2027-01-02",
+   "time": "13:00",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "14:30",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "18:00",
    "tag": ""
   },
   {
    "cinema": "thespace",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "21:30",
    "tag": ""
@@ -1246,21 +1147,14 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2027-01-02",
-   "time": "00:20",
+   "time": "11:50",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2027-01-02",
-   "time": "11:00",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "BENTORNATI AL SUD",
-   "date": "2027-01-02",
-   "time": "13:40",
+   "time": "13:30",
    "tag": ""
   },
   {
@@ -1274,7 +1168,7 @@
    "cinema": "thespace",
    "film": "BENTORNATI AL SUD",
    "date": "2027-01-02",
-   "time": "16:20",
+   "time": "16:30",
    "tag": ""
   },
   {
@@ -1307,9 +1201,16 @@
   },
   {
    "cinema": "thespace",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "22:30",
+   "tag": ""
+  },
+  {
+   "cinema": "thespace",
    "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
-   "time": "12:20",
+   "time": "12:30",
    "tag": ""
   },
   {
@@ -1323,21 +1224,7 @@
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-02",
-   "time": "00:10",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2027-01-02",
    "time": "11:25",
-   "tag": ""
-  },
-  {
-   "cinema": "thespace",
-   "film": "JUMANJI: OPEN WORLD",
-   "date": "2027-01-02",
-   "time": "12:35",
    "tag": ""
   },
   {
@@ -1351,14 +1238,14 @@
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-02",
-   "time": "18:20",
+   "time": "18:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "JUMANJI: OPEN WORLD",
    "date": "2027-01-02",
-   "time": "21:15",
+   "time": "21:10",
    "tag": ""
   },
   {
@@ -1372,49 +1259,98 @@
    "cinema": "thespace",
    "film": "SALUTE!",
    "date": "2027-01-02",
-   "time": "13:50",
+   "time": "13:15",
    "tag": ""
   },
   {
    "cinema": "thespace",
    "film": "SALUTE!",
    "date": "2027-01-02",
-   "time": "15:50",
+   "time": "15:45",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
+   "date": "2027-01-02",
+   "time": "10:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Avengers: Doomsday",
+   "date": "2027-01-02",
+   "time": "11:30",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Avengers: Doomsday",
+   "date": "2027-01-02",
+   "time": "13:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "14:20",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "17:50",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "20:00",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "21:30",
    "tag": ""
   },
   {
    "cinema": "uci",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "23:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "10:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "11:40",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "BENTORNATI AL SUD",
+   "date": "2027-01-02",
+   "time": "13:20",
    "tag": ""
   },
   {
@@ -1470,8 +1406,15 @@
    "cinema": "uci",
    "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
+   "time": "10:40",
+   "tag": "VO"
+  },
+  {
+   "cinema": "uci",
+   "film": "DUNE PARTE TRE",
+   "date": "2027-01-02",
    "time": "14:40",
-   "tag": ""
+   "tag": "VO"
   },
   {
    "cinema": "uci",
@@ -1485,6 +1428,27 @@
    "film": "DUNE PARTE TRE",
    "date": "2027-01-02",
    "time": "22:00",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2027-01-02",
+   "time": "10:20",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "Hexe: Il regno delle streghe",
+   "date": "2027-01-02",
+   "time": "13:50",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "JUMANJI: OPEN WORLD",
+   "date": "2027-01-02",
+   "time": "11:10",
    "tag": ""
   },
   {
@@ -1527,6 +1491,13 @@
    "film": "NELLA GIOIA E NEL DOLORE",
    "date": "2027-01-02",
    "time": "20:30",
+   "tag": ""
+  },
+  {
+   "cinema": "uci",
+   "film": "SALUTE!",
+   "date": "2027-01-02",
+   "time": "11:20",
    "tag": ""
   },
   {
@@ -1904,7 +1875,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-03",
    "time": "15:15",
    "tag": "",
@@ -1913,7 +1884,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-03",
    "time": "18:15",
    "tag": "",
@@ -1922,7 +1893,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-03",
    "time": "21:15",
    "tag": "",
@@ -2343,7 +2314,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-03",
    "time": "15:30",
    "tag": "",
@@ -2351,7 +2322,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-03",
    "time": "18:30",
    "tag": "",
@@ -2359,7 +2330,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-03",
    "time": "21:30",
    "tag": "",
@@ -2843,7 +2814,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-04",
    "time": "15:15",
    "tag": "",
@@ -2852,7 +2823,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-04",
    "time": "18:15",
    "tag": "",
@@ -2861,7 +2832,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-04",
    "time": "21:15",
    "tag": "",
@@ -3218,7 +3189,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-04",
    "time": "15:30",
    "tag": "",
@@ -3226,7 +3197,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-04",
    "time": "18:30",
    "tag": "",
@@ -3234,7 +3205,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-04",
    "time": "21:30",
    "tag": "",
@@ -3628,7 +3599,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-05",
    "time": "15:15",
    "tag": "",
@@ -3637,7 +3608,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-05",
    "time": "18:15",
    "tag": "",
@@ -3646,7 +3617,7 @@
   },
   {
    "cinema": "ideal",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-05",
    "time": "21:15",
    "tag": "",
@@ -3948,7 +3919,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-05",
    "time": "15:30",
    "tag": "",
@@ -3956,7 +3927,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-05",
    "time": "18:30",
    "tag": "",
@@ -3964,7 +3935,7 @@
   },
   {
    "cinema": "reposi",
-   "film": "AVENGERS - DOOMSDAY",
+   "film": "Avengers: Doomsday",
    "date": "2027-01-05",
    "time": "21:30",
    "tag": "",
@@ -4287,27 +4258,9 @@
    "cinema": "ideal",
    "film": "VIETATO AI MINORATI",
    "date": "2027-01-06",
-   "time": "14:30",
-   "tag": "",
-   "room": "1",
-   "regia": "Gennaro Nunziante"
-  },
-  {
-   "cinema": "ideal",
-   "film": "VIETATO AI MINORATI",
-   "date": "2027-01-06",
    "time": "16:20",
    "tag": "",
-   "room": "1",
-   "regia": "Gennaro Nunziante"
-  },
-  {
-   "cinema": "ideal",
-   "film": "VIETATO AI MINORATI",
-   "date": "2027-01-06",
-   "time": "18:10",
-   "tag": "",
-   "room": "1",
+   "room": "2",
    "regia": "Gennaro Nunziante"
   },
   {
@@ -4316,16 +4269,7 @@
    "date": "2027-01-06",
    "time": "20:00",
    "tag": "",
-   "room": "1",
-   "regia": "Gennaro Nunziante"
-  },
-  {
-   "cinema": "ideal",
-   "film": "VIETATO AI MINORATI",
-   "date": "2027-01-06",
-   "time": "21:40",
-   "tag": "",
-   "room": "1",
+   "room": "2",
    "regia": "Gennaro Nunziante"
   },
   {
